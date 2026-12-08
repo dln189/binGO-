@@ -18,7 +18,7 @@ theme_override_font_sizes/font_size = 57
 script = ExtResource("2_ab3gw")
 
 [node name="Timer" type="Timer" parent="Label" unique_id=24042838]
-wait_time = 0.009999999999999998
+wait_time = 0.696
 autostart = true
 
 [connection signal="timeout" from="Label/Timer" to="Label" method="_on_timer_timeout"]

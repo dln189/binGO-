@@ -2,6 +2,11 @@
 
 [ext_resource type="Script" uid="uid://ba7obfp84ijfr" path="res://Scripts/grid_container.gd" id="1_fb4eq"]
 [ext_resource type="Texture2D" uid="uid://dtvqvngabdmhh" path="res://SpritesTemp/Cross.png.png" id="2_tr31s"]
+[ext_resource type="AudioStream" uid="uid://bmn3uqmcli1vu" path="res://SFX/Crossingoutsfxfinal.mp3" id="3_6cwex"]
+[ext_resource type="AudioStream" uid="uid://biajyfhtippoa" path="res://SFX/Celebration.mp3" id="4_irmcb"]
+[ext_resource type="AudioStream" uid="uid://54b6a25s6dvf" path="res://SFX/sad.mp3" id="5_hlso6"]
+[ext_resource type="AudioStream" uid="uid://d2lfqumpn6ey" path="res://SFX/youlose.mp3" id="6_gmbt2"]
+[ext_resource type="AudioStream" uid="uid://c65m6rg2kwbn8" path="res://SFX/booing.mp3" id="7_cabso"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ai6g8"]
 bg_color = Color(0.88393587, 0.31081653, 0.2719036, 1)
@@ -790,6 +795,24 @@ position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
+
+[node name="Crossingoutsfxfinal" type="AudioStreamPlayer" parent="Panel/MarginContainer/GridContainer" unique_id=1664082641]
+stream = ExtResource("3_6cwex")
+
+[node name="Celebration" type="AudioStreamPlayer" parent="Panel/MarginContainer/GridContainer" unique_id=485510522]
+stream = ExtResource("4_irmcb")
+
+[node name="Sad" type="AudioStreamPlayer" parent="Panel/MarginContainer/GridContainer" unique_id=1146858169]
+stream = ExtResource("5_hlso6")
+volume_db = -17.333
+
+[node name="Youlose" type="AudioStreamPlayer" parent="Panel/MarginContainer/GridContainer" unique_id=622350462]
+stream = ExtResource("6_gmbt2")
+volume_db = -12.772
+
+[node name="Booing" type="AudioStreamPlayer" parent="Panel/MarginContainer/GridContainer" unique_id=14710832]
+stream = ExtResource("7_cabso")
+volume_db = -19.158
 
 [node name="BingoMessage" type="Label" parent="Panel" unique_id=239878279]
 visible = false
