@@ -171,10 +171,93 @@ func gennumbersO() -> int:
 			return random
 
 func use_powerup(powerup_id: String, target_button: Button) -> void:
-	print("power")
+	var indexgrid = target_button.get_index()
+	if powerup_id == "row check":
+		if (indexgrid % 5) == 0:
+			for i in range(5):
+				var btn = get_child(i * 5 + 0)
+				var num = int(btn.text)
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						print("correct")
+					else:
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false
+		if (indexgrid % 5) == 1:
+			for i in range(5):
+				var btn = get_child(i * 5 + 1)
+				var num = int(btn.text)
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						print("correct")
+					else:
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false
 
-	# What im thinking for checking for bingo is we make a bunch of arrays 
-	# with the possible victory lines e.g box 1, box 2, box 3, box 4, box 5
-	# we make an array for ticked boxes and it checks if the array
-	# matches a winning array. Prob only gonna start tonight so feel
-	# free to continue this tmrw if its not done and u got some ideas
+		if (indexgrid % 5) == 2:
+			for i in range(5):
+				var btn = get_child(i * 5 + 2)
+				var num = int(btn.text)
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						print("correct")
+					else:
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false
+
+		if (indexgrid % 5) == 3:
+			for i in range(5):
+				var btn = get_child(i * 5 + 3)
+				var num = int(btn.text)
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						print("correct")
+					else:
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false
+
+		if (indexgrid % 5) == 4:
+			for i in range(5):
+				var btn = get_child(i * 5 + 4)
+				var num = int(btn.text)
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						print("correct")
+					else:
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false

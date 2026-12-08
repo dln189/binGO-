@@ -308,6 +308,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button2" unique_id=1321404671]
 position = Vector2(38, 37.5)
@@ -329,6 +330,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button3" unique_id=1427495160]
 position = Vector2(38, 37.5)
@@ -350,6 +352,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button4" unique_id=1533286439]
 position = Vector2(38, 37.5)
@@ -371,6 +374,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button5" unique_id=371166599]
 position = Vector2(38, 37.5)
@@ -392,6 +396,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button6" unique_id=1702599088]
 position = Vector2(38, 37.5)
@@ -413,6 +418,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button7" unique_id=1845698875]
 position = Vector2(38, 37.5)
@@ -434,6 +440,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button8" unique_id=499952557]
 position = Vector2(38, 37.5)
@@ -455,6 +462,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button9" unique_id=199217570]
 position = Vector2(38, 37.5)
@@ -476,6 +484,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button17" unique_id=788355673]
 position = Vector2(38, 37.5)
@@ -497,6 +506,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button18" unique_id=329379557]
 position = Vector2(38, 37.5)
@@ -518,6 +528,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button19" unique_id=982399225]
 position = Vector2(38, 37.5)
@@ -540,6 +551,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
 autowrap_mode = 2
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Free Space" unique_id=688344924]
 position = Vector2(38, 37.5)
@@ -561,6 +573,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button21" unique_id=994081451]
 position = Vector2(38, 37.5)
@@ -582,6 +595,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button22" unique_id=1215571736]
 position = Vector2(38, 37.5)
@@ -603,6 +617,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button23" unique_id=2091487758]
 position = Vector2(38, 37.5)
@@ -624,6 +639,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button24" unique_id=913000987]
 position = Vector2(38, 37.5)
@@ -645,6 +661,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button25" unique_id=817301225]
 position = Vector2(38, 37.5)
@@ -666,6 +683,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button10" unique_id=1796988950]
 position = Vector2(38, 37.5)
@@ -687,6 +705,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button11" unique_id=1292714181]
 position = Vector2(38, 37.5)
@@ -708,6 +727,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button12" unique_id=684677966]
 position = Vector2(38, 37.5)
@@ -729,6 +749,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button13" unique_id=323657164]
 position = Vector2(38, 37.5)
@@ -750,6 +771,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button14" unique_id=704287779]
 position = Vector2(38, 37.5)
@@ -771,6 +793,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button15" unique_id=818619068]
 position = Vector2(38, 37.5)
@@ -792,6 +815,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button16" unique_id=332359186]
 position = Vector2(38, 37.5)

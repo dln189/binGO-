@@ -1,7 +1,13 @@
 extends Panel
 
 @onready var icon: TextureRect = $TextureRect
-@export var powerup_id: String = "boom"
+@export var powerup_id: String = "bang"
+@export var powerups: int = 1
+@onready var count_label: Label = get_node_or_null("TextureRect/Count")
+
+func _ready() -> void:
+	if count_label:
+		count_label.text = str(powerups)
 
 func _get_drag_data(_at_position: Vector2) -> Variant:
 	if icon.texture == null:
@@ -36,4 +42,7 @@ func _drop_data(_at_position: Vector2, data: Variant) -> void:
 	source.icon.texture = temp
 
 func consume_item() -> void:
-	icon.texture = null
+	powerups -= 1
+	count_label.text = str(powerups)
+	if powerups == 0:
+		icon.texture = null
