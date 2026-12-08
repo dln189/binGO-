@@ -189,12 +189,74 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 					anim.stop()
 					anim.frame = 0
 					anim.visible = false
-
 		if (indexgrid % 5) == 1:
-			print("I row")
+			for i in range(5):
+				var btn = get_child(i * 5 + 1)
+				var num = int(btn.text)
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						print("correct")
+					else:
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false
+
 		if (indexgrid % 5) == 2:
-			print("N row")
+			for i in range(5):
+				var btn = get_child(i * 5 + 2)
+				var num = int(btn.text)
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						print("correct")
+					else:
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false
+
 		if (indexgrid % 5) == 3:
-			print("G row")
+			for i in range(5):
+				var btn = get_child(i * 5 + 3)
+				var num = int(btn.text)
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						print("correct")
+					else:
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false
+
 		if (indexgrid % 5) == 4:
-			print("O row")
+			for i in range(5):
+				var btn = get_child(i * 5 + 4)
+				var num = int(btn.text)
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						print("correct")
+					else:
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false

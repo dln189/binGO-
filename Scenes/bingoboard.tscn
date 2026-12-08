@@ -550,6 +550,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
 autowrap_mode = 2
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Free Space" unique_id=688344924]
 position = Vector2(38, 37.5)
