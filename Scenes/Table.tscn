@@ -19,7 +19,7 @@ theme_override_font_sizes/font_size = 57
 script = ExtResource("2_ab3gw")
 
 [node name="Timer" type="Timer" parent="Label" unique_id=24042838]
-wait_time = 1.4
+wait_time = 0.001
 autostart = true
 
 [node name="Control" parent="Label" unique_id=1217815479 instance=ExtResource("3_3tvtu")]
