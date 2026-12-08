@@ -2,14 +2,15 @@
 
 [ext_resource type="PackedScene" uid="uid://1sndk1u16ba0" path="res://Scenes/bingoboard.tscn" id="1_5ervl"]
 [ext_resource type="Script" uid="uid://u8xb7s68bm4r" path="res://Scripts/label.gd" id="2_ab3gw"]
+[ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="3_3tvtu"]
 
 [node name="Node2D" type="Node2D" unique_id=1146217752]
 
 [node name="Control" parent="." unique_id=1065490410 instance=ExtResource("1_5ervl")]
-offset_left = 340.0
-offset_top = 66.0
-offset_right = 380.0
-offset_bottom = 106.0
+offset_left = 349.0
+offset_top = 21.0
+offset_right = 389.0
+offset_bottom = 61.0
 
 [node name="Label" type="Label" parent="." unique_id=915648063]
 offset_right = 40.0
@@ -18,7 +19,15 @@ theme_override_font_sizes/font_size = 57
 script = ExtResource("2_ab3gw")
 
 [node name="Timer" type="Timer" parent="Label" unique_id=24042838]
-wait_time = 0.696
+wait_time = 1.4
 autostart = true
+
+[node name="Control" parent="Label" unique_id=1217815479 instance=ExtResource("3_3tvtu")]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.012820513
+anchor_bottom = 0.98717946
+offset_top = 1.0
+offset_bottom = 1.0
 
 [connection signal="timeout" from="Label/Timer" to="Label" method="_on_timer_timeout"]

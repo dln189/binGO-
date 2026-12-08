@@ -1,0 +1,224 @@
+[gd_scene format=3 uid="uid://bm6w88myq510h"]
+
+[ext_resource type="Script" uid="uid://cybtgpuuob78u" path="res://Scripts/panel.gd" id="1_psafj"]
+[ext_resource type="Texture2D" uid="uid://4vhhq3n7sj7g" path="res://SpritesTemp/icon.svg" id="2_5tt2m"]
+
+[node name="Control" type="Control" unique_id=1217815479]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel" type="Panel" parent="." unique_id=406247875]
+layout_mode = 0
+offset_left = 145.0
+offset_top = 537.0
+offset_right = 995.0
+offset_bottom = 628.0
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=548442314]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="GridContainer" type="GridContainer" parent="Panel/MarginContainer" unique_id=594650455]
+layout_mode = 2
+columns = 10
+
+[node name="Panel" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=659352267]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+script = ExtResource("1_psafj")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel" unique_id=1264409834]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 7.0
+offset_right = -8.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_5tt2m")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Panel2" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=127957645]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+script = ExtResource("1_psafj")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel2" unique_id=521945334]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 7.0
+offset_right = -8.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Panel3" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=2135131721]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+script = ExtResource("1_psafj")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel3" unique_id=711979105]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 7.0
+offset_right = -8.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Panel4" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=535065344]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+script = ExtResource("1_psafj")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel4" unique_id=922037088]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 7.0
+offset_right = -8.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Panel5" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1779215332]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+script = ExtResource("1_psafj")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel5" unique_id=1513061018]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 7.0
+offset_right = -8.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Panel6" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=209511982]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+script = ExtResource("1_psafj")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel6" unique_id=1897153677]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 7.0
+offset_right = -8.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Panel7" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=958991679]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+script = ExtResource("1_psafj")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel7" unique_id=879383307]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 7.0
+offset_right = -8.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Panel8" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1258627776]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+script = ExtResource("1_psafj")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel8" unique_id=1527503563]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 7.0
+offset_right = -8.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Panel9" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=2035982723]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+script = ExtResource("1_psafj")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel9" unique_id=1097579106]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 7.0
+offset_right = -8.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Panel10" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1016667921]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+script = ExtResource("1_psafj")
+
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel10" unique_id=1819015040]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 7.0
+offset_right = -8.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
