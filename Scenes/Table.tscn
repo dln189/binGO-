@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c0b2xrqo7vlej"]
+
+[ext_resource type="PackedScene" uid="uid://1sndk1u16ba0" path="res://Scenes/bingoboard.tscn" id="1_5ervl"]
+[ext_resource type="Script" uid="uid://u8xb7s68bm4r" path="res://Scripts/label.gd" id="2_ab3gw"]
+
+[node name="Node2D" type="Node2D" unique_id=1146217752]
+
+[node name="Control" parent="." unique_id=1065490410 instance=ExtResource("1_5ervl")]
+offset_left = 340.0
+offset_top = 66.0
+offset_right = 380.0
+offset_bottom = 106.0
+
+[node name="Label" type="Label" parent="." unique_id=915648063]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 57
+script = ExtResource("2_ab3gw")
+
+[node name="Timer" type="Timer" parent="Label" unique_id=24042838]
+wait_time = 0.009999999999999998
+autostart = true
+
+[connection signal="timeout" from="Label/Timer" to="Label" method="_on_timer_timeout"]

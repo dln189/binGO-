@@ -1,0 +1,807 @@
+[gd_scene format=3 uid="uid://1sndk1u16ba0"]
+
+[ext_resource type="Script" uid="uid://ba7obfp84ijfr" path="res://Scripts/grid_container.gd" id="1_fb4eq"]
+[ext_resource type="Texture2D" uid="uid://dtvqvngabdmhh" path="res://SpritesTemp/Cross.png.png" id="2_tr31s"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ai6g8"]
+bg_color = Color(0.88393587, 0.31081653, 0.2719036, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ig4es"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xp3j2"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tr31s"]
+bg_color = Color(0.98039216, 0.8352941, 0.8509804, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6cwex"]
+bg_color = Color(0.98039216, 0.8352941, 0.8509804, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6cwex"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7l7ge"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_irmcb"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hlso6"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gmbt2"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cabso"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ehc2h"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t3q3o"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2bf38"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(576, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmb8h"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(704, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5a50v"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(832, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hbrfs"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(960, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r253b"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(1152, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u7exm"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(1216, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2w1u8"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(1280, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w87hf"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(1344, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4n1qo"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(1408, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q2hye"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(1472, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bcsin"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(1600, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1amg6"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(1664, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nkqxf"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(1728, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hi3hg"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(1792, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_no1x0"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(1920, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fe5wh"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(2048, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ljqik"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(2176, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mw4gi"]
+atlas = ExtResource("2_tr31s")
+region = Rect2(2432, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6sj1v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6cwex")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7l7ge")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_irmcb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hlso6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gmbt2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cabso")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ehc2h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t3q3o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2bf38")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lmb8h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5a50v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hbrfs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r253b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u7exm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2w1u8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w87hf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4n1qo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q2hye")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bcsin")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1amg6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nkqxf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hi3hg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_no1x0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fe5wh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ljqik")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mw4gi")
+}],
+"loop": 0,
+"name": &"cross",
+"speed": 46.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Control" type="Control" unique_id=1065490410]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Panel" type="Panel" parent="." unique_id=835718865]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 489.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ai6g8")
+
+[node name="Button" type="Button" parent="Panel" unique_id=844812615]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 5.0
+offset_right = 395.0
+offset_bottom = 87.0
+
+[node name="Label" type="Label" parent="Panel" unique_id=999982397]
+layout_mode = 0
+offset_left = 6.0
+offset_top = -10.0
+offset_right = 404.0
+offset_bottom = 157.0
+theme_override_font_sizes/font_size = 80
+text = "B  I  N G O"
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=824671501]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.00125
+anchor_top = 0.1799591
+anchor_right = 1.00125
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="GridContainer" type="GridContainer" parent="Panel/MarginContainer" unique_id=1812014732 node_paths=PackedStringArray("bingomessage")]
+layout_mode = 2
+columns = 5
+script = ExtResource("1_fb4eq")
+bingomessage = NodePath("../../BingoMessage")
+
+[node name="Button" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=222860001]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button" unique_id=632464736]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button2" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1340027025]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button2" unique_id=1321404671]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button3" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=114472941]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button3" unique_id=1427495160]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button4" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1320778695]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button4" unique_id=1533286439]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button5" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=206954854]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button5" unique_id=371166599]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button6" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1194258361]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button6" unique_id=1702599088]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button7" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1163788282]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button7" unique_id=1845698875]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button8" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=139725738]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button8" unique_id=499952557]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button9" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1816807324]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button9" unique_id=199217570]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button17" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1411527023]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button17" unique_id=788355673]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button18" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=88204264]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button18" unique_id=329379557]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button19" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=519325114]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button19" unique_id=982399225]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Free Space" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=42421153]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+autowrap_mode = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Free Space" unique_id=688344924]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button21" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1161842777]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button21" unique_id=994081451]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button22" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=176414682]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button22" unique_id=1215571736]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button23" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=268328686]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button23" unique_id=2091487758]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button24" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1565617615]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button24" unique_id=913000987]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button25" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1516052135]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button25" unique_id=817301225]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button10" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1585160806]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button10" unique_id=1796988950]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button11" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1755486706]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button11" unique_id=1292714181]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button12" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=545960426]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button12" unique_id=684677966]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button13" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=467141276]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button13" unique_id=323657164]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button14" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=90064135]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button14" unique_id=704287779]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button15" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=98116636]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button15" unique_id=818619068]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="Button16" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=201485467]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
+toggle_mode = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Panel/MarginContainer/GridContainer/Button16" unique_id=332359186]
+position = Vector2(38, 37.5)
+scale = Vector2(1.171875, 1.171875)
+sprite_frames = SubResource("SpriteFrames_6sj1v")
+animation = &"cross"
+
+[node name="BingoMessage" type="Label" parent="Panel" unique_id=239878279]
+visible = false
+layout_mode = 0
+offset_left = 34.0
+offset_top = 229.0
+offset_right = 377.0
+offset_bottom = 366.0
+theme_override_colors/font_color = Color(0.66130006, 0.5809445, 0.16868545, 1)
+theme_override_font_sizes/font_size = 84
+text = "BINGO!!!"
+
+[connection signal="pressed" from="Panel/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed"]
+[connection signal="toggled" from="Panel/MarginContainer/GridContainer/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_toggled"]
+[connection signal="toggled" from="Panel/MarginContainer/GridContainer/Button2" to="Panel/MarginContainer/GridContainer" method="_on_button_2_toggled"]

@@ -1,0 +1,169 @@
+[gd_scene format=3 uid="uid://1sndk1u16ba0"]
+
+[ext_resource type="Script" uid="uid://ba7obfp84ijfr" path="res://Scripts/grid_container.gd" id="1_fb4eq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ai6g8"]
+bg_color = Color(0.91220874, 0.34408328, 0.33251745, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8tn5n"]
+bg_color = Color(0.86072, 0.8587544, 0.8237743, 1)
+
+[node name="Control" type="Control" unique_id=1065490410]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Panel" type="Panel" parent="." unique_id=835718865]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 400.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ai6g8")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=824671501]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="GridContainer" type="GridContainer" parent="Panel/MarginContainer" unique_id=1812014732]
+layout_mode = 2
+columns = 5
+script = ExtResource("1_fb4eq")
+
+[node name="Button" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1978019697]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button2" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=900571899]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button3" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=44360188]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button4" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1945465803]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button5" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=573309656]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+text = "
+"
+
+[node name="Button6" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1028296124]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button7" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1025639879]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button8" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=876584064]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button9" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1511756411]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button10" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1309491892]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button15" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1744758020]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button16" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=885714486]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Free space" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1350127203]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+text = "Free
+Space"
+
+[node name="Button18" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1956717391]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button19" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=200829137]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button20" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1960280516]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button21" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1109309835]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button22" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=480924247]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button23" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=975044649]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button24" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1983933128]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button11" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=941991438]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button25" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1543086328]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button12" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1428709136]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button13" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1118874077]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+
+[node name="Button14" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=896025660]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
