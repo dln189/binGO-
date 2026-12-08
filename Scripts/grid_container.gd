@@ -5,13 +5,17 @@ var random = 0
 var completesquares = []
 var comparray = []
 var bingo = false
+@onready var crossingoutsfx = $Crossingoutsfxfinal
+@onready var sadsfx = $Sad
+@onready var happysfx = $Celebration
+@onready var booingsfx = $Booing
+@onready var youlosesfx = $Youlose
 
 @export var bingomessage = Label
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	rng.randomize()
 	var buttons = get_children()
-
 
 	for i in range(5): 
 		var number = gennumbersB()
@@ -48,6 +52,7 @@ func _ready() -> void:
 
 
 func button_toggled(button: Button) -> void:
+	crossingoutsfx.play()
 	var pos = button.get_index()
 	var anim = button.get_node("AnimatedSprite2D")
 	if button.button_pressed:
@@ -75,18 +80,44 @@ func _on_button_pressed() -> bool:
 		if possiblehorizontalwinninglines.all(comparray.has) and real_bingo(possiblehorizontalwinninglines):
 			print("Bababababababingoooooo! horizontally!")
 			var horizontalbingo = true # probably gotta make this global later
+			happysfx.play()
 			bingo = true
+			return bingo
+		else:
+			if bingo == false:
+				print("incorrect bingo")
+				sadsfx.play()
+				booingsfx.play()
+				youlosesfx.play()
 		
 	for possibleverticalwinninglines in verticalpossiblebingos:
 		if possibleverticalwinninglines.all(comparray.has) and real_bingo(possibleverticalwinninglines):
 			print("Bababababababingoooooo! vertically!")
 			var verticalbingo = true # probably gotta make this global later
 			bingo = true
+			happysfx.play()
+			bingo = true
+			return bingo
+		else:
+			if bingo == false:
+				print("incorrect bingo")
+				sadsfx.play()
+				booingsfx.play()
+				youlosesfx.play()
 	for possiblediagonalwinninglines in diagonalpossiblebingos:
 		if possiblediagonalwinninglines.all(comparray.has) and real_bingo(possiblediagonalwinninglines):
 			print("Bababababababingoooooo! diagonally!")
 			var diagonalbingo = true # probably gotta make this global later
 			bingo = true
+			happysfx.play()
+			bingo = true
+			return bingo
+		else:
+			if bingo == false:
+				print("incorrect bingo")
+				sadsfx.play()
+				booingsfx.play()
+				youlosesfx.play()
 	return bingo
 
 func real_bingo(line: Array) -> bool:
