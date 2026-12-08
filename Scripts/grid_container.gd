@@ -52,21 +52,22 @@ func _ready() -> void:
 
 
 func button_toggled(button: Button) -> void:
-	crossingoutsfx.play()
-	var pos = button.get_index()
-	var anim = button.get_node("AnimatedSprite2D")
-	if button.button_pressed:
-		completesquares.append(int(button.text))
-		#free space is 0, need to write that into called by default!
-		comparray.append(pos)
-		anim.visible = true
-		anim.play("cross")
-	else:
-		completesquares.erase(int(button.text))
-		comparray.erase(pos)
-		anim.stop()
-		anim.frame = 0
-		anim.visible = false
+#	if Enemyaiboards.gameover == false:
+		crossingoutsfx.play()
+		var pos = button.get_index()
+		var anim = button.get_node("AnimatedSprite2D")
+		if button.button_pressed:
+			completesquares.append(int(button.text))
+			#free space is 0, need to write that into called by default!
+			comparray.append(pos)
+			anim.visible = true
+			anim.play("cross")
+		else:
+			completesquares.erase(int(button.text))
+			comparray.erase(pos)
+			anim.stop()
+			anim.frame = 0
+			anim.visible = false
 		
 func _on_button_pressed() -> bool:
 	# this is set up so a player can get multiple bingos so I was thinking they
