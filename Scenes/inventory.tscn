@@ -37,7 +37,7 @@ custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "row check"
-powerups = 190
+powerups = 3
 
 [node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel" unique_id=1264409834]
 layout_mode = 1
@@ -66,7 +66,7 @@ text = "3"
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
-powerup_id = "pow"
+powerup_id = "freeze"
 
 [node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel2" unique_id=521945334]
 layout_mode = 1
@@ -82,6 +82,14 @@ grow_vertical = 2
 texture = ExtResource("2_5tt2m")
 expand_mode = 1
 stretch_mode = 6
+
+[node name="Count" type="Label" parent="Panel/MarginContainer/GridContainer/Panel2/TextureRect" unique_id=1359378149]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 48.0
+offset_right = 97.0
+offset_bottom = 71.0
+text = "3"
 
 [node name="Panel3" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=2135131721]
 custom_minimum_size = Vector2(80, 80)
@@ -103,6 +111,14 @@ grow_vertical = 2
 texture = ExtResource("2_5tt2m")
 expand_mode = 1
 stretch_mode = 6
+
+[node name="Count" type="Label" parent="Panel/MarginContainer/GridContainer/Panel3/TextureRect" unique_id=208960342]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 48.0
+offset_right = 98.0
+offset_bottom = 71.0
+text = "3"
 
 [node name="Panel4" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=535065344]
 custom_minimum_size = Vector2(80, 80)
