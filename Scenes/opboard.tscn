@@ -7,7 +7,6 @@
 [ext_resource type="AudioStream" uid="uid://54b6a25s6dvf" path="res://SFX/sad.mp3" id="5_dgy85"]
 [ext_resource type="AudioStream" uid="uid://d2lfqumpn6ey" path="res://SFX/youlose.mp3" id="6_bspdj"]
 [ext_resource type="AudioStream" uid="uid://c65m6rg2kwbn8" path="res://SFX/booing.mp3" id="7_74oxa"]
-[ext_resource type="Script" uid="uid://dwc34c2mly1rk" path="res://Scripts/MakeNewBoard.gd" id="8_ig6so"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5s82h"]
 bg_color = Color(0.88393587, 0.31081653, 0.2719036, 1)
@@ -862,8 +861,6 @@ theme_override_font_sizes/font_size = 84
 text = "BINGO!!!"
 
 [node name="Node2D" type="Node2D" parent="." unique_id=717415931]
-script = ExtResource("8_ig6so")
-spawn_count = 3
 
 [connection signal="toggled" from="Panel2/enemyboard/MarginContainer/GridContainer/Button" to="Panel2/enemyboard/MarginContainer/GridContainer" method="_on_button_toggled"]
 [connection signal="toggled" from="Panel2/enemyboard/MarginContainer/GridContainer/Button2" to="Panel2/enemyboard/MarginContainer/GridContainer" method="_on_button_2_toggled"]
