@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://1sndk1u16ba0"]
 
 [ext_resource type="Script" uid="uid://ba7obfp84ijfr" path="res://Scripts/grid_container.gd" id="1_fb4eq"]
+[ext_resource type="Script" uid="uid://byj4jiw8lqju4" path="res://Scripts/button.gd" id="2_6cwex"]
 [ext_resource type="Texture2D" uid="uid://dtvqvngabdmhh" path="res://SpritesTemp/Cross.png.png" id="2_tr31s"]
 [ext_resource type="AudioStream" uid="uid://bmn3uqmcli1vu" path="res://SFX/Crossingoutsfxfinal.mp3" id="3_6cwex"]
 [ext_resource type="AudioStream" uid="uid://biajyfhtippoa" path="res://SFX/Celebration.mp3" id="4_irmcb"]
@@ -285,6 +286,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button" unique_id=632464736]
 position = Vector2(38, 37.5)

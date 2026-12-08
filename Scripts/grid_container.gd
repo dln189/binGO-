@@ -169,8 +169,9 @@ func gennumbersO() -> int:
 		else:
 			numbers.append(random)
 			return random
- 
 
+func use_powerup(powerup_id: String, target_button: Button) -> void:
+	print("power")
 
 	# What im thinking for checking for bingo is we make a bunch of arrays 
 	# with the possible victory lines e.g box 1, box 2, box 3, box 4, box 5
