@@ -229,25 +229,14 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Board Area" type="MarginContainer" parent="." unique_id=290717629]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Panel2" type="Panel" parent="Board Area" unique_id=1765870889]
-layout_mode = 2
-
-[node name="enemyboard" type="Panel" parent="Board Area/Panel2" unique_id=2051408685]
+[node name="enemyboard" type="Panel" parent="." unique_id=2051408685]
 layout_mode = 0
 offset_right = 399.99997
 offset_bottom = 488.99994
 scale = Vector2(0.2, 0.2)
 theme_override_styles/panel = SubResource("StyleBoxFlat_5s82h")
 
-[node name="Label" type="Label" parent="Board Area/Panel2/enemyboard" unique_id=1181257018]
+[node name="Label" type="Label" parent="enemyboard" unique_id=1181257018]
 layout_mode = 0
 offset_left = 6.0
 offset_top = -10.0
@@ -256,7 +245,7 @@ offset_bottom = 157.0
 theme_override_font_sizes/font_size = 80
 text = "B  I  N G O"
 
-[node name="MarginContainer" type="MarginContainer" parent="Board Area/Panel2/enemyboard" unique_id=528091217]
+[node name="MarginContainer" type="MarginContainer" parent="enemyboard" unique_id=528091217]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = -0.00125
@@ -271,7 +260,7 @@ theme_override_constants/margin_right = 5
 theme_override_constants/margin_bottom = 5
 metadata/_edit_use_anchors_ = true
 
-[node name="GridContainer" type="GridContainer" parent="Board Area/Panel2/enemyboard/MarginContainer" unique_id=843826202 node_paths=PackedStringArray("bingomessage")]
+[node name="GridContainer" type="GridContainer" parent="enemyboard/MarginContainer" unique_id=843826202 node_paths=PackedStringArray("bingomessage")]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
@@ -279,7 +268,7 @@ columns = 5
 script = ExtResource("2_yqddj")
 bingomessage = NodePath("../../BingoMessage")
 
-[node name="Button" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1196774254]
+[node name="Button" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=1196774254]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -295,13 +284,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button" unique_id=381794681]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button" unique_id=381794681]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button2" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1708639043]
+[node name="Button2" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=1708639043]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -317,13 +306,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button2" unique_id=2102952271]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button2" unique_id=2102952271]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button3" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=288957380]
+[node name="Button3" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=288957380]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -339,13 +328,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button3" unique_id=1295848094]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button3" unique_id=1295848094]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button4" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1967048646]
+[node name="Button4" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=1967048646]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -361,13 +350,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button4" unique_id=1366430390]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button4" unique_id=1366430390]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button5" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=2101405707]
+[node name="Button5" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=2101405707]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -383,13 +372,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button5" unique_id=655601337]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button5" unique_id=655601337]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button6" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=803516494]
+[node name="Button6" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=803516494]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -405,13 +394,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button6" unique_id=1334503721]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button6" unique_id=1334503721]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button7" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=867334995]
+[node name="Button7" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=867334995]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -427,13 +416,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button7" unique_id=641534823]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button7" unique_id=641534823]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button8" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=217238352]
+[node name="Button8" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=217238352]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -449,13 +438,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button8" unique_id=1618003709]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button8" unique_id=1618003709]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button9" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=360357329]
+[node name="Button9" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=360357329]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -471,13 +460,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button9" unique_id=1775725908]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button9" unique_id=1775725908]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button17" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1414620773]
+[node name="Button17" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=1414620773]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -493,13 +482,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button17" unique_id=281276917]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button17" unique_id=281276917]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button18" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=631058905]
+[node name="Button18" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=631058905]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -515,13 +504,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button18" unique_id=461125646]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button18" unique_id=461125646]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button19" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=432066183]
+[node name="Button19" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=432066183]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -537,13 +526,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button19" unique_id=1974736441]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button19" unique_id=1974736441]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Free Space" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=112196218]
+[node name="Free Space" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=112196218]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -560,13 +549,13 @@ theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 autowrap_mode = 2
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Free Space" unique_id=940223425]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Free Space" unique_id=940223425]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button21" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1953694521]
+[node name="Button21" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=1953694521]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -582,13 +571,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button21" unique_id=1786029213]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button21" unique_id=1786029213]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button22" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=378651370]
+[node name="Button22" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=378651370]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -604,13 +593,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button22" unique_id=1555054876]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button22" unique_id=1555054876]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button23" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=193959584]
+[node name="Button23" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=193959584]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -626,13 +615,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button23" unique_id=1249161423]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button23" unique_id=1249161423]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button24" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1223354073]
+[node name="Button24" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=1223354073]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -648,13 +637,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button24" unique_id=707061353]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button24" unique_id=707061353]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button25" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=950826034]
+[node name="Button25" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=950826034]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -670,13 +659,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button25" unique_id=2114261389]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button25" unique_id=2114261389]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button10" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1158224564]
+[node name="Button10" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=1158224564]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -692,13 +681,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button10" unique_id=184706210]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button10" unique_id=184706210]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button11" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=398238473]
+[node name="Button11" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=398238473]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -714,13 +703,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button11" unique_id=580919896]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button11" unique_id=580919896]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button12" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1968007506]
+[node name="Button12" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=1968007506]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -736,13 +725,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button12" unique_id=287956378]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button12" unique_id=287956378]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button13" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=2132144068]
+[node name="Button13" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=2132144068]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -758,13 +747,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button13" unique_id=528115788]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button13" unique_id=528115788]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button14" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1347049233]
+[node name="Button14" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=1347049233]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -780,13 +769,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button14" unique_id=330734871]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button14" unique_id=330734871]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button15" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=438287230]
+[node name="Button15" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=438287230]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -802,13 +791,13 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button15" unique_id=1163463420]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button15" unique_id=1163463420]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Button16" type="Button" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1889043334]
+[node name="Button16" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=1889043334]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -824,31 +813,31 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0bjob")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_i4uxt")
 toggle_mode = true
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button16" unique_id=1817755647]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="enemyboard/MarginContainer/GridContainer/Button16" unique_id=1817755647]
 position = Vector2(38, 37.5)
 scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_7xch5")
 animation = &"cross"
 
-[node name="Crossingoutsfxfinal" type="AudioStreamPlayer" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1137111922]
+[node name="Crossingoutsfxfinal" type="AudioStreamPlayer" parent="enemyboard/MarginContainer/GridContainer" unique_id=1137111922]
 stream = ExtResource("4_tjj2x")
 
-[node name="Celebration" type="AudioStreamPlayer" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=670628905]
+[node name="Celebration" type="AudioStreamPlayer" parent="enemyboard/MarginContainer/GridContainer" unique_id=670628905]
 stream = ExtResource("5_c4e10")
 
-[node name="Sad" type="AudioStreamPlayer" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1970133218]
+[node name="Sad" type="AudioStreamPlayer" parent="enemyboard/MarginContainer/GridContainer" unique_id=1970133218]
 stream = ExtResource("6_owgqk")
 volume_db = -17.333
 
-[node name="Youlose" type="AudioStreamPlayer" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1314668177]
+[node name="Youlose" type="AudioStreamPlayer" parent="enemyboard/MarginContainer/GridContainer" unique_id=1314668177]
 stream = ExtResource("7_w1mfn")
 volume_db = -12.772
 
-[node name="Booing" type="AudioStreamPlayer" parent="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" unique_id=1201853966]
+[node name="Booing" type="AudioStreamPlayer" parent="enemyboard/MarginContainer/GridContainer" unique_id=1201853966]
 stream = ExtResource("8_713pb")
 volume_db = -19.158
 
-[node name="BingoMessage" type="Label" parent="Board Area/Panel2/enemyboard" unique_id=1728776206]
+[node name="BingoMessage" type="Label" parent="enemyboard" unique_id=1728776206]
 visible = false
 layout_mode = 0
 offset_left = 34.0
@@ -859,5 +848,5 @@ theme_override_colors/font_color = Color(0.66130006, 0.5809445, 0.16868545, 1)
 theme_override_font_sizes/font_size = 84
 text = "BINGO!!!"
 
-[connection signal="toggled" from="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button" to="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" method="_on_button_toggled"]
-[connection signal="toggled" from="Board Area/Panel2/enemyboard/MarginContainer/GridContainer/Button2" to="Board Area/Panel2/enemyboard/MarginContainer/GridContainer" method="_on_button_2_toggled"]
+[connection signal="toggled" from="enemyboard/MarginContainer/GridContainer/Button" to="enemyboard/MarginContainer/GridContainer" method="_on_button_toggled"]
+[connection signal="toggled" from="enemyboard/MarginContainer/GridContainer/Button2" to="enemyboard/MarginContainer/GridContainer" method="_on_button_2_toggled"]
