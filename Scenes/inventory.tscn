@@ -36,6 +36,7 @@ columns = 10
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
+powerup_id = "row check"
 
 [node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel" unique_id=1264409834]
 layout_mode = 1
@@ -56,6 +57,7 @@ stretch_mode = 6
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
+powerup_id = "pow"
 
 [node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel2" unique_id=521945334]
 layout_mode = 1
@@ -68,6 +70,7 @@ offset_right = -8.0
 offset_bottom = -9.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("2_5tt2m")
 expand_mode = 1
 stretch_mode = 6
 
@@ -75,6 +78,7 @@ stretch_mode = 6
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
+powerup_id = "crack"
 
 [node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel3" unique_id=711979105]
 layout_mode = 1
@@ -87,6 +91,7 @@ offset_right = -8.0
 offset_bottom = -9.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("2_5tt2m")
 expand_mode = 1
 stretch_mode = 6
 
@@ -94,6 +99,7 @@ stretch_mode = 6
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
+powerup_id = "snap"
 
 [node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel4" unique_id=922037088]
 layout_mode = 1
@@ -106,6 +112,7 @@ offset_right = -8.0
 offset_bottom = -9.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("2_5tt2m")
 expand_mode = 1
 stretch_mode = 6
 
@@ -113,6 +120,7 @@ stretch_mode = 6
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
+powerup_id = "kapow"
 
 [node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel5" unique_id=1513061018]
 layout_mode = 1
@@ -125,6 +133,7 @@ offset_right = -8.0
 offset_bottom = -9.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("2_5tt2m")
 expand_mode = 1
 stretch_mode = 6
 

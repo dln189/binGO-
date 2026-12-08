@@ -1,7 +1,7 @@
 extends Panel
 
 @onready var icon: TextureRect = $TextureRect
-@export var powerup_id: String = "boom"
+@export var powerup_id: String = "bang"
 
 func _get_drag_data(_at_position: Vector2) -> Variant:
 	if icon.texture == null:
