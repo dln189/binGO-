@@ -5,6 +5,7 @@ var random = 0
 var completesquares = []
 var comparray = []
 var bingo = false
+var active = true
 @onready var crossingoutsfx = $Crossingoutsfxfinal
 @onready var sadsfx = $Sad
 @onready var happysfx = $Celebration
@@ -52,6 +53,7 @@ func _ready() -> void:
 
 
 func button_toggled(button: Button) -> void:
+	if active == true:
 #	if Enemyaiboards.gameover == false:
 		crossingoutsfx.play()
 		var pos = button.get_index()
@@ -69,57 +71,54 @@ func button_toggled(button: Button) -> void:
 			anim.frame = 0
 			anim.visible = false
 		
-func _on_button_pressed() -> bool:
-	# this is set up so a player can get multiple bingos so I was thinking they
-	# can get a bonus if they have multiple, e.g a horizontal and vertical through the middle lines 
-	var horizontalpossiblebingos = [[0, 1, 2, 3, 4], [5, 6, 7, 8, 9], [10, 11, 12, 13, 14],
-	[15, 16, 17, 18, 19], [20, 21, 22, 23, 24]]
-	var verticalpossiblebingos = [[0, 5, 10, 15, 20], [1, 6, 11, 16, 21], 
-	[2, 7, 12, 17, 22], [3, 8, 13, 18, 23], [4, 9, 14, 19, 24]]
-	var diagonalpossiblebingos = [[0, 6, 12, 18, 24], [4, 8, 12, 16, 20]]
-	for possiblehorizontalwinninglines in horizontalpossiblebingos:
-		if possiblehorizontalwinninglines.all(comparray.has) and real_bingo(possiblehorizontalwinninglines):
-			print("Bababababababingoooooo! horizontally!")
-			var horizontalbingo = true # probably gotta make this global later
-			happysfx.play()
-			bingo = true
-			return bingo
-		else:
-			if bingo == false:
-				print("incorrect bingo")
-				sadsfx.play()
-				booingsfx.play()
-				youlosesfx.play()
-		
-	for possibleverticalwinninglines in verticalpossiblebingos:
-		if possibleverticalwinninglines.all(comparray.has) and real_bingo(possibleverticalwinninglines):
-			print("Bababababababingoooooo! vertically!")
-			var verticalbingo = true # probably gotta make this global later
-			bingo = true
-			happysfx.play()
-			bingo = true
-			return bingo
-		else:
-			if bingo == false:
-				print("incorrect bingo")
-				sadsfx.play()
-				booingsfx.play()
-				youlosesfx.play()
-	for possiblediagonalwinninglines in diagonalpossiblebingos:
-		if possiblediagonalwinninglines.all(comparray.has) and real_bingo(possiblediagonalwinninglines):
-			print("Bababababababingoooooo! diagonally!")
-			var diagonalbingo = true # probably gotta make this global later
-			bingo = true
-			happysfx.play()
-			bingo = true
-			return bingo
-		else:
-			if bingo == false:
-				print("incorrect bingo")
-				sadsfx.play()
-				booingsfx.play()
-				youlosesfx.play()
-	return bingo
+func _on_button_pressed() -> void:
+	if active == true:
+		# this is set up so a player can get multiple bingos so I was thinking they
+		# can get a bonus if they have multiple, e.g a horizontal and vertical through the middle lines 
+		var horizontalpossiblebingos = [[0, 1, 2, 3, 4], [5, 6, 7, 8, 9], [10, 11, 12, 13, 14],
+		[15, 16, 17, 18, 19], [20, 21, 22, 23, 24]]
+		var verticalpossiblebingos = [[0, 5, 10, 15, 20], [1, 6, 11, 16, 21], 
+		[2, 7, 12, 17, 22], [3, 8, 13, 18, 23], [4, 9, 14, 19, 24]]
+		var diagonalpossiblebingos = [[0, 6, 12, 18, 24], [4, 8, 12, 16, 20]]
+		for possiblehorizontalwinninglines in horizontalpossiblebingos:
+			if possiblehorizontalwinninglines.all(comparray.has) and real_bingo(possiblehorizontalwinninglines):
+				print("Bababababababingoooooo! horizontally!")
+				var horizontalbingo = true # probably gotta make this global later
+				happysfx.play()
+				bingo = true
+			else:
+				if bingo == false:
+					print("incorrect bingo")
+					sadsfx.play()
+					booingsfx.play()
+					youlosesfx.play()
+			
+		for possibleverticalwinninglines in verticalpossiblebingos:
+			if possibleverticalwinninglines.all(comparray.has) and real_bingo(possibleverticalwinninglines):
+				print("Bababababababingoooooo! vertically!")
+				var verticalbingo = true # probably gotta make this global later
+				bingo = true
+				happysfx.play()
+				bingo = true
+			else:
+				if bingo == false:
+					print("incorrect bingo")
+					sadsfx.play()
+					booingsfx.play()
+					youlosesfx.play()
+		for possiblediagonalwinninglines in diagonalpossiblebingos:
+			if possiblediagonalwinninglines.all(comparray.has) and real_bingo(possiblediagonalwinninglines):
+				print("Bababababababingoooooo! diagonally!")
+				var diagonalbingo = true # probably gotta make this global later
+				bingo = true
+				happysfx.play()
+				bingo = true
+			else:
+				if bingo == false:
+					print("incorrect bingo")
+					sadsfx.play()
+					booingsfx.play()
+					youlosesfx.play()
 
 func real_bingo(line: Array) -> bool:
 	for pos in line:
@@ -127,6 +126,7 @@ func real_bingo(line: Array) -> bool:
 		var ball_number = int(btn.text)
 		if not (ball_number in LabelGlobal.callednumbers):
 			return false
+		return true
 	return true
 
 
@@ -284,3 +284,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 					anim.stop()
 					anim.frame = 0
 					anim.visible = false
+
+func _process(delta) -> void:
+	if GlobalStuff.gameover == true:
+		active = false
