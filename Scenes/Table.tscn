@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://1sndk1u16ba0" path="res://Scenes/bingoboard.tscn" id="1_5ervl"]
 [ext_resource type="Script" uid="uid://u8xb7s68bm4r" path="res://Scripts/label.gd" id="2_ab3gw"]
 [ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="3_3tvtu"]
-[ext_resource type="PackedScene" uid="uid://dntokjqed51qk" path="res://Scenes/opboard.tscn" id="4_rv2kk"]
+[ext_resource type="Script" uid="uid://c2pqglaysfbpi" path="res://Scripts/Test.gd" id="4_2kndx"]
 
 [node name="Node2D" type="Node2D" unique_id=1146217752]
 
@@ -32,8 +32,18 @@ anchor_bottom = 0.98717946
 offset_top = 1.0
 offset_bottom = 1.0
 
-[node name="Control2" parent="." unique_id=35180704 instance=ExtResource("4_rv2kk")]
-offset_left = 556.0
-offset_right = 556.0
+[node name="EnemyBoardContainer" type="MarginContainer" parent="." unique_id=748117074]
+offset_left = -56.0
+offset_top = 7.0
+offset_right = 1097.0
+offset_bottom = 113.0
+theme_override_constants/margin_top = 10
+script = ExtResource("4_2kndx")
+spawn_count = 1
+
+[node name="holdsenemieshere" type="HBoxContainer" parent="EnemyBoardContainer" unique_id=677143967]
+layout_mode = 2
+theme_override_constants/separation = 100
+alignment = 1
 
 [connection signal="timeout" from="Label/Timer" to="Label" method="_on_timer_timeout"]
