@@ -177,15 +177,20 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 			for i in range(5):
 				var btn = get_child(i * 5 + 0)
 				var num = int(btn.text)
+				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
 				if num in LabelGlobal.callednumbers:
 					if num in completesquares:
-						print("correct")
+						pass
 					else:
+						comparray.append(pos)
+						completesquares.append(int(btn.text))
 						btn.button_pressed = true
 						anim.visible = true
 						anim.play("cross")
 				else:
+					completesquares.erase(int(btn.text))
+					comparray.erase(pos)
 					btn.button_pressed = false
 					anim.stop()
 					anim.frame = 0
@@ -194,51 +199,64 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 			for i in range(5):
 				var btn = get_child(i * 5 + 1)
 				var num = int(btn.text)
+				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
 				if num in LabelGlobal.callednumbers:
 					if num in completesquares:
-						print("correct")
+						pass
 					else:
+						comparray.append(pos)
+						completesquares.append(int(btn.text))
 						btn.button_pressed = true
 						anim.visible = true
 						anim.play("cross")
 				else:
+					completesquares.erase(int(btn.text))
+					comparray.erase(pos)
 					btn.button_pressed = false
 					anim.stop()
 					anim.frame = 0
 					anim.visible = false
-
 		if (indexgrid % 5) == 2:
 			for i in range(5):
 				var btn = get_child(i * 5 + 2)
 				var num = int(btn.text)
+				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
 				if num in LabelGlobal.callednumbers:
 					if num in completesquares:
-						print("correct")
+						pass
 					else:
+						comparray.append(pos)
+						completesquares.append(int(btn.text))
 						btn.button_pressed = true
 						anim.visible = true
 						anim.play("cross")
 				else:
+					completesquares.erase(int(btn.text))
+					comparray.erase(pos)
 					btn.button_pressed = false
 					anim.stop()
 					anim.frame = 0
 					anim.visible = false
-
 		if (indexgrid % 5) == 3:
 			for i in range(5):
 				var btn = get_child(i * 5 + 3)
 				var num = int(btn.text)
+				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
 				if num in LabelGlobal.callednumbers:
 					if num in completesquares:
-						print("correct")
+						pass
 					else:
+						comparray.append(pos)
+						completesquares.append(int(btn.text))
 						btn.button_pressed = true
 						anim.visible = true
 						anim.play("cross")
 				else:
+					completesquares.erase(int(btn.text))
+					comparray.erase(pos)
 					btn.button_pressed = false
 					anim.stop()
 					anim.frame = 0
@@ -248,15 +266,20 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 			for i in range(5):
 				var btn = get_child(i * 5 + 4)
 				var num = int(btn.text)
+				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
 				if num in LabelGlobal.callednumbers:
 					if num in completesquares:
-						print("correct")
+						pass
 					else:
+						comparray.append(pos)
+						completesquares.append(int(btn.text))
 						btn.button_pressed = true
 						anim.visible = true
 						anim.play("cross")
 				else:
+					completesquares.erase(int(btn.text))
+					comparray.erase(pos)
 					btn.button_pressed = false
 					anim.stop()
 					anim.frame = 0

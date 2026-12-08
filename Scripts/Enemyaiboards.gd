@@ -45,30 +45,12 @@ func _ready() -> void:
 		var button = buttons[(i * 5)+4]
 		button.text = str(number)
 
-	for button in buttons:
-		if button is Button:
-			button.pressed.connect(button_toggled.bind(button))
 
 func _process(delta) -> void:
 	if GlobalStuff.gameover == false:
 		if active == true:
 			checkaiboard()
 
-func button_toggled(button: Button) -> void:
-	var pos = button.get_index()
-	var anim = button.get_node("AnimatedSprite2D")
-	if button.button_pressed:
-		completesquares.append(int(button.text))
-		#free space is 0, need to write that into called by default!
-		comparray.append(pos)
-		anim.visible = true
-		anim.play("cross")
-	else:
-		completesquares.erase(int(button.text))
-		comparray.erase(pos)
-		anim.stop()
-		anim.frame = 0
-		anim.visible = false
 		
 func checkforbingo() -> void:
 	# this is set up so a player can get multiple bingos so I was thinking they
