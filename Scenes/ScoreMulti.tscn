@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cjwa24t15770a"]
+
+[ext_resource type="Script" uid="uid://bjcak5wipehim" path="res://Scripts/ManageScoreMulti.gd" id="1_3gyqy"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4h5xw"]
+
+[node name="ScoreMulti" type="Control" unique_id=817914838]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3gyqy")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=649660534]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=1751200460]
+layout_mode = 2
+theme_override_font_sizes/font_size = 141
+theme_override_styles/normal = SubResource("StyleBoxFlat_4h5xw")
+text = "2"
+horizontal_alignment = 1

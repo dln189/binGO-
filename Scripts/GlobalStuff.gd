@@ -4,6 +4,9 @@ var gameover = false
 var checkforbuy = false
 var active = false
 var callednumbers = [0]
+var numberofwinningopponents = 0
+var doublescore = false
+var halfscore = false
 
 @export var moneyowned = 200
 
