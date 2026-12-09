@@ -172,6 +172,8 @@ func gennumbersO() -> int:
 
 func use_powerup(powerup_id: String, target_button: Button) -> void:
 	var indexgrid = target_button.get_index()
+	if powerup_id == "freeze":
+		get_tree().current_scene.get_node("%NumbersCalled").freeze()
 	if powerup_id == "row check":
 		if (indexgrid % 5) == 0:
 			for i in range(5):

@@ -7,24 +7,25 @@
 
 [node name="Node2D" type="Node2D" unique_id=1146217752]
 
-[node name="Control" parent="." unique_id=1065490410 instance=ExtResource("1_5ervl")]
+[node name="Bingo Board" parent="." unique_id=1065490410 instance=ExtResource("1_5ervl")]
 offset_left = 398.0
 offset_top = 122.99999
 offset_right = 438.0
 offset_bottom = 163.0
 scale = Vector2(0.8, 0.8)
 
-[node name="Label" type="Label" parent="." unique_id=915648063]
+[node name="NumbersCalled" type="Label" parent="." unique_id=915648063]
+unique_name_in_owner = true
 offset_right = 40.0
-offset_bottom = 23.0
+offset_bottom = 78.0
 theme_override_font_sizes/font_size = 57
 script = ExtResource("2_ab3gw")
 
-[node name="Timer" type="Timer" parent="Label" unique_id=24042838]
+[node name="Call cooldown" type="Timer" parent="NumbersCalled" unique_id=24042838]
 wait_time = 1.162
 autostart = true
 
-[node name="Control" parent="Label" unique_id=1217815479 instance=ExtResource("3_3tvtu")]
+[node name="Control" parent="NumbersCalled" unique_id=1217815479 instance=ExtResource("3_3tvtu")]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = -0.012820513
@@ -39,11 +40,11 @@ offset_right = 1097.0
 offset_bottom = 113.0
 theme_override_constants/margin_top = 10
 script = ExtResource("4_2kndx")
-spawn_count = 1
+spawn_count = 4
 
 [node name="holdsenemieshere" type="HBoxContainer" parent="EnemyBoardContainer" unique_id=677143967]
 layout_mode = 2
 theme_override_constants/separation = 100
 alignment = 1
 
-[connection signal="timeout" from="Label/Timer" to="Label" method="_on_timer_timeout"]
+[connection signal="timeout" from="NumbersCalled/Call cooldown" to="NumbersCalled" method="_on_timer_timeout"]
