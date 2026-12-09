@@ -1,5 +1,4 @@
 extends GridContainer
-var active = true
 var rng = RandomNumberGenerator.new()
 var numbers = []
 var random = 0
@@ -48,7 +47,7 @@ func _ready() -> void:
 
 func _process(delta) -> void:
 	if GlobalStuff.gameover == false:
-		if active == true:
+		if GlobalStuff.active == true:
 			checkaiboard()
 
 		
@@ -92,7 +91,7 @@ func checkaiboard() -> void:
 		var btn = buttons[pos]
 		if btn is Button:
 			var ball_number = int(btn.text)
-			if ball_number in LabelGlobal.callednumbers:
+			if ball_number in GlobalStuff.callednumbers:
 				if pos not in markednumbers:
 					markednumbers.append(pos)
 					var anim = buttons[pos].get_node("AnimatedSprite2D")
@@ -107,7 +106,7 @@ func real_bingo(line: Array) -> bool:
 	for pos in line:
 		var btn = get_child(pos)
 		var ball_number = int(btn.text)
-		if not (ball_number in LabelGlobal.callednumbers):
+		if not (ball_number in GlobalStuff.callednumbers):
 			return false
 	return true
 

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dt65a0ffr7yje"]
+
+[ext_resource type="Script" uid="uid://dow10hku4b8n7" path="res://Scripts/PlayStartTextAnim.gd" id="1_tdh8d"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gf7yt"]
+
+[node name="GameStart" type="Control" unique_id=981886103]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tdh8d")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1847388127]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=155137094]
+layout_mode = 2
+theme_override_font_sizes/font_size = 141
+theme_override_styles/normal = SubResource("StyleBoxFlat_gf7yt")
+text = "binGO!"
+horizontal_alignment = 1

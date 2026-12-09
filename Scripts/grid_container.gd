@@ -5,7 +5,6 @@ var random = 0
 var completesquares = []
 var comparray = []
 var bingo = false
-var active = true
 @onready var crossingoutsfx = $Crossingoutsfxfinal
 @onready var sadsfx = $Sad
 @onready var happysfx = $Celebration
@@ -53,7 +52,7 @@ func _ready() -> void:
 
 
 func button_toggled(button: Button) -> void:
-	if active == true:
+	if GlobalStuff.active == true:
 #	if Enemyaiboards.gameover == false:
 		crossingoutsfx.play()
 		var pos = button.get_index()
@@ -72,7 +71,7 @@ func button_toggled(button: Button) -> void:
 			anim.visible = false
 		
 func _on_button_pressed() -> void:
-	if active == true:
+	if GlobalStuff.active == true:
 		# this is set up so a player can get multiple bingos so I was thinking they
 		# can get a bonus if they have multiple, e.g a horizontal and vertical through the middle lines 
 		var horizontalpossiblebingos = [[0, 1, 2, 3, 4], [5, 6, 7, 8, 9], [10, 11, 12, 13, 14],
@@ -124,7 +123,7 @@ func real_bingo(line: Array) -> bool:
 	for pos in line:
 		var btn = get_child(pos)
 		var ball_number = int(btn.text)
-		if not (ball_number in LabelGlobal.callednumbers):
+		if not (ball_number in GlobalStuff.callednumbers):
 			return false
 		return true
 	return true
@@ -182,7 +181,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 				var num = int(btn.text)
 				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
-				if num in LabelGlobal.callednumbers:
+				if num in GlobalStuff.callednumbers:
 					if num in completesquares:
 						pass
 					else:
@@ -204,7 +203,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 				var num = int(btn.text)
 				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
-				if num in LabelGlobal.callednumbers:
+				if num in GlobalStuff.callednumbers:
 					if num in completesquares:
 						pass
 					else:
@@ -226,7 +225,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 				var num = int(btn.text)
 				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
-				if num in LabelGlobal.callednumbers:
+				if num in GlobalStuff.callednumbers:
 					if num in completesquares:
 						pass
 					else:
@@ -248,7 +247,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 				var num = int(btn.text)
 				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
-				if num in LabelGlobal.callednumbers:
+				if num in GlobalStuff.callednumbers:
 					if num in completesquares:
 						pass
 					else:
@@ -270,7 +269,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 				var num = int(btn.text)
 				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
-				if num in LabelGlobal.callednumbers:
+				if num in GlobalStuff.callednumbers:
 					if num in completesquares:
 						pass
 					else:
@@ -293,7 +292,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 				var num = int(btn.text)
 				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
-				if num in LabelGlobal.callednumbers:
+				if num in GlobalStuff.callednumbers:
 					if num in completesquares:
 						pass
 					else:
@@ -315,7 +314,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 				var num = int(btn.text)
 				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
-				if num in LabelGlobal.callednumbers:
+				if num in GlobalStuff.callednumbers:
 					if num in completesquares:
 						pass
 					else:
@@ -337,7 +336,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 				var num = int(btn.text)
 				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
-				if num in LabelGlobal.callednumbers:
+				if num in GlobalStuff.callednumbers:
 					if num in completesquares:
 						pass
 					else:
@@ -359,7 +358,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 				var num = int(btn.text)
 				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
-				if num in LabelGlobal.callednumbers:
+				if num in GlobalStuff.callednumbers:
 					if num in completesquares:
 						pass
 					else:
@@ -382,7 +381,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 				var num = int(btn.text)
 				var pos = btn.get_index()
 				var anim = btn.get_node("AnimatedSprite2D")
-				if num in LabelGlobal.callednumbers:
+				if num in GlobalStuff.callednumbers:
 					if num in completesquares:
 						pass
 					else:
@@ -401,4 +400,4 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 
 func _process(delta) -> void:
 	if GlobalStuff.gameover == true:
-		active = false
+		GlobalStuff.active = false
