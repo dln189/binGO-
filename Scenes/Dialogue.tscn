@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://dk1as232bbncd"]
+
+[ext_resource type="Script" uid="uid://1w7fylbbu6hp" path="res://Scripts/Dialoguescript.gd" id="1_cq6to"]
+[ext_resource type="Texture2D" uid="uid://dbsyomxmjaqh5" path="res://SpritesTemp/textbg.png" id="2_cq6to"]
+[ext_resource type="Texture2D" uid="uid://drymhvqfmtj6q" path="res://SpritesTemp/coin.png" id="2_vqc68"]
+
+[node name="Dialogue" type="Control" unique_id=1746848220]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cq6to")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=733495184]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 335
+theme_override_constants/margin_right = 102
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1607698822]
+layout_mode = 2
+
+[node name="imgcontainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=1909462170]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer/imgcontainer" unique_id=1794285745]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_vqc68")
+
+[node name="textcontainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=633930444]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer/textcontainer" unique_id=1098023680]
+custom_minimum_size = Vector2(700, 150)
+layout_mode = 2
+texture = ExtResource("2_cq6to")
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/textcontainer" unique_id=1546495937]
+layout_mode = 2
+text = "Temporary text Temporary text Temporary text Temporary text Temporary text Temporary text Temporary text "
+autowrap_mode = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/textcontainer" unique_id=2065791671]
+layout_mode = 2
+theme_override_constants/margin_left = 21
