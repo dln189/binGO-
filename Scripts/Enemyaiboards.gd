@@ -86,6 +86,7 @@ func checkforbingo() -> void:
 
 
 func checkaiboard() -> void:
+	
 	for pos in range(buttons.size()):
 	#for pos in line:
 		var btn = buttons[pos]
