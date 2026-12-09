@@ -5,30 +5,28 @@ var colom
 var call
 var called = []
 var calledvers2 = []
-var callednumbers = [0]
 var check1 = 0
 var check2 = 0
 var check3 = 0
 var check4 = 0
 var check5 = 0
 var totalchecks = 0
-var active = true
 
 func _process(delta) -> void:
 	pass
 
 func freeze() -> void:
 	print("freeze")
-	active = false
+	GlobalStuff.active = false
 	await get_tree().create_timer(5).timeout
-	active = true
+	GlobalStuff.active = true
 	
 func _on_timer_timeout() -> void:
-	if active == true:
+	if GlobalStuff.active == true:
 		if totalchecks <5:
 			if totalchecks == 5:
 				print("All numbers have been called!")
-				active = false
+				GlobalStuff.active = false
 			call = rng.randi_range(1, 75)
 			if called.has(call):
 				_on_timer_timeout()
@@ -38,7 +36,7 @@ func _on_timer_timeout() -> void:
 					if check1 == 15:
 						totalchecks = totalchecks + 1
 					text = str(call)+"B"
-					LabelGlobal.callednumbers.append(call)
+					GlobalStuff.callednumbers.append(call)
 					called.append(call)
 					calledvers2.append(text)
 				elif call <= 30:
@@ -46,7 +44,7 @@ func _on_timer_timeout() -> void:
 					if check2 == 15:
 						totalchecks = totalchecks + 1
 					text = str(call)+"I"
-					LabelGlobal.callednumbers.append(call)
+					GlobalStuff.callednumbers.append(call)
 					called.append(call)
 					calledvers2.append(text)
 				elif call <= 45:
@@ -54,7 +52,7 @@ func _on_timer_timeout() -> void:
 					if check3 == 15:
 						totalchecks = totalchecks + 1
 					text = str(call)+"N"
-					LabelGlobal.callednumbers.append(call)
+					GlobalStuff.callednumbers.append(call)
 					called.append(call)
 					calledvers2.append(text)
 				elif call <= 60:
@@ -62,7 +60,7 @@ func _on_timer_timeout() -> void:
 					if check4 == 15:
 						totalchecks = totalchecks + 1
 					text = str(call)+"G"
-					LabelGlobal.callednumbers.append(call)
+					GlobalStuff.callednumbers.append(call)
 					called.append(call)
 					calledvers2.append(text)
 				elif call <= 75:
@@ -70,7 +68,7 @@ func _on_timer_timeout() -> void:
 					if check5 == 15:
 						totalchecks = totalchecks + 1
 					text = str(call)+"O"
-					LabelGlobal.callednumbers.append(call)
+					GlobalStuff.callednumbers.append(call)
 					called.append(call)
 					calledvers2.append(text)
 				else: 

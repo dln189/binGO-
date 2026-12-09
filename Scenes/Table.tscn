@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://u8xb7s68bm4r" path="res://Scripts/label.gd" id="2_ab3gw"]
 [ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="3_3tvtu"]
 [ext_resource type="Script" uid="uid://c2pqglaysfbpi" path="res://Scripts/Test.gd" id="4_2kndx"]
+[ext_resource type="PackedScene" uid="uid://dt65a0ffr7yje" path="res://Scenes/GameStart.tscn" id="6_oeoac"]
 
 [node name="Node2D" type="Node2D" unique_id=1146217752]
 
@@ -29,6 +30,7 @@ theme_override_font_sizes/font_size = 57
 script = ExtResource("2_ab3gw")
 
 [node name="Call cooldown" type="Timer" parent="NumbersCalled" unique_id=24042838]
+wait_time = 0.453
 autostart = true
 
 [node name="Control" parent="NumbersCalled" unique_id=1217815479 instance=ExtResource("3_3tvtu")]
@@ -52,5 +54,11 @@ spawn_count = 4
 layout_mode = 2
 theme_override_constants/separation = 100
 alignment = 1
+
+[node name="GameStart" parent="." unique_id=981886103 instance=ExtResource("6_oeoac")]
+offset_left = 575.0
+offset_top = 285.0
+offset_right = 575.0
+offset_bottom = 285.0
 
 [connection signal="timeout" from="NumbersCalled/Call cooldown" to="NumbersCalled" method="_on_timer_timeout"]
