@@ -42,7 +42,4 @@ func _drop_data(_at_position: Vector2, data: Variant) -> void:
 	source.icon.texture = temp
 
 func consume_item() -> void:
-	powerups -= 1
-	count_label.text = str(powerups)
-	if powerups == 0:
-		icon.texture = null
+	pass
