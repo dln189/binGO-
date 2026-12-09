@@ -18,7 +18,7 @@ func _get_drag_data(_at_position: Vector2) -> Variant:
 	c.add_child(preview)
 	preview.position -= Vector2(40, 40)
 	preview.self_modulate = Color.TRANSPARENT
-	c.modulate = Color(c.modulate, 0.5)
+	c.modulate = Color(c.modulate,)
 	set_drag_preview(c)
 
 	# Return a dictionary with the item info and a reference to this slot

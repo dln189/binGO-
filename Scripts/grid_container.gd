@@ -172,9 +172,121 @@ func gennumbersO() -> int:
 
 func use_powerup(powerup_id: String, target_button: Button) -> void:
 	var indexgrid = target_button.get_index()
+	var row = indexgrid / 5
 	if powerup_id == "freeze":
 		get_tree().current_scene.get_node("%NumbersCalled").freeze()
 	if powerup_id == "row check":
+		if row == 0:
+			for i in range(5):
+				var btn = get_child(row * 5 + i)
+				var num = int(btn.text)
+				var pos = btn.get_index()
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						pass
+					else:
+						comparray.append(pos)
+						completesquares.append(int(btn.text))
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					completesquares.erase(int(btn.text))
+					comparray.erase(pos)
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false
+		if row == 1:
+			for i in range(5):
+				var btn = get_child(row * 5 + i)
+				var num = int(btn.text)
+				var pos = btn.get_index()
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						pass
+					else:
+						comparray.append(pos)
+						completesquares.append(int(btn.text))
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					completesquares.erase(int(btn.text))
+					comparray.erase(pos)
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false
+		if row == 2:
+			for i in range(5):
+				var btn = get_child(row * 5 + i)
+				var num = int(btn.text)
+				var pos = btn.get_index()
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						pass
+					else:
+						comparray.append(pos)
+						completesquares.append(int(btn.text))
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					completesquares.erase(int(btn.text))
+					comparray.erase(pos)
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false
+		if row == 3:
+			for i in range(5):
+				var btn = get_child(row * 5 + i)
+				var num = int(btn.text)
+				var pos = btn.get_index()
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						pass
+					else:
+						comparray.append(pos)
+						completesquares.append(int(btn.text))
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					completesquares.erase(int(btn.text))
+					comparray.erase(pos)
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false
+		if row == 4:
+			for i in range(5):
+				var btn = get_child(row * 5 + i)
+				var num = int(btn.text)
+				var pos = btn.get_index()
+				var anim = btn.get_node("AnimatedSprite2D")
+				if num in LabelGlobal.callednumbers:
+					if num in completesquares:
+						pass
+					else:
+						comparray.append(pos)
+						completesquares.append(int(btn.text))
+						btn.button_pressed = true
+						anim.visible = true
+						anim.play("cross")
+				else:
+					completesquares.erase(int(btn.text))
+					comparray.erase(pos)
+					btn.button_pressed = false
+					anim.stop()
+					anim.frame = 0
+					anim.visible = false
+	if powerup_id == "colom check":
 		if (indexgrid % 5) == 0:
 			for i in range(5):
 				var btn = get_child(i * 5 + 0)
