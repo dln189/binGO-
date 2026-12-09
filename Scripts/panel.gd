@@ -42,19 +42,4 @@ func _drop_data(_at_position: Vector2, data: Variant) -> void:
 	source.icon.texture = temp
 
 func consume_item() -> void:
-	powerups -= 1
-	count_label.text = str(powerups)
-	if powerups == 0:
-		icon.texture = null
-
-func purchase_item() -> void:
-#	if GlobalStuff.checkforbuy == true:
-		print("hello")
-		powerups += 1
-		count_label.text = str(powerups)
-		GlobalStuff.deactivecheckforbuy()
-		
-
-func _process(delta) -> void:
-	if GlobalStuff.checkforbuy == true:
-		purchase_item()
+	pass

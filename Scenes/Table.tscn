@@ -1,11 +1,18 @@
 [gd_scene format=3 uid="uid://c0b2xrqo7vlej"]
 
+[ext_resource type="Texture2D" uid="uid://p6wt04ijg5gd" path="res://SpritesTemp/backroundbingo1.png" id="1_2kndx"]
 [ext_resource type="PackedScene" uid="uid://1sndk1u16ba0" path="res://Scenes/bingoboard.tscn" id="1_5ervl"]
 [ext_resource type="Script" uid="uid://u8xb7s68bm4r" path="res://Scripts/label.gd" id="2_ab3gw"]
 [ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="3_3tvtu"]
 [ext_resource type="Script" uid="uid://c2pqglaysfbpi" path="res://Scripts/Test.gd" id="4_2kndx"]
 
 [node name="Node2D" type="Node2D" unique_id=1146217752]
+
+[node name="Backround" type="TextureRect" parent="." unique_id=1100717963]
+texture_filter = 1
+offset_right = 1150.2222
+offset_bottom = 647.0
+texture = ExtResource("1_2kndx")
 
 [node name="Bingo Board" parent="." unique_id=1065490410 instance=ExtResource("1_5ervl")]
 offset_left = 398.0

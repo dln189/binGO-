@@ -1,10 +1,24 @@
 [gd_scene format=3 uid="uid://bm6w88myq510h"]
 
 [ext_resource type="Script" uid="uid://cybtgpuuob78u" path="res://Scripts/panel.gd" id="1_psafj"]
+[ext_resource type="Script" uid="uid://ccwqq2lfos321" path="res://Scripts/tooltips.gd" id="1_sd8fj"]
 [ext_resource type="Texture2D" uid="uid://4vhhq3n7sj7g" path="res://SpritesTemp/icon.svg" id="2_5tt2m"]
 [ext_resource type="Texture2D" uid="uid://dc5mwkcei314k" path="res://SpritesTemp/lightning.png" id="2_yxepq"]
 [ext_resource type="Texture2D" uid="uid://bncmkl20obdtk" path="res://SpritesTemp/clock.png" id="3_0n8tc"]
 [ext_resource type="Texture2D" uid="uid://cs7byxn7ej2q0" path="res://SpritesTemp/magnifyingglass.png" id="4_k1vlg"]
+[ext_resource type="Texture2D" uid="uid://dw4nw42etsixh" path="res://SpritesTemp/catphonebad.png" id="5_c5ffv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sd8fj"]
+bg_color = Color(0.20152655, 0.20152661, 0.20152646, 0.6039216)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.15487596, 0.154876, 0.15487596, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
 
 [node name="Control" type="Control" unique_id=1217815479]
 layout_mode = 3
@@ -13,6 +27,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_sd8fj")
 metadata/_edit_use_anchors_ = true
 
 [node name="Panel" type="Panel" parent="." unique_id=406247875]
@@ -131,7 +146,8 @@ text = "3"
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
-powerup_id = "snap"
+powerup_id = "phone"
+powerups = 5
 
 [node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Panel4" unique_id=922037088]
 texture_filter = 1
@@ -145,7 +161,7 @@ offset_right = -8.0
 offset_bottom = -9.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_5tt2m")
+texture = ExtResource("5_c5ffv")
 expand_mode = 1
 stretch_mode = 6
 
@@ -270,3 +286,23 @@ grow_horizontal = 2
 grow_vertical = 2
 expand_mode = 1
 stretch_mode = 6
+
+[node name="Tooltip" type="PanelContainer" parent="." unique_id=1687892417]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 125.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_sd8fj")
+
+[node name="MarginContainer" type="MarginContainer" parent="Tooltip" unique_id=1192113109]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 74
+
+[node name="Label" type="Label" parent="Tooltip/MarginContainer" unique_id=259906398]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+horizontal_alignment = 1
+autowrap_mode = 2
