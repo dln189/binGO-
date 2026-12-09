@@ -85,6 +85,7 @@ func _on_button_pressed() -> void:
 				var horizontalbingo = true # probably gotta make this global later
 				happysfx.play()
 				bingo = true
+				GlobalStuff.doublescore = true
 			else:
 				if bingo == false:
 					print("incorrect bingo")
@@ -99,6 +100,7 @@ func _on_button_pressed() -> void:
 				bingo = true
 				happysfx.play()
 				bingo = true
+				GlobalStuff.doublescore = true
 			else:
 				if bingo == false:
 					print("incorrect bingo")
@@ -112,6 +114,7 @@ func _on_button_pressed() -> void:
 				bingo = true
 				happysfx.play()
 				bingo = true
+				GlobalStuff.doublescore = true
 			else:
 				if bingo == false:
 					print("incorrect bingo")

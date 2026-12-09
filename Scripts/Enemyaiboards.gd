@@ -7,6 +7,7 @@ var comparray = []
 var bingo = false
 var markednumbers = []
 var buttons = []
+var stop = false
 
 @export var bingomessage = Label
 # Called when the node enters the scene tree for the first time.
@@ -47,7 +48,7 @@ func _ready() -> void:
 
 func _process(delta) -> void:
 	if GlobalStuff.gameover == false:
-		if GlobalStuff.active == true:
+		if stop == false:
 			checkaiboard()
 
 		
@@ -62,26 +63,32 @@ func checkforbingo() -> void:
 	for possiblehorizontalwinninglines in horizontalpossiblebingos:
 		if possiblehorizontalwinninglines.all(markednumbers.has):
 			print("Bababababababingoooooo! horizontally!")
+			GlobalStuff.numberofwinningopponents = GlobalStuff.numberofwinningopponents + 1
 			var enemyhorizontalbingo = true # probably gotta make this global later
 			bingo = true
-			GlobalStuff.gameover = true
+			stop = true
+			GlobalStuff.halfscore = true
 		
 	for possibleverticalwinninglines in verticalpossiblebingos:
 		if possibleverticalwinninglines.all(markednumbers.has):
 			print("Bababababababingoooooo! vertically!")
+			GlobalStuff.numberofwinningopponents = GlobalStuff.numberofwinningopponents + 1
 			var enemyverticalbingo = true # probably gotta make this global later
 			bingo = true
 			bingo = true
-			GlobalStuff.gameover = true
+			stop = true
+			GlobalStuff.halfscore = true
 
 
 	for possiblediagonalwinninglines in diagonalpossiblebingos:
 		if possiblediagonalwinninglines.all(markednumbers.has):
 			print("Bababababababingoooooo! diagonally!")
+			GlobalStuff.numberofwinningopponents = GlobalStuff.numberofwinningopponents + 1
 			var enemydiagonalbingo = true # probably gotta make this global later
 			bingo = true
 			bingo = true
-			GlobalStuff.gameover = true
+			stop = true
+			GlobalStuff.halfscore = true
 
 
 func checkaiboard() -> void:
