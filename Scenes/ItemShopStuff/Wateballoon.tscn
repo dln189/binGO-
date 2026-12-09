@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://tsv35v8xgjob"]
+
+[ext_resource type="Script" uid="uid://blivnqfpornnr" path="res://Scripts/BuyPowerUp.gd" id="1_xjqc5"]
+[ext_resource type="Texture2D" uid="uid://cjitpfhoabq1b" path="res://SpritesTemp/waterballoon2.png" id="2_xms2c"]
+[ext_resource type="Texture2D" uid="uid://drymhvqfmtj6q" path="res://SpritesTemp/coin.png" id="3_arvwi"]
+
+[node name="SellItem" type="Control" unique_id=234224669 node_paths=PackedStringArray("card_frame", "costlabel")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xjqc5")
+card_frame = NodePath("TextureRect")
+costlabel = NodePath("TextureRect/Label")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=186405281]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_xms2c")
+
+[node name="Label" type="Label" parent="TextureRect" unique_id=1497788134]
+layout_mode = 0
+offset_left = 23.0
+offset_top = 41.0
+offset_right = 63.0
+offset_bottom = 64.0
+text = "100"
+
+[node name="TextureRect" type="TextureRect" parent="TextureRect/Label" unique_id=746354203]
+layout_mode = 0
+offset_left = -21.0
+offset_top = 2.0
+offset_right = 11.0
+offset_bottom = 34.0
+scale = Vector2(0.64, 0.65911806)
+texture = ExtResource("3_arvwi")
+stretch_mode = 3

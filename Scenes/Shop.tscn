@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bjgfyxwhxnwce"]
+
+[ext_resource type="Texture2D" uid="uid://dx64bx06haal8" path="res://SpritesTemp/Screenshot 2026-12-09 145109.png" id="2_i4qx4"]
+[ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="2_lagin"]
+[ext_resource type="PackedScene" uid="uid://tsv35v8xgjob" path="res://Scenes/ItemShopStuff/Wateballoon.tscn" id="4_i4qx4"]
+
+[node name="Shop" type="Control" unique_id=1691903983]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Screenshot20261209145109" type="Sprite2D" parent="." unique_id=338844159]
+visible = false
+position = Vector2(575, 323)
+scale = Vector2(1.127451, 1)
+texture = ExtResource("2_i4qx4")
+
+[node name="Control" parent="." unique_id=1217815479 instance=ExtResource("2_lagin")]
+layout_mode = 1
+mouse_filter = 2
+
+[node name="SellItem" parent="." unique_id=234224669 instance=ExtResource("4_i4qx4")]
+layout_mode = 1
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
