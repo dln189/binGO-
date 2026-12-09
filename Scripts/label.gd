@@ -18,6 +18,7 @@ func _process(delta) -> void:
 	pass
 
 func freeze() -> void:
+	print("freeze")
 	active = false
 	await get_tree().create_timer(5).timeout
 	active = true

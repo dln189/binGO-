@@ -22,7 +22,6 @@ theme_override_font_sizes/font_size = 57
 script = ExtResource("2_ab3gw")
 
 [node name="Call cooldown" type="Timer" parent="NumbersCalled" unique_id=24042838]
-wait_time = 1.162
 autostart = true
 
 [node name="Control" parent="NumbersCalled" unique_id=1217815479 instance=ExtResource("3_3tvtu")]
