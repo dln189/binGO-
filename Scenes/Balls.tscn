@@ -1,0 +1,180 @@
+[gd_scene format=3 uid="uid://whhvr24nd5jj"]
+
+[ext_resource type="Texture2D" uid="uid://dt3vixeqxvdfr" path="res://SpritesTemp/ballmachinething.png" id="1_aafwo"]
+[ext_resource type="Texture2D" uid="uid://bhtitsk60ovif" path="res://SpritesTemp/Balls/BlueBall.png" id="2_s4jbr"]
+[ext_resource type="Script" uid="uid://qbtwwlb2lmw5" path="res://Scripts/BallCode.gd" id="3_s4jbr"]
+[ext_resource type="Texture2D" uid="uid://dtyrsnhn3vbj0" path="res://SpritesTemp/Balls/reball.png" id="4_y77ei"]
+[ext_resource type="Texture2D" uid="uid://b7xq6hg6y4t8a" path="res://SpritesTemp/Balls/yellowball.png" id="5_ov7qs"]
+[ext_resource type="Texture2D" uid="uid://b1246b8yk2y3t" path="res://SpritesTemp/Balls/greenball.png" id="6_hy2pm"]
+[ext_resource type="Texture2D" uid="uid://bm4qmt48mx47a" path="res://SpritesTemp/Balls/OrangeBall.png" id="7_vckwc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_blt2q"]
+atlas = ExtResource("1_aafwo")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4sf3c"]
+atlas = ExtResource("1_aafwo")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2jkt6"]
+atlas = ExtResource("1_aafwo")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y77ei"]
+atlas = ExtResource("1_aafwo")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ov7qs"]
+atlas = ExtResource("1_aafwo")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hy2pm"]
+atlas = ExtResource("1_aafwo")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vckwc"]
+atlas = ExtResource("1_aafwo")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5brml"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_blt2q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4sf3c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2jkt6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y77ei")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ov7qs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hy2pm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vckwc")
+}],
+"loop": 1,
+"name": &"balls",
+"speed": 13.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Balls" type="Control" unique_id=2078641620]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_s4jbr")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1895629750]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="MarginContainer" unique_id=1648580846]
+position = Vector2(60, 60)
+scale = Vector2(1.5, 1.5)
+sprite_frames = SubResource("SpriteFrames_5brml")
+animation = &"balls"
+frame_progress = 0.4704432
+
+[node name="Blueball" type="Sprite2D" parent="MarginContainer" unique_id=1053641757]
+visible = false
+position = Vector2(140, 69)
+scale = Vector2(2, 2)
+texture = ExtResource("2_s4jbr")
+
+[node name="Label" type="Label" parent="MarginContainer/Blueball" unique_id=1746696160]
+offset_left = -20.0
+offset_top = -11.333334
+offset_right = 20.0
+offset_bottom = 11.666666
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "G36"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Redball2" type="Sprite2D" parent="MarginContainer" unique_id=1535428021]
+visible = false
+position = Vector2(140, 69)
+scale = Vector2(2, 2)
+texture = ExtResource("4_y77ei")
+
+[node name="Label" type="Label" parent="MarginContainer/Redball2" unique_id=1235641170]
+offset_left = -20.0
+offset_top = -11.333334
+offset_right = 20.0
+offset_bottom = 11.666666
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "G36"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Yellowball3" type="Sprite2D" parent="MarginContainer" unique_id=464687757]
+visible = false
+position = Vector2(140, 69)
+scale = Vector2(2, 2)
+texture = ExtResource("5_ov7qs")
+
+[node name="Label" type="Label" parent="MarginContainer/Yellowball3" unique_id=37223655]
+offset_left = -20.0
+offset_top = -11.333334
+offset_right = 20.0
+offset_bottom = 11.666666
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "G36"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Greenball4" type="Sprite2D" parent="MarginContainer" unique_id=138750943]
+visible = false
+position = Vector2(140, 69)
+scale = Vector2(2, 2)
+texture = ExtResource("6_hy2pm")
+
+[node name="Label" type="Label" parent="MarginContainer/Greenball4" unique_id=274661424]
+offset_left = -20.0
+offset_top = -11.333334
+offset_right = 20.0
+offset_bottom = 11.666666
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "G36"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Orangeball5" type="Sprite2D" parent="MarginContainer" unique_id=109873336]
+visible = false
+position = Vector2(140, 69)
+scale = Vector2(2, 2)
+texture = ExtResource("7_vckwc")
+
+[node name="Label" type="Label" parent="MarginContainer/Orangeball5" unique_id=1883835877]
+offset_left = -20.0
+offset_top = -11.333334
+offset_right = 20.0
+offset_bottom = 11.666666
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "G36"
+horizontal_alignment = 1
+vertical_alignment = 1

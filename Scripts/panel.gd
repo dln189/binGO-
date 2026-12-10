@@ -53,7 +53,6 @@ func consume_item() -> void:
 		
 func purchase_item() -> void:
 #	if GlobalStuff.checkforbuy == true:
-		print("hello")
 		powerups += 1
 		count_label.text = str(powerups)
 		GlobalStuff.deactivecheckforbuy()
