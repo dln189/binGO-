@@ -290,6 +290,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 					anim.visible = false
 	if powerup_id == "colom check":
 		if (indexgrid % 5) == 0:
+			GlobalStuff.flash_requested.emit(indexgrid)
 			for i in range(5):
 				var btn = get_child(i * 5 + 0)
 				var num = int(btn.text)
@@ -312,6 +313,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 					anim.frame = 0
 					anim.visible = false
 		if (indexgrid % 5) == 1:
+			GlobalStuff.flash_requested.emit(indexgrid)
 			for i in range(5):
 				var btn = get_child(i * 5 + 1)
 				var num = int(btn.text)
@@ -334,6 +336,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 					anim.frame = 0
 					anim.visible = false
 		if (indexgrid % 5) == 2:
+			GlobalStuff.flash_requested.emit(indexgrid)
 			for i in range(5):
 				var btn = get_child(i * 5 + 2)
 				var num = int(btn.text)
@@ -356,6 +359,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 					anim.frame = 0
 					anim.visible = false
 		if (indexgrid % 5) == 3:
+			GlobalStuff.flash_requested.emit(indexgrid)
 			for i in range(5):
 				var btn = get_child(i * 5 + 3)
 				var num = int(btn.text)
@@ -379,6 +383,7 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 					anim.visible = false
 
 		if (indexgrid % 5) == 4:
+			GlobalStuff.flash_requested.emit(indexgrid)
 			for i in range(5):
 				var btn = get_child(i * 5 + 4)
 				var num = int(btn.text)
