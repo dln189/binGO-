@@ -51,3 +51,15 @@ func consume_item() -> void:
 		icon.texture = null
 		powerup_id = ""
 		
+func purchase_item() -> void:
+#	if GlobalStuff.checkforbuy == true:
+		print("hello")
+		powerups += 1
+		count_label.text = str(powerups)
+		GlobalStuff.deactivecheckforbuy()
+		
+
+func _process(delta) -> void:
+	if GlobalStuff.checkforbuy == true:
+		if GlobalStuff.checkforwhattobuy == powerup_id:
+			purchase_item()
