@@ -61,4 +61,5 @@ func purchase_item() -> void:
 
 func _process(delta) -> void:
 	if GlobalStuff.checkforbuy == true:
-		purchase_item()
+		if GlobalStuff.checkforwhattobuy == powerup_id:
+			purchase_item()

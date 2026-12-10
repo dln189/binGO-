@@ -11,7 +11,7 @@ var tutorial = false
 var startgame = false
 var dialogueactive = false
 var usedthunderfortutorial = false
-
+var checkforwhattobuy = ""
 @export var moneyowned = 200
 
 func _process(delta) -> void:
@@ -22,3 +22,8 @@ func activecheckforbuy() -> void:
 
 func deactivecheckforbuy() -> void:
 	checkforbuy = false
+	checkforwhattobuy = ""
+
+func buy_powerup(id: String) -> void:
+	checkforwhattobuy = id
+	checkforbuy = true

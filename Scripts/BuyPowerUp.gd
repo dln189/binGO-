@@ -3,6 +3,7 @@ class_name SellCard
 
 @export var card_frame: TextureRect # image of item
 @export var costlabel: Label
+@export var powerup_id := ""
 var hovering: bool # checks if mouse hover item
 
 # Called when the node enters the scene tree for the first time.
@@ -35,6 +36,7 @@ func _input(event) -> void:
 				print("Wow you are a rich man!")
 				GlobalStuff.moneyowned = GlobalStuff.moneyowned - cost
 				GlobalStuff.activecheckforbuy()
+				GlobalStuff.buy_powerup(powerup_id)
 				print(GlobalStuff.moneyowned)
 			elif GlobalStuff.moneyowned <= cost:
 				print("Ha, you are a poor chud")

@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bnd8nlynpbq6o"]
+
+[ext_resource type="Texture2D" uid="uid://dc5mwkcei314k" path="res://SpritesTemp/lightning.png" id="1_0gku5"]
+[ext_resource type="Script" uid="uid://blivnqfpornnr" path="res://Scripts/BuyPowerUp.gd" id="1_23scn"]
+[ext_resource type="Texture2D" uid="uid://drymhvqfmtj6q" path="res://SpritesTemp/coin.png" id="2_23scn"]
+
+[node name="Lightningboltpurchase" type="Control" unique_id=822610949 node_paths=PackedStringArray("card_frame", "costlabel")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_23scn")
+card_frame = NodePath("TextureRect")
+costlabel = NodePath("TextureRect/Label")
+powerup_id = "colom check"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1438079094]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_0gku5")
+
+[node name="Label" type="Label" parent="TextureRect" unique_id=1432462405]
+layout_mode = 0
+offset_left = 23.0
+offset_top = 41.0
+offset_right = 63.0
+offset_bottom = 64.0
+text = "100"
+
+[node name="TextureRect" type="TextureRect" parent="TextureRect/Label" unique_id=2117114804]
+layout_mode = 0
+offset_left = -21.0
+offset_top = 2.0
+offset_right = 11.0
+offset_bottom = 34.0
+scale = Vector2(0.64, 0.65911806)
+texture = ExtResource("2_23scn")
+stretch_mode = 3

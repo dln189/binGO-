@@ -14,6 +14,7 @@ grow_vertical = 2
 script = ExtResource("1_xjqc5")
 card_frame = NodePath("TextureRect")
 costlabel = NodePath("TextureRect/Label")
+powerup_id = "splash"
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=186405281]
 layout_mode = 0

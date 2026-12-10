@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://du7dhm5akjudj"]
+
+[ext_resource type="Script" uid="uid://blivnqfpornnr" path="res://Scripts/BuyPowerUp.gd" id="1_6t7wy"]
+[ext_resource type="Texture2D" uid="uid://bncmkl20obdtk" path="res://SpritesTemp/clock.png" id="2_bmthe"]
+[ext_resource type="Texture2D" uid="uid://drymhvqfmtj6q" path="res://SpritesTemp/coin.png" id="3_m4jxo"]
+
+[node name="ClockShop" type="Control" unique_id=1074138070 node_paths=PackedStringArray("card_frame", "costlabel")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6t7wy")
+card_frame = NodePath("TextureRect")
+costlabel = NodePath("TextureRect/Label")
+powerup_id = "freeze"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1567757453]
+layout_mode = 0
+offset_left = -1.0
+offset_right = 39.0
+offset_bottom = 40.0
+texture = ExtResource("2_bmthe")
+
+[node name="Label" type="Label" parent="TextureRect" unique_id=1519056457]
+layout_mode = 0
+offset_left = 23.0
+offset_top = 41.0
+offset_right = 63.0
+offset_bottom = 64.0
+text = "100"
+
+[node name="TextureRect" type="TextureRect" parent="TextureRect/Label" unique_id=1765066478]
+layout_mode = 0
+offset_left = -21.0
+offset_top = 2.0
+offset_right = 11.0
+offset_bottom = 34.0
+scale = Vector2(0.64, 0.65911806)
+texture = ExtResource("3_m4jxo")
+stretch_mode = 3
