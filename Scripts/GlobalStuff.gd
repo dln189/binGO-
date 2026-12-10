@@ -13,6 +13,8 @@ var dialogueactive = false
 var usedthunderfortutorial = false
 var checkforwhattobuy = ""
 @export var moneyowned = 200
+var balltext = ""
+var ballcolor = ""
 
 func _process(delta) -> void:
 	pass

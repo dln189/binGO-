@@ -305,6 +305,7 @@ theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 74
 
 [node name="Label" type="Label" parent="Tooltip/MarginContainer" unique_id=259906398]
+visible = false
 layout_mode = 2
 theme_override_font_sizes/font_size = 11
 horizontal_alignment = 1

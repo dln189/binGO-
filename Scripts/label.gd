@@ -36,6 +36,8 @@ func _on_timer_timeout() -> void:
 					if check1 == 15:
 						totalchecks = totalchecks + 1
 					text = str(call)+"B"
+					GlobalStuff.balltext = text
+					GlobalStuff.ballcolor = "blue"
 					GlobalStuff.callednumbers.append(call)
 					called.append(call)
 					calledvers2.append(text)
@@ -44,6 +46,8 @@ func _on_timer_timeout() -> void:
 					if check2 == 15:
 						totalchecks = totalchecks + 1
 					text = str(call)+"I"
+					GlobalStuff.balltext = text
+					GlobalStuff.ballcolor = "red"
 					GlobalStuff.callednumbers.append(call)
 					called.append(call)
 					calledvers2.append(text)
@@ -52,6 +56,8 @@ func _on_timer_timeout() -> void:
 					if check3 == 15:
 						totalchecks = totalchecks + 1
 					text = str(call)+"N"
+					GlobalStuff.balltext = text
+					GlobalStuff.ballcolor = "yellow"
 					GlobalStuff.callednumbers.append(call)
 					called.append(call)
 					calledvers2.append(text)
@@ -60,6 +66,8 @@ func _on_timer_timeout() -> void:
 					if check4 == 15:
 						totalchecks = totalchecks + 1
 					text = str(call)+"G"
+					GlobalStuff.balltext = text
+					GlobalStuff.ballcolor = "green"
 					GlobalStuff.callednumbers.append(call)
 					called.append(call)
 					calledvers2.append(text)
@@ -68,6 +76,8 @@ func _on_timer_timeout() -> void:
 					if check5 == 15:
 						totalchecks = totalchecks + 1
 					text = str(call)+"O"
+					GlobalStuff.balltext = text
+					GlobalStuff.ballcolor = "orange"
 					GlobalStuff.callednumbers.append(call)
 					called.append(call)
 					calledvers2.append(text)

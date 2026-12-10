@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://cjwa24t15770a" path="res://Scenes/ScoreMulti.tscn" id="7_gf7yt"]
 [ext_resource type="Texture2D" uid="uid://dm3nx05rx31py" path="res://SpritesTemp/lightningbolt.png" id="8_n8uo3"]
 [ext_resource type="Script" uid="uid://kj210rpq67r" path="res://Scenes/lightning.gd" id="9_j0gky"]
+[ext_resource type="PackedScene" uid="uid://whhvr24nd5jj" path="res://Scenes/Balls.tscn" id="11_ja0wn"]
 
 [sub_resource type="Gradient" id="Gradient_gf7yt"]
 offsets = PackedFloat32Array(0, 0.64572865)
@@ -64,22 +65,11 @@ scale = Vector2(0.8, 0.8)
 
 [node name="NumbersCalled" type="Label" parent="." unique_id=915648063]
 unique_name_in_owner = true
+visible = false
 offset_right = 40.0
 offset_bottom = 78.0
 theme_override_font_sizes/font_size = 57
 script = ExtResource("2_ab3gw")
-
-[node name="Call cooldown" type="Timer" parent="NumbersCalled" unique_id=24042838]
-wait_time = 0.156
-autostart = true
-
-[node name="Control" parent="NumbersCalled" unique_id=1217815479 instance=ExtResource("3_3tvtu")]
-layout_mode = 1
-anchors_preset = -1
-anchor_top = -0.012820513
-anchor_bottom = 0.98717946
-offset_top = 1.0
-offset_bottom = 1.0
 
 [node name="EnemyBoardContainer" type="MarginContainer" parent="." unique_id=748117074]
 offset_left = -56.0
@@ -154,4 +144,15 @@ color = Color(1, 1, 0.28235295, 1)
 energy = 2.79
 texture = SubResource("GradientTexture2D_8tn5n")
 
-[connection signal="timeout" from="NumbersCalled/Call cooldown" to="NumbersCalled" method="_on_timer_timeout"]
+[node name="Balls" parent="." unique_id=2078641620 instance=ExtResource("11_ja0wn")]
+
+[node name="Call cooldown" type="Timer" parent="Balls" unique_id=24042838]
+autostart = true
+
+[node name="Control" parent="Balls" unique_id=1217815479 instance=ExtResource("3_3tvtu")]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.012820513
+anchor_bottom = 0.98717946
+
+[connection signal="timeout" from="Balls/Call cooldown" to="NumbersCalled" method="_on_timer_timeout"]
