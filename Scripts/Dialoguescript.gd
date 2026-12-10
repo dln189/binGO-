@@ -19,8 +19,6 @@ func _ready() -> void:
 	inventoryholder.visible = false
 	examplepfpchange()
 	GlobalStuff.tutorial = true
-	if GlobalStuff.tutorial == true:
-		runtutorial()
 	pass # Replace with function body.
 func runtutorial():
 	showdialogue("This is it lil kit, your almost ready for your first game, just gotta go over the basics. After this we will be one step closer to challenging the cat mafia. One step closer to dethroning their control over the underground bingo world. Don't worry kid, we will start at the bottom of the barrel in terms of bingo players, i'll teach you the basics so one day you can beat the cat mafia.")
@@ -34,12 +32,11 @@ func runtutorial():
 	await usedthunderitem # come back to add this
 	inventoryholder.visible = false
 	showdialoguestuf()
-	showdialogue("This shocking gamechanger has the ability to show you what boxes should be marked off in a row. Make sure to use this before calling bingo to make sure you aren't calling a false binGO!")
+	showdialogue("This shocking gamechanger has the ability to show you what boxes should be marked off in a row. Make sure to use this before calling bingo to make sure you aren't calling a false binGO! To call bingo simply click bingo button at the top of the sheet.")
 	await continueinput
 	showdialogue("Alright, that covers the basics for now lil kit, let's play this board out so you can get the hang of it then you can meet me after the game to talk about playing at different tables")
 	await continueinput
 	hidedialoguestuff()
-	GlobalStuff.startgame = true
 	await tutorialgamewon
 
 func hidedialoguestuff():
@@ -90,6 +87,10 @@ func _process(delta: float) -> void:
 	if GlobalStuff.gameover == true:
 		tutorialgamewon.emit()
 	pass
+	if GlobalStuff.tutorial == true:
+		GlobalStuff.tutorial = false
+		runtutorial()
+		
 	
 	if callexampledialoguechange == true:
 		# basically change this to call(whatever the dialogue is called)

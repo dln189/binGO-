@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cbw2jdtq5471l"]
 
 [ext_resource type="PackedScene" uid="uid://dk1as232bbncd" path="res://Scenes/Dialogue.tscn" id="1_2o727"]
+[ext_resource type="Script" uid="uid://627fvl6os1nq" path="res://Scripts/ActivateTutorial.gd" id="1_x7a1n"]
 [ext_resource type="PackedScene" uid="uid://1sndk1u16ba0" path="res://Scenes/bingoboard.tscn" id="2_7bloo"]
 [ext_resource type="PackedScene" uid="uid://dt65a0ffr7yje" path="res://Scenes/GameStart.tscn" id="4_7bloo"]
 [ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="5_3j26a"]
@@ -8,6 +9,7 @@
 [ext_resource type="Script" uid="uid://u8xb7s68bm4r" path="res://Scripts/label.gd" id="6_3j26a"]
 
 [node name="Tutorial" type="Node2D" unique_id=405799437]
+script = ExtResource("1_x7a1n")
 
 [node name="PlayerBoard" parent="." unique_id=1065490410 instance=ExtResource("2_7bloo")]
 anchors_preset = 8
