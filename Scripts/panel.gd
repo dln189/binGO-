@@ -44,6 +44,8 @@ func _drop_data(_at_position: Vector2, data: Variant) -> void:
 func consume_item() -> void:
 	powerups -= 1
 	count_label.text = str(powerups)
+	if powerup_id == "colom check":
+		GlobalStuff.usedthunderfortutorial = true
 	if powerups <= 0:
 		powerups = 0
 		icon.texture = null
