@@ -7,6 +7,10 @@ var callednumbers = [0]
 var numberofwinningopponents = 0
 var doublescore = false
 var halfscore = false
+var tutorial = false
+var startgame = false
+var dialogueactive = false
+var usedthunderfortutorial = false
 
 @export var moneyowned = 200
 

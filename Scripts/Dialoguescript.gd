@@ -1,33 +1,92 @@
 extends Node
 
-@onready var text = $MarginContainer/HBoxContainer/textcontainer/Label
+@onready var text = $MarginContainer/HBoxContainer/textcontainer/MarginContainer/Label
 @onready var imgholder = $MarginContainer/HBoxContainer/imgcontainer/TextureRect
+@onready var inventoryholder = $inventorystuff
 @export var friendlycatpfp = load("res://SpritesTemp/catphonebad.png")
+@onready var dialogue_text = " a "
+@export var textspeed = 2
+var checkforskip = 0
+signal continueinput
+signal usedthunderitem
+var current_tween: Tween
 
 var callexampledialoguechange = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	exampledialoguechange()
+	inventoryholder.visible = false
 	examplepfpchange()
+	GlobalStuff.tutorial = true
+	if GlobalStuff.tutorial == true:
+		runtutorial()
 	pass # Replace with function body.
+func runtutorial():
+	showdialogue("This is it lil kit, your almost ready for your first game, just gotta go over the basics. After this we will be one step closer to challenging the cat mafia. One step closer to dethroning their control over the underground bingo world. Don't worry kid, we will start at the bottom of the barrel in terms of bingo players, i'll teach you the basics so one day you can beat the cat mafia.")
+	await continueinput
+	showdialogue("Alright, the road to mastering binGO is a simple one, simply watch for what numbers are called and mark them off as you see em, but be careful, calling a false bingo will cause a harsh penalty on your winnings")
+	await continueinput
+	showdialogue("Well then, i'll show you our secret weapon to climb the ranks, I have gathered a wide range of underground purroducts that can give us an edge against the other players, use them efficiently and there is no way we can lose, click to continue then try using the lightning bolt on the center collumn")
+	await continueinput
+	hidedialoguestuff()
+	inventoryholder.visible = true
+	#await usedthunderitem # come back to add this
+	showdialogue("This shocking gamechanger has the ability to show you what boxes should be marked off in a row, looks like it's just the center row at the moment. Make sure to use this before calling bingo to make sure you aren't calling a false binGO!")
+	await continueinput
+	showdialogue("Alright, that covers the basics for now lil kit, let's play this board out so you can get the hang of it then you can meet me after the game to talk about playing at different tables")
+	await continueinput
+	hidedialoguestuff()
+	GlobalStuff.startgame = true
 
+func hidedialoguestuff():
+	$MarginContainer2/Button.disabled = true
+	$MarginContainer.visible = false
+	$MarginContainer2.visible = false
+	
+func showdialoguestuf():
+	$MarginContainer2/Button.visible = true
+	$MarginContainer.visible = true
+	$MarginContainer2.visible = true
+
+func showdialogue(dialogue_text: String):
+	text.visible_characters = 0
+	text.text = dialogue_text
+	
+	current_tween = create_tween()
+	current_tween.tween_property(text, "visible_characters", text.get_total_character_count(), textspeed)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	if callexampledialoguechange == true:
-		# basically change this to call(whatever the dialogue is called)
-		exampledialoguechange()
-		# calls whatever dialogue change u want.
-		# same ordeal if u wanna change the image
-	pass
 
 func exampledialoguechange():
-	text.text = "You put text in here, it will then be set to the text of the Label"
+	showdialogue("You put text in here, it will then be set to the text of the Label")
 	pass
 	
 func examplepfpchange():
 	imgholder.texture = friendlycatpfp
 	# imgholder refers to the texture rect that the img is applied to
 	# friendlycatpfp is what you change the image to, this is set at the top
+	pass
+
+
+func _on_button_pressed() -> void:
+	if text.visible_characters >= text.get_total_character_count():
+		checkforskip = 1
+	checkforskip = checkforskip + 1
+	if checkforskip == 2:
+		checkforskip = 0
+		continueinput.emit()
+	else:
+		current_tween.kill()
+		text.visible_characters = text.get_total_character_count()
+	print("Hello")
+
+func _process(delta: float) -> void:
+	print(checkforskip)
+	
+	
+	if callexampledialoguechange == true:
+		# basically change this to call(whatever the dialogue is called)
+		exampledialoguechange()
+		# calls whatever dialogue change u want.
+		# same ordeal if u wanna change the image
 	pass
