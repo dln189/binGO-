@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://cbw2jdtq5471l"]
+
+[ext_resource type="PackedScene" uid="uid://dk1as232bbncd" path="res://Scenes/Dialogue.tscn" id="1_2o727"]
+[ext_resource type="PackedScene" uid="uid://1sndk1u16ba0" path="res://Scenes/bingoboard.tscn" id="2_7bloo"]
+[ext_resource type="PackedScene" uid="uid://dt65a0ffr7yje" path="res://Scenes/GameStart.tscn" id="4_7bloo"]
+[ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="5_3j26a"]
+[ext_resource type="Texture2D" uid="uid://dw4nw42etsixh" path="res://SpritesTemp/catphonebad.png" id="5_rlm2d"]
+
+[node name="Tutorial" type="Node2D" unique_id=405799437]
+
+[node name="PlayerBoard" parent="." unique_id=1065490410 instance=ExtResource("2_7bloo")]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 423.0
+offset_top = 18.0
+offset_right = 423.0
+offset_bottom = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GameStart" parent="." unique_id=981886103 instance=ExtResource("4_7bloo")]
+offset_left = 620.0
+offset_top = 92.0
+offset_right = 620.0
+offset_bottom = 92.0
+
+[node name="Dialogue" parent="." unique_id=1746848220 instance=ExtResource("1_2o727")]
+offset_left = 586.0
+offset_top = 378.0
+offset_right = 586.0
+offset_bottom = 378.0
+friendlycatpfp = ExtResource("5_rlm2d")
+
+[node name="inventorystuff" parent="Dialogue" unique_id=1217815479 instance=ExtResource("5_3j26a")]
+layout_mode = 1
+offset_left = -539.0
+offset_top = -375.0
+offset_right = -539.0
+offset_bottom = -375.0
