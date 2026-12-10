@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c0b2xrqo7vlej"]
 
-[ext_resource type="Texture2D" uid="uid://p6wt04ijg5gd" path="res://SpritesTemp/backroundbingo1.png" id="1_2kndx"]
+[ext_resource type="Texture2D" uid="uid://b2opj6pm2kvqc" path="res://SpritesTemp/backroundbingo1.png" id="1_2kndx"]
 [ext_resource type="PackedScene" uid="uid://1sndk1u16ba0" path="res://Scenes/bingoboard.tscn" id="1_5ervl"]
 [ext_resource type="Script" uid="uid://u8xb7s68bm4r" path="res://Scripts/label.gd" id="2_ab3gw"]
 [ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="3_3tvtu"]
@@ -97,32 +97,32 @@ offset_top = 93.0
 offset_right = 829.0
 offset_bottom = 93.0
 
-[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=751430859]
+[node name="Lighting" type="CanvasModulate" parent="." unique_id=751430859]
 color = Color(0.46618086, 0.4661808, 0.4661808, 1)
 
-[node name="PointLight2D3" type="PointLight2D" parent="CanvasModulate" unique_id=458915599]
+[node name="PointLight2D3" type="PointLight2D" parent="Lighting" unique_id=458915599]
 position = Vector2(941, 1108)
 scale = Vector2(2.4658813, 11.2854)
 color = Color(0.11135312, 0.9999997, 0.643331, 1)
 texture = SubResource("GradientTexture2D_6sj1v")
 
-[node name="PointLight2D2" type="PointLight2D" parent="CanvasModulate" unique_id=1888046649]
+[node name="PointLight2D2" type="PointLight2D" parent="Lighting" unique_id=1888046649]
 position = Vector2(562, 582)
 scale = Vector2(3.9570317, 0.662393)
 energy = 1.75
 texture = SubResource("GradientTexture2D_n8uo3")
 
-[node name="PointLight2D4" type="PointLight2D" parent="CanvasModulate" unique_id=1566618336]
+[node name="PointLight2D4" type="PointLight2D" parent="Lighting" unique_id=1566618336]
 position = Vector2(562, 59)
 scale = Vector2(2.3046875, 0.7222223)
 color = Color(1, 1, 0.8117647, 1)
 energy = 0.58
 texture = SubResource("GradientTexture2D_n8uo3")
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="CanvasModulate" unique_id=433670792]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Lighting" unique_id=433670792]
 environment = SubResource("Environment_8tn5n")
 
-[node name="PointLight2D" type="PointLight2D" parent="CanvasModulate" unique_id=1533274018]
+[node name="PointLight2D" type="PointLight2D" parent="Lighting" unique_id=1533274018]
 position = Vector2(182.99998, 353)
 scale = Vector2(1.5703125, 3.359375)
 color = Color(0.11135312, 0.9999997, 0.643331, 1)
