@@ -2,13 +2,14 @@ extends Node
 
 @onready var text = $MarginContainer/HBoxContainer/textcontainer/MarginContainer/Label
 @onready var imgholder = $MarginContainer/HBoxContainer/imgcontainer/TextureRect
-@onready var inventoryholder = $inventorystuff
+@onready var inventoryholder = $NumbersCalled/inventorystuff
 @export var friendlycatpfp = load("res://SpritesTemp/catphonebad.png")
 @onready var dialogue_text = " a "
 @export var textspeed = 2
 var checkforskip = 0
 signal continueinput
 signal usedthunderitem
+signal tutorialgamewon
 var current_tween: Tween
 
 var callexampledialoguechange = false
@@ -30,13 +31,16 @@ func runtutorial():
 	await continueinput
 	hidedialoguestuff()
 	inventoryholder.visible = true
-	#await usedthunderitem # come back to add this
-	showdialogue("This shocking gamechanger has the ability to show you what boxes should be marked off in a row, looks like it's just the center row at the moment. Make sure to use this before calling bingo to make sure you aren't calling a false binGO!")
+	await usedthunderitem # come back to add this
+	inventoryholder.visible = false
+	showdialoguestuf()
+	showdialogue("This shocking gamechanger has the ability to show you what boxes should be marked off in a row. Make sure to use this before calling bingo to make sure you aren't calling a false binGO!")
 	await continueinput
 	showdialogue("Alright, that covers the basics for now lil kit, let's play this board out so you can get the hang of it then you can meet me after the game to talk about playing at different tables")
 	await continueinput
 	hidedialoguestuff()
 	GlobalStuff.startgame = true
+	await tutorialgamewon
 
 func hidedialoguestuff():
 	$MarginContainer2/Button.disabled = true
@@ -44,7 +48,7 @@ func hidedialoguestuff():
 	$MarginContainer2.visible = false
 	
 func showdialoguestuf():
-	$MarginContainer2/Button.visible = true
+	$MarginContainer2/Button.disabled = false
 	$MarginContainer.visible = true
 	$MarginContainer2.visible = true
 
@@ -78,11 +82,14 @@ func _on_button_pressed() -> void:
 	else:
 		current_tween.kill()
 		text.visible_characters = text.get_total_character_count()
-	print("Hello")
 
 func _process(delta: float) -> void:
-	print(checkforskip)
-	
+	if GlobalStuff.usedthunderfortutorial == true:
+		usedthunderitem.emit()
+		GlobalStuff.usedthunderfortutorial = false
+	if GlobalStuff.gameover == true:
+		tutorialgamewon.emit()
+	pass
 	
 	if callexampledialoguechange == true:
 		# basically change this to call(whatever the dialogue is called)
