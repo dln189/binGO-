@@ -8,6 +8,33 @@
 [ext_resource type="PackedScene" uid="uid://dt65a0ffr7yje" path="res://Scenes/GameStart.tscn" id="6_oeoac"]
 [ext_resource type="PackedScene" uid="uid://cjwa24t15770a" path="res://Scenes/ScoreMulti.tscn" id="7_gf7yt"]
 
+[sub_resource type="Gradient" id="Gradient_gf7yt"]
+offsets = PackedFloat32Array(0, 0.64572865)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6sj1v"]
+gradient = SubResource("Gradient_gf7yt")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.52136755, 0.48290598)
+
+[sub_resource type="Gradient" id="Gradient_n8uo3"]
+offsets = PackedFloat32Array(0, 0.40452263, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.5276382, 0.5276382, 0.5276382, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_n8uo3"]
+gradient = SubResource("Gradient_n8uo3")
+width = 256
+height = 234
+fill = 2
+fill_from = Vector2(0.5, 0.51282054)
+fill_to = Vector2(0.95703125, 0.06837607)
+
+[sub_resource type="Environment" id="Environment_8tn5n"]
+background_mode = 3
+glow_enabled = true
+
 [node name="Node2D" type="Node2D" unique_id=1146217752]
 
 [node name="Backround" type="TextureRect" parent="." unique_id=1100717963]
@@ -57,15 +84,48 @@ theme_override_constants/separation = 100
 alignment = 1
 
 [node name="GameStart" parent="." unique_id=981886103 instance=ExtResource("6_oeoac")]
+visible = false
 offset_left = 575.0
 offset_top = 285.0
 offset_right = 575.0
 offset_bottom = 285.0
 
 [node name="ScoreMulti" parent="." unique_id=817914838 instance=ExtResource("7_gf7yt")]
+visible = false
 offset_left = 829.0
 offset_top = 93.0
 offset_right = 829.0
 offset_bottom = 93.0
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=751430859]
+color = Color(0.46618086, 0.4661808, 0.4661808, 1)
+
+[node name="PointLight2D3" type="PointLight2D" parent="CanvasModulate" unique_id=458915599]
+position = Vector2(941, 1108)
+scale = Vector2(2.4658813, 11.2854)
+color = Color(0.11135312, 0.9999997, 0.643331, 1)
+texture = SubResource("GradientTexture2D_6sj1v")
+
+[node name="PointLight2D2" type="PointLight2D" parent="CanvasModulate" unique_id=1888046649]
+position = Vector2(562, 582)
+scale = Vector2(3.9570317, 0.662393)
+energy = 1.75
+texture = SubResource("GradientTexture2D_n8uo3")
+
+[node name="PointLight2D4" type="PointLight2D" parent="CanvasModulate" unique_id=1566618336]
+position = Vector2(562, 59)
+scale = Vector2(2.3046875, 0.7222223)
+color = Color(1, 1, 0.8117647, 1)
+energy = 0.58
+texture = SubResource("GradientTexture2D_n8uo3")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="CanvasModulate" unique_id=433670792]
+environment = SubResource("Environment_8tn5n")
+
+[node name="PointLight2D" type="PointLight2D" parent="CanvasModulate" unique_id=1533274018]
+position = Vector2(182.99998, 353)
+scale = Vector2(1.5703125, 3.359375)
+color = Color(0.11135312, 0.9999997, 0.643331, 1)
+texture = SubResource("GradientTexture2D_6sj1v")
 
 [connection signal="timeout" from="NumbersCalled/Call cooldown" to="NumbersCalled" method="_on_timer_timeout"]
