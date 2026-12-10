@@ -7,6 +7,8 @@
 [ext_resource type="Script" uid="uid://c2pqglaysfbpi" path="res://Scripts/Test.gd" id="4_2kndx"]
 [ext_resource type="PackedScene" uid="uid://dt65a0ffr7yje" path="res://Scenes/GameStart.tscn" id="6_oeoac"]
 [ext_resource type="PackedScene" uid="uid://cjwa24t15770a" path="res://Scenes/ScoreMulti.tscn" id="7_gf7yt"]
+[ext_resource type="Texture2D" uid="uid://dm3nx05rx31py" path="res://SpritesTemp/lightningbolt.png" id="8_n8uo3"]
+[ext_resource type="Script" uid="uid://kj210rpq67r" path="res://Scenes/lightning.gd" id="9_j0gky"]
 
 [sub_resource type="Gradient" id="Gradient_gf7yt"]
 offsets = PackedFloat32Array(0, 0.64572865)
@@ -34,6 +36,14 @@ fill_to = Vector2(0.95703125, 0.06837607)
 [sub_resource type="Environment" id="Environment_8tn5n"]
 background_mode = 3
 glow_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_j0gky"]
+offsets = PackedFloat32Array(0.07537688, 0.5125628, 0.9170854, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.9789514, 0.9789514, 0.9789514, 1, 0.040369093, 0.040369093, 0.040369093, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_8tn5n"]
+gradient = SubResource("Gradient_j0gky")
+width = 256
 
 [node name="Node2D" type="Node2D" unique_id=1146217752]
 
@@ -127,5 +137,21 @@ position = Vector2(182.99998, 353)
 scale = Vector2(1.5703125, 3.359375)
 color = Color(0.11135312, 0.9999997, 0.643331, 1)
 texture = SubResource("GradientTexture2D_6sj1v")
+
+[node name="Lightning" type="TextureRect" parent="Lighting" unique_id=231099679]
+visible = false
+offset_left = 381.0
+offset_top = -1.0
+offset_right = 496.0
+offset_bottom = 645.875
+texture = ExtResource("8_n8uo3")
+script = ExtResource("9_j0gky")
+
+[node name="PointLight2D" type="PointLight2D" parent="Lighting/Lightning" unique_id=1161014882]
+position = Vector2(41.499977, 324)
+scale = Vector2(1.0351563, 10.5625)
+color = Color(1, 1, 0.28235295, 1)
+energy = 2.79
+texture = SubResource("GradientTexture2D_8tn5n")
 
 [connection signal="timeout" from="NumbersCalled/Call cooldown" to="NumbersCalled" method="_on_timer_timeout"]

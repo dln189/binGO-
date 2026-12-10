@@ -1,5 +1,5 @@
 extends Node
-
+signal flash_requested
 var gameover = false
 var checkforbuy = false
 var active = false
