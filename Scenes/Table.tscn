@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://b2opj6pm2kvqc" path="res://SpritesTemp/backroundbingo1.png" id="1_2kndx"]
 [ext_resource type="PackedScene" uid="uid://1sndk1u16ba0" path="res://Scenes/bingoboard.tscn" id="1_5ervl"]
+[ext_resource type="Script" uid="uid://u2p68wfwgnv" path="res://Scripts/StartGameNormalCheck.gd" id="1_y052y"]
 [ext_resource type="Script" uid="uid://u8xb7s68bm4r" path="res://Scripts/label.gd" id="2_ab3gw"]
 [ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="3_3tvtu"]
 [ext_resource type="Script" uid="uid://c2pqglaysfbpi" path="res://Scripts/Test.gd" id="4_2kndx"]
@@ -46,6 +47,7 @@ gradient = SubResource("Gradient_j0gky")
 width = 256
 
 [node name="Node2D" type="Node2D" unique_id=1146217752]
+script = ExtResource("1_y052y")
 
 [node name="Backround" type="TextureRect" parent="." unique_id=1100717963]
 texture_filter = 1
@@ -94,14 +96,12 @@ theme_override_constants/separation = 100
 alignment = 1
 
 [node name="GameStart" parent="." unique_id=981886103 instance=ExtResource("6_oeoac")]
-visible = false
 offset_left = 575.0
 offset_top = 285.0
 offset_right = 575.0
 offset_bottom = 285.0
 
 [node name="ScoreMulti" parent="." unique_id=817914838 instance=ExtResource("7_gf7yt")]
-visible = false
 offset_left = 829.0
 offset_top = 93.0
 offset_right = 829.0
