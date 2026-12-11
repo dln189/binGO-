@@ -186,6 +186,8 @@ func gennumbersO() -> int:
 func use_powerup(powerup_id: String, target_button: Button) -> void:
 	var indexgrid = target_button.get_index()
 	var row = indexgrid / 5
+	if powerup_id == "slow":
+		get_tree().current_scene.get_node("%NumbersCalled")._slow()
 	if powerup_id == "phone":
 		var num = int(get_child(indexgrid).text)
 		get_tree().current_scene.get_node("%NumbersCalled").changecall(num)

@@ -13,8 +13,12 @@ var check5 = 0
 var totalchecks = 0
 var change = false
 var changenum = 0
-func _process(delta) -> void:
-	pass
+var slow = false
+var wait = false
+
+func _slow() -> void:
+	slow = true
+	
 
 func freeze() -> void:
 	print("freeze")
@@ -27,8 +31,25 @@ func changecall(num) -> void:
 	changenum = num
 	await get_tree().create_timer(2).timeout
 	change = false
-	
+
+
+
 func _on_timer_timeout() -> void:
+
+	if slow == false:
+		if wait == false:
+			_call()
+			print("call")
+	if slow == true and wait == false:
+		wait = true
+		for i in range(5):
+			await get_tree().create_timer(2).timeout
+			_call()
+		print("done")
+		wait = false
+		slow = false
+
+func _call() -> void:
 	if GlobalStuff.active == true:
 		if change == false:
 			if totalchecks <5:
