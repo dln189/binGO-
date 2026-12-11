@@ -1,78 +1,124 @@
 extends Node
 
-
+@onready var leftarrow = $MarginContainer2/HBoxContainer/LeftArrow
+@onready var rightarrow = $MarginContainer2/HBoxContainer/RightArrow
+@onready var mainbutton = $MarginContainer2/HBoxContainer/TableDecision
+@onready var checkposition = 0
 # Called when the node enters the scene tree for the first time.
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	if checkposition <= -1:
+		checkposition = 0
+	if checkposition == 0:
+		mainbutton.text = "Table 1:
+cost for entry: 0
+base reward: 100
+enemies: 2"
+	elif checkposition == 1:
+		mainbutton.text = "Table 2:
+cost for entry: 200
+multi: 4x
+enemies: 3"
+	elif checkposition == 2:
+		mainbutton.text = "Table 3:
+cost for entry: 800
+multi: 8x
+enemies: 4"
+	elif checkposition == 3:
+		mainbutton.text = "Table 4:
+cost for entry: 3200
+multi: 2.5x
+enemies: 5"
+	elif checkposition == 4:
+		mainbutton.text = "Table 5:
+cost for entry: 8000
+multi: 2x
+enemies: 6"
+	elif checkposition == 5:
+		mainbutton.text = "Table 6:
+cost for entry: 12000
+multi: 2x
+enemies: 7"
+	elif checkposition == 6:
+		mainbutton.text = "Mafia table:
+cost for entry: 30000
+multi: 100x
+enemies: 8"
+	elif checkposition == 7:
+		checkposition = 6
+	else:
+		print("something went wrong in the choosetablescript for checkposition")
 	
+func _on_right_arrow_pressed_right() -> void:
+	checkposition += 1
+	
+func _on_left_arrow_pressed_left() -> void:
+	checkposition -= 1
 
-
-func _on_button_pressed() -> void:
+func _on_table_decision_pressedmain() -> void:
 	GlobalStuff.tutorial4 = true
-	var cost = 0
-	if GlobalStuff.moneyowned >= cost:
-		GlobalStuff.moneyowned -= cost
-		GlobalStuff.tablename = "one"
-		GlobalStuff.numberofops = 2
-		GlobalStuff.mainbasemulti = 2
-		GlobalStuff.reward = 100
-		get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
-
-func _on_button_pressed2() -> void:
-	var cost = 200
-	if GlobalStuff.moneyowned >= cost:
-		GlobalStuff.tablename = "two"
-		GlobalStuff.numberofops = 3
-		GlobalStuff.mainbasemulti = 4
-		GlobalStuff.reward = 200
-		get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
-
-func _on_button_pressed3() -> void:
-	var cost = 800
-	if GlobalStuff.moneyowned >= cost:
-		GlobalStuff.tablename = "three"
-		GlobalStuff.numberofops = 4
-		GlobalStuff.mainbasemulti = 8
-		GlobalStuff.reward = 800
-		get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
-		
-func _on_button_pressed4() -> void:
-	var cost = 3200
-	if GlobalStuff.moneyowned >= cost:
-		GlobalStuff.tablename = "four"
-		GlobalStuff.numberofops = 5
-		GlobalStuff.mainbasemulti = 2.5
-		GlobalStuff.reward = 3200
-		get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
-
-func _on_button_pressed5() -> void:
-	var cost = 8000
-	if GlobalStuff.moneyowned >= cost:
-		GlobalStuff.tablename = "five"
-		GlobalStuff.numberofops = 6
-		GlobalStuff.mainbasemulti = 2
-		GlobalStuff.reward = 8000
-		get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
-
-func _on_button_pressed6() -> void:
-	var cost = 12000
-	if GlobalStuff.moneyowned >= cost:
-		GlobalStuff.moneyowned -= cost
-		GlobalStuff.tablename = "six"
-		GlobalStuff.numberofops = 7
-		GlobalStuff.mainbasemulti = 2
-		GlobalStuff.reward = 12000
-		get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
-
-func _on_button_pressed7() -> void:
-	var cost = 30000
-	if GlobalStuff.moneyowned >= cost:
-		GlobalStuff.moneyowned -= cost
-		GlobalStuff.tablename = "seven"
-		GlobalStuff.numberofops = 8
-		GlobalStuff.mainbasemulti = 100
-		GlobalStuff.reward = 30000
-		get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
+	if checkposition == 0:
+		var cost = 0
+		leftarrow.visible = false
+		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.moneyowned -= cost
+			GlobalStuff.tablename = "one"
+			GlobalStuff.numberofops = 2
+			GlobalStuff.mainbasemulti = 2
+			GlobalStuff.reward = 100
+			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
+	if checkposition == 1:
+		leftarrow.visible = true
+		var cost = 200
+		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.tablename = "two"
+			GlobalStuff.numberofops = 3
+			GlobalStuff.mainbasemulti = 4
+			GlobalStuff.reward = 200
+			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
+	if checkposition == 2:
+		var cost = 800
+		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.tablename = "three"
+			GlobalStuff.numberofops = 4
+			GlobalStuff.mainbasemulti = 8
+			GlobalStuff.reward = 800
+			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
+	if checkposition == 3:
+		var cost = 3200
+		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.tablename = "four"
+			GlobalStuff.numberofops = 5
+			GlobalStuff.mainbasemulti = 2.5
+			GlobalStuff.reward = 3200
+			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
+	if checkposition == 4:
+		var cost = 8000
+		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.tablename = "five"
+			GlobalStuff.numberofops = 6
+			GlobalStuff.mainbasemulti = 2
+			GlobalStuff.reward = 8000
+			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
+	if checkposition == 5:
+		rightarrow.active = true
+		var cost = 12000
+		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.moneyowned -= cost
+			GlobalStuff.tablename = "six"
+			GlobalStuff.numberofops = 7
+			GlobalStuff.mainbasemulti = 2
+			GlobalStuff.reward = 12000
+			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
+	if checkposition == 6:
+		rightarrow.disabled = false
+		var cost = 30000
+		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.moneyowned -= cost
+			GlobalStuff.tablename = "seven"
+			GlobalStuff.numberofops = 8
+			GlobalStuff.mainbasemulti = 100
+			GlobalStuff.reward = 30000
+			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")

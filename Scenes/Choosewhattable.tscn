@@ -132,6 +132,7 @@ energy = 1.75
 texture = SubResource("GradientTexture2D_aus7b")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=145963491]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -254,7 +255,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "Table 2:
+text = "Table 5:
 cost for entry: 8000
 multi: 2x
 enemies: 6"
@@ -273,7 +274,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "Table 3:
+text = "Table 6:
 cost for entry: 12000
 multi: 2x
 enemies: 7"
@@ -351,6 +352,36 @@ offset_bottom = 28.0
 grow_horizontal = 1
 grow_vertical = 1
 
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=693533949]
+layout_mode = 0
+offset_left = 161.0
+offset_top = 162.0
+offset_right = 301.0
+offset_bottom = 282.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer2" unique_id=2130404648]
+layout_mode = 2
+
+[node name="LeftArrow" type="Button" parent="MarginContainer2/HBoxContainer" unique_id=1021251941]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="TableDecision" type="Button" parent="MarginContainer2/HBoxContainer" unique_id=1545901745]
+custom_minimum_size = Vector2(130, 120)
+layout_mode = 2
+text = "Table 1:
+cost for entry: 0
+base reward: 100
+enemies: 2"
+
+[node name="RightArrow" type="Button" parent="MarginContainer2/HBoxContainer" unique_id=765765174]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/TextureRect/Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/TextureRect2/Button" to="." method="_on_button_pressed2"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/TextureRect3/Button" to="." method="_on_button_pressed3"]
@@ -359,3 +390,6 @@ grow_vertical = 1
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/TextureRect3/Button" to="." method="_on_button_pressed6"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/TextureRect4/Button" to="." method="_on_button_pressed7"]
 [connection signal="timeout" from="Dialogue/NumbersCalled/Call cooldown" to="Dialogue/NumbersCalled" method="_on_timer_timeout"]
+[connection signal="pressed" from="MarginContainer2/HBoxContainer/LeftArrow" to="." method="_on_left_arrow_pressed_left"]
+[connection signal="pressed" from="MarginContainer2/HBoxContainer/TableDecision" to="." method="_on_table_decision_pressedmain"]
+[connection signal="pressed" from="MarginContainer2/HBoxContainer/RightArrow" to="." method="_on_right_arrow_pressed_right"]
