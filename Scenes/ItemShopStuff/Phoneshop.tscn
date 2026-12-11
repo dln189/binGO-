@@ -17,6 +17,7 @@ costlabel = NodePath("TextureRect/Label")
 powerup_id = "phone"
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=236133036]
+texture_filter = 1
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -24,9 +25,9 @@ texture = ExtResource("2_wwbt4")
 
 [node name="Label" type="Label" parent="TextureRect" unique_id=1558202979]
 layout_mode = 0
-offset_left = 23.0
+offset_left = 22.0
 offset_top = 41.0
-offset_right = 63.0
+offset_right = 62.0
 offset_bottom = 64.0
 text = "70"
 

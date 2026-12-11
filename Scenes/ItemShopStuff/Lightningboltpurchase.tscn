@@ -17,6 +17,7 @@ costlabel = NodePath("TextureRect/Label")
 powerup_id = "colom check"
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1438079094]
+texture_filter = 1
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -24,10 +25,10 @@ texture = ExtResource("1_0gku5")
 
 [node name="Label" type="Label" parent="TextureRect" unique_id=1432462405]
 layout_mode = 0
-offset_left = 23.0
-offset_top = 41.0
-offset_right = 63.0
-offset_bottom = 64.0
+offset_left = 16.0
+offset_top = 40.0
+offset_right = 56.0
+offset_bottom = 63.0
 text = "100"
 
 [node name="TextureRect" type="TextureRect" parent="TextureRect/Label" unique_id=2117114804]

@@ -17,6 +17,7 @@ costlabel = NodePath("TextureRect/Label")
 powerup_id = "splash"
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=186405281]
+texture_filter = 1
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
