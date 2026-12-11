@@ -17,6 +17,3 @@ func spawnenemyboards():
 	for i in range(GlobalStuff.numberofops):
 		var board = item_slot_scene.instantiate()
 		board_container.add_child(board)
-	
-	
-		
