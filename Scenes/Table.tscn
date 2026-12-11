@@ -13,7 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://whhvr24nd5jj" path="res://Scenes/Balls.tscn" id="11_ja0wn"]
 
 [sub_resource type="Gradient" id="Gradient_gf7yt"]
-offsets = PackedFloat32Array(0, 0.64572865)
+offsets = PackedFloat32Array(0, 0.6432161)
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_6sj1v"]
@@ -22,17 +22,6 @@ width = 256
 height = 256
 fill = 1
 fill_from = Vector2(0.52136755, 0.48290598)
-
-[sub_resource type="Gradient" id="Gradient_n8uo3"]
-offsets = PackedFloat32Array(0, 0.96482414, 1)
-colors = PackedColorArray(1, 1, 1, 1, 0.5276382, 0.5276382, 0.5276382, 1, 0, 0, 0, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_n8uo3"]
-gradient = SubResource("Gradient_n8uo3")
-width = 256
-height = 234
-fill = 2
-fill_from = Vector2(0.5, 0.51282054)
 
 [sub_resource type="Gradient" id="Gradient_ja0wn"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
@@ -92,32 +81,26 @@ layout_mode = 2
 theme_override_constants/separation = 100
 alignment = 1
 
-[node name="GameStart" parent="." unique_id=981886103 instance=ExtResource("6_oeoac")]
-offset_left = 575.0
-offset_top = 285.0
-offset_right = 575.0
-offset_bottom = 285.0
-
 [node name="ScoreMulti" parent="." unique_id=817914838 instance=ExtResource("7_gf7yt")]
 offset_left = 829.0
 offset_top = 93.0
 offset_right = 829.0
 offset_bottom = 93.0
 
+[node name="GameStart" parent="." unique_id=981886103 instance=ExtResource("6_oeoac")]
+offset_left = 575.0
+offset_top = 285.0
+offset_right = 575.0
+offset_bottom = 285.0
+
 [node name="Lighting" type="CanvasModulate" parent="." unique_id=751430859]
-color = Color(0.46618086, 0.4661808, 0.4661808, 1)
+color = Color(0.23753911, 0.23753914, 0.23753908, 1)
 
 [node name="PointLight2D3" type="PointLight2D" parent="Lighting" unique_id=458915599]
-position = Vector2(941, 1108)
-scale = Vector2(2.4658813, 11.2854)
-color = Color(0.11135312, 0.9999997, 0.643331, 1)
+position = Vector2(971.81635, 356)
+scale = Vector2(2.3891907, 11.2854)
+color = Color(0.27822083, 0.98545295, 0.25799188, 1)
 texture = SubResource("GradientTexture2D_6sj1v")
-
-[node name="PointLight2D2" type="PointLight2D" parent="Lighting" unique_id=1888046649]
-position = Vector2(570, 582)
-scale = Vector2(3.3203127, 0.3931623)
-energy = 1.75
-texture = SubResource("GradientTexture2D_n8uo3")
 
 [node name="PointLight2D4" type="PointLight2D" parent="Lighting" unique_id=1566618336]
 position = Vector2(551, 191.99998)
@@ -129,9 +112,9 @@ texture = SubResource("GradientTexture2D_ja0wn")
 environment = SubResource("Environment_8tn5n")
 
 [node name="PointLight2D" type="PointLight2D" parent="Lighting" unique_id=1533274018]
-position = Vector2(182.99998, 353)
-scale = Vector2(1.5703125, 3.359375)
-color = Color(0.11135312, 0.9999997, 0.643331, 1)
+position = Vector2(98.99998, 306)
+scale = Vector2(2.3515623, 8.749023)
+color = Color(0.27822083, 0.98545295, 0.25799188, 1)
 texture = SubResource("GradientTexture2D_6sj1v")
 
 [node name="Lightning" type="TextureRect" parent="Lighting" unique_id=231099679]
@@ -150,17 +133,21 @@ color = Color(1, 1, 0.28235295, 1)
 energy = 2.79
 texture = SubResource("GradientTexture2D_8tn5n")
 
-[node name="Balls" parent="." unique_id=2078641620 instance=ExtResource("11_ja0wn")]
-texture_filter = 1
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2004814634]
 
 [node name="Call cooldown" type="Timer" parent="Balls" unique_id=24042838]
 wait_time = 0.001
 autostart = true
 
-[node name="Control" parent="Balls" unique_id=1217815479 instance=ExtResource("3_3tvtu")]
+[node name="Inventory" parent="CanvasLayer/Balls" unique_id=1217815479 instance=ExtResource("3_3tvtu")]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = -0.012820513
 anchor_bottom = 0.98717946
+mouse_filter = 2
 
-[connection signal="timeout" from="Balls/Call cooldown" to="NumbersCalled" method="_on_timer_timeout"]
+[node name="Call cooldown" type="Timer" parent="CanvasLayer/Balls" unique_id=24042838]
+wait_time = 0.765
+autostart = true
+
+[connection signal="timeout" from="CanvasLayer/Balls/Call cooldown" to="NumbersCalled" method="_on_timer_timeout"]

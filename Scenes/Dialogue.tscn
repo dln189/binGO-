@@ -46,6 +46,7 @@ theme_override_constants/margin_right = 102
 layout_mode = 2
 
 [node name="imgcontainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=1909462170]
+texture_filter = 1
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4

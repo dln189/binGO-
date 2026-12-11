@@ -1,6 +1,6 @@
 extends Control
 
-@onready var grid = $Panel/MarginContainer/GridContainer
+@onready var grid = $Invbar/MarginContainer/GridContainer
 @onready var tooltip = $Tooltip
 @onready var tooltip_label = $Tooltip/MarginContainer/Label
 
