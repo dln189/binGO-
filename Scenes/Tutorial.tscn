@@ -104,9 +104,9 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 423.0
+offset_left = 350.0
 offset_top = 18.0
-offset_right = 423.0
+offset_right = 426.0
 offset_bottom = 18.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -154,7 +154,7 @@ offset_bottom = -374.0
 [node name="Balls" parent="." unique_id=2078641620 instance=ExtResource("6_x7a1n")]
 
 [node name="Call cooldown" type="Timer" parent="Balls" unique_id=1341825922]
-wait_time = 0.01399999999999999
+wait_time = 0.133
 autostart = true
 
 [connection signal="timeout" from="Balls/Call cooldown" to="Dialogue/NumbersCalled" method="_on_timer_timeout"]

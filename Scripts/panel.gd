@@ -9,6 +9,9 @@ func _ready() -> void:
 	if count_label:
 		count_label.text = str(powerups)
 
+func updatetext() -> void:
+	count_label.text = str(powerups)
+
 func _get_drag_data(_at_position: Vector2) -> Variant:
 	if icon.texture == null:
 		return null

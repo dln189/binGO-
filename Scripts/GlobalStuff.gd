@@ -1,5 +1,6 @@
 extends Node
 signal flash_requested
+signal inventory_changed
 var gameover = false
 var checkforbuy = false
 var active = false
@@ -29,6 +30,7 @@ var numofbingo = 0
 var shoptutorialdone = false
 var mafiagame = false
 var shopactive = false
+var inv = ["colom check", "freeze", "row check", "phone", "slow", "Splash"]
 
 func _process(delta) -> void:
 	
@@ -44,3 +46,5 @@ func deactivecheckforbuy() -> void:
 func buy_powerup(id: String) -> void:
 	checkforwhattobuy = id
 	checkforbuy = true
+	inv.append(id)
+	print(inv)
