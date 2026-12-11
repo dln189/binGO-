@@ -3,8 +3,59 @@
 [ext_resource type="Script" uid="uid://bqn1l5nvgpvyg" path="res://Scripts/ChooseTableScript.gd" id="1_5sses"]
 [ext_resource type="Texture2D" uid="uid://dbsyomxmjaqh5" path="res://SpritesTemp/textbg.png" id="1_taiop"]
 [ext_resource type="Script" uid="uid://cn8m08tmcgxrk" path="res://Scripts/ActiveDialogueSelectTable.gd" id="2_g4vts"]
+[ext_resource type="Texture2D" uid="uid://dah7mg5vlbt6x" path="res://SpritesTemp/smoke.png" id="2_gkjdn"]
+[ext_resource type="Texture2D" uid="uid://3dthw0rx5ux7" path="res://SpritesTemp/shop.png" id="3_n85nu"]
 [ext_resource type="PackedScene" uid="uid://dk1as232bbncd" path="res://Scenes/Dialogue.tscn" id="3_utyby"]
+[ext_resource type="Script" uid="uid://u8xb7s68bm4r" path="res://Scripts/label.gd" id="5_ro85i"]
 [ext_resource type="PackedScene" uid="uid://b13yhaahbtl5j" path="res://Scenes/ShowMoneyOwned.tscn" id="5_wsl3b"]
+[ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="6_u3h3o"]
+
+[sub_resource type="Gradient" id="Gradient_ccd4q"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_35njt"]
+gradient = SubResource("Gradient_ccd4q")
+fill_from = Vector2(0.5, 0)
+fill_to = Vector2(0.47863248, 0.991453)
+
+[sub_resource type="Gradient" id="Gradient_2aaoe"]
+offsets = PackedFloat32Array(0, 0.40452263, 0.6934673)
+colors = PackedColorArray(1, 1, 1, 1, 0.3043478, 0.3043478, 0.3043478, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_tf1c8"]
+gradient = SubResource("Gradient_2aaoe")
+width = 640
+height = 640
+fill = 1
+fill_from = Vector2(0.48290598, 0.51282054)
+
+[sub_resource type="Environment" id="Environment_1oood"]
+glow_enabled = true
+glow_intensity = 1.9
+glow_strength = 1.35
+glow_bloom = 1.0
+
+[sub_resource type="Gradient" id="Gradient_ct2yw"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_tnvqr"]
+gradient = SubResource("Gradient_ct2yw")
+width = 600
+height = 379
+fill = 1
+fill_from = Vector2(0.5074929, 0.50427353)
+fill_to = Vector2(0.5533832, 1)
+
+[sub_resource type="Gradient" id="Gradient_n8uo3"]
+offsets = PackedFloat32Array(0, 0.959799, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.5276382, 0.5276382, 0.5276382, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_aus7b"]
+gradient = SubResource("Gradient_n8uo3")
+width = 256
+height = 234
+fill = 2
+fill_from = Vector2(0.5, 0.51282054)
 
 [node name="Choosewhattable" type="Control" unique_id=1237550404]
 layout_mode = 3
@@ -15,17 +66,86 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_5sses")
 
-[node name="MarginContainer" type="MarginContainer" parent="." unique_id=145963491]
+[node name="background" type="MarginContainer" parent="." unique_id=350825972]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="Backround" type="TextureRect" parent="background" unique_id=1639361002]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("3_n85nu")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="background" unique_id=1102125228]
+color = Color(0.41598046, 0.41598043, 0.4159804, 1)
+
+[node name="PointLight2D3" type="PointLight2D" parent="background/CanvasModulate" unique_id=111657143]
+position = Vector2(556.5437, 201.75742)
+scale = Vector2(7.5767593, 3.4450808)
+color = Color(0.90353835, 0.9396017, 0.77602595, 1)
+texture = SubResource("GradientTexture2D_35njt")
+
+[node name="PointLight2D2" type="PointLight2D" parent="background/CanvasModulate" unique_id=1390646495]
+position = Vector2(1020.99994, 2.0000005)
+scale = Vector2(0.990647, 1.8056641)
+color = Color(0.75686276, 1, 0.6313726, 1)
+texture = SubResource("GradientTexture2D_tf1c8")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="background/CanvasModulate" unique_id=1558183450]
+environment = SubResource("Environment_1oood")
+
+[node name="PointLight2D" type="PointLight2D" parent="background/CanvasModulate" unique_id=453604392]
+position = Vector2(137, -4.9999695)
+scale = Vector2(0.9953125, 1.34375)
+color = Color(0.75686276, 1, 0.6313726, 1)
+texture = SubResource("GradientTexture2D_tf1c8")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="background/CanvasModulate" unique_id=918415735]
+texture_filter = 1
+position = Vector2(1015, 46)
+amount = 20
+texture = ExtResource("2_gkjdn")
+emission_shape = 3
+emission_rect_extents = Vector2(65.135, 31.765)
+direction = Vector2(0, -200)
+spread = 18.25
+gravity = Vector2(0, -41.04)
+initial_velocity_min = 4.86
+initial_velocity_max = 53.57
+scale_amount_min = 1.5
+scale_amount_max = 2.0
+
+[node name="PointLight2D4" type="PointLight2D" parent="background/CanvasModulate" unique_id=331234444]
+position = Vector2(568, 417.00003)
+scale = Vector2(1.0999999, 0.55063236)
+color = Color(1, 0.7607843, 0.6509804, 1)
+texture = SubResource("GradientTexture2D_tnvqr")
+texture_scale = 1.45
+
+[node name="PointLight2D5" type="PointLight2D" parent="background/CanvasModulate" unique_id=759165725]
+position = Vector2(569.00006, 581.50006)
+scale = Vector2(3.3046877, 0.38888884)
+energy = 1.75
+texture = SubResource("GradientTexture2D_aus7b")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=145963491]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 script = ExtResource("2_g4vts")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=394040740]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = 5
 
 [node name="Control" type="Control" parent="MarginContainer/VBoxContainer" unique_id=1066896963]
@@ -51,6 +171,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 1
 text = "Table 1:
 cost for entry: 0
 base reward: 100
@@ -188,6 +309,36 @@ offset_top = 51.0
 offset_right = -4.0
 offset_bottom = 51.0
 
+[node name="NumbersCalled" type="Label" parent="Dialogue" unique_id=1894273181]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -573.0
+offset_top = -374.0
+offset_right = -533.0
+offset_bottom = -296.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 57
+script = ExtResource("5_ro85i")
+
+[node name="Call cooldown" type="Timer" parent="Dialogue/NumbersCalled" unique_id=178822328]
+wait_time = 0.156
+autostart = true
+
+[node name="inventorystuff" parent="Dialogue/NumbersCalled" unique_id=1217815479 instance=ExtResource("6_u3h3o")]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.012820513
+anchor_bottom = 0.98717946
+offset_top = 1.0
+offset_bottom = 1.0
+
 [node name="ShowMoneyOwned" parent="." unique_id=189258708 instance=ExtResource("5_wsl3b")]
 layout_mode = 1
 anchors_preset = 0
@@ -207,3 +358,4 @@ grow_vertical = 1
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/TextureRect2/Button" to="." method="_on_button_pressed5"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/TextureRect3/Button" to="." method="_on_button_pressed6"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/TextureRect4/Button" to="." method="_on_button_pressed7"]
+[connection signal="timeout" from="Dialogue/NumbersCalled/Call cooldown" to="Dialogue/NumbersCalled" method="_on_timer_timeout"]

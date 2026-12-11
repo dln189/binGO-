@@ -54,3 +54,9 @@ func _input(event) -> void:
 	#print(GlobalStuff.checkforbuy)
 	#pass # Replace with function body.
 	#pass # Replace with function body.
+
+
+func _on_leaveshop_pressed() -> void:
+	get_tree().change_scene_to_file("res://Scenes/Table.tscn")
+		
+	pass # Replace with function body.
