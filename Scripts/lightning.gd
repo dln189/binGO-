@@ -1,4 +1,5 @@
 extends TextureRect
+@onready var lightningsfx = $subtlelightningsfx
 
 func _ready() -> void:
 	GlobalStuff.flash_requested.connect(flash)
@@ -16,5 +17,6 @@ func flash(indexgrid) -> void:
 		global_position.x = 625
 	
 	show()
+	lightningsfx.play()
 	await get_tree().create_timer(0.3).timeout
 	hide()

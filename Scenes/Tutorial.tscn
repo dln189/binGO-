@@ -5,7 +5,6 @@
 [ext_resource type="PackedScene" uid="uid://1sndk1u16ba0" path="res://Scenes/bingoboard.tscn" id="2_7bloo"]
 [ext_resource type="PackedScene" uid="uid://dt65a0ffr7yje" path="res://Scenes/GameStart.tscn" id="4_7bloo"]
 [ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="5_3j26a"]
-[ext_resource type="Texture2D" uid="uid://dw4nw42etsixh" path="res://SpritesTemp/catphonebad.png" id="5_rlm2d"]
 [ext_resource type="Script" uid="uid://u8xb7s68bm4r" path="res://Scripts/label.gd" id="6_3j26a"]
 
 [node name="Tutorial" type="Node2D" unique_id=405799437]
@@ -36,7 +35,6 @@ offset_left = 586.0
 offset_top = 378.0
 offset_right = 586.0
 offset_bottom = 378.0
-friendlycatpfp = ExtResource("5_rlm2d")
 
 [node name="NumbersCalled" type="Label" parent="Dialogue" unique_id=687654631]
 unique_name_in_owner = true
@@ -56,7 +54,7 @@ theme_override_font_sizes/font_size = 57
 script = ExtResource("6_3j26a")
 
 [node name="Call cooldown" type="Timer" parent="Dialogue/NumbersCalled" unique_id=1341825922]
-wait_time = 0.013999999999999999
+wait_time = 0.01399999999999999
 autostart = true
 
 [node name="inventorystuff" parent="Dialogue/NumbersCalled" unique_id=38151276 instance=ExtResource("5_3j26a")]

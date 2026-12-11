@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://cjwa24t15770a" path="res://Scenes/ScoreMulti.tscn" id="7_gf7yt"]
 [ext_resource type="Texture2D" uid="uid://dm3nx05rx31py" path="res://SpritesTemp/lightningbolt.png" id="8_n8uo3"]
 [ext_resource type="Script" uid="uid://kj210rpq67r" path="res://Scripts/lightning.gd" id="9_j0gky"]
+[ext_resource type="AudioStream" uid="uid://cf1dtqiv0cdoy" path="res://SFX/lightningsfx.mp3" id="10_wa674"]
 [ext_resource type="PackedScene" uid="uid://whhvr24nd5jj" path="res://Scenes/Balls.tscn" id="11_ja0wn"]
 
 [sub_resource type="Gradient" id="Gradient_gf7yt"]
@@ -132,6 +133,11 @@ scale = Vector2(1.0351563, 10.5625)
 color = Color(1, 1, 0.28235295, 1)
 energy = 2.79
 texture = SubResource("GradientTexture2D_8tn5n")
+
+[node name="subtlelightningsfx" type="AudioStreamPlayer2D" parent="Lighting/Lightning" unique_id=211069264]
+position = Vector2(-381, 1)
+stream = ExtResource("10_wa674")
+volume_db = 24.0
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2004814634]
 
