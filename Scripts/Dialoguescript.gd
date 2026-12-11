@@ -125,7 +125,6 @@ func _on_button_pressed() -> void:
 		text.visible_characters = text.get_total_character_count()
 
 func _process(delta: float) -> void:
-
 	if GlobalStuff.usedthunderfortutorial == true:
 		usedthunderitem.emit()
 		GlobalStuff.usedthunderfortutorial = false
