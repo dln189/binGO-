@@ -3,6 +3,7 @@ extends Node
 @onready var text = $CanvasLayer/MarginContainer/HBoxContainer/textcontainer/MarginContainer/Label
 @onready var imgholder = $CanvasLayer/MarginContainer/HBoxContainer/imgcontainer/TextureRect
 @export var friendlycatpfp = load("res://SpritesTemp/catphonebad.png")
+@export var shopcatpfp = load("res://SpritesTemp/homelesscatbad.png")
 @onready var dialogue_text = " a "
 @export var textspeed: float = 2.0
 var checkforskip = 0
@@ -13,6 +14,7 @@ var current_tween: Tween
 signal clickedtableone
 
 var callexampledialoguechange = false
+var shoptutorialrunning = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -22,10 +24,29 @@ func _ready() -> void:
 			GlobalStuff.tutorial3 = true
 	pass # Replace with function body.
 	if GlobalStuff.tutorial4 == true and GlobalStuff.shoptutorialdone == false:
+		shoptutorialrunning = true
+		GlobalStuff.shoptutorialdone = true
 		shopdialoguetutorial()
+		
+	if GlobalStuff.mafiagame == true:
+		GlobalStuff.mafiagame = false
+		runmafiadialogue()
+	else:
+		call_deferred("checkscenedialogue")
+func runmafiadialogue():
+	showdialoguestuf()
+	GlobalStuff.hideinventory = true
+	showdialogue("Well lil kit, looks like this is it. Win this and we can live the easy life from here, use your items to their fullest potential and win big.")
+	await continueinput
+	imgholder.texture = shopcatpfp
+	showdialogue("What you lookin to buy lil kit?")
+	await continueinput
+	GlobalStuff.hideinventory = false
+	hidedialoguestuff()
+	imgholder = friendlycatpfp
+	
 func runtutorial():
-	var inventoryholder = $inventorystuff
-	inventoryholder.visible = false
+	GlobalStuff.hideinventory = true
 	showdialogue("This is it lil kit, your almost ready for your first game, just gotta go over the basics. After this we will be one step closer to challenging the cat mafia. One step closer to dethroning their control over the underground bingo world. Don't worry kid, we will start at the bottom of the barrel in terms of bingo players, i'll teach you the basics so one day you can beat the cat mafia.")
 	await continueinput
 	showdialogue("Alright, the road to mastering binGO is a simple one, simply watch for what numbers are called in the top left and mark them off as you see em, but be careful, calling a false bingo will cause a harsh penalty on your winnings")
@@ -33,15 +54,16 @@ func runtutorial():
 	showdialogue("Well then, i'll show you our secret weapon to climb the ranks, I have gathered a wide range of underground PURRRRoducts that can give us an edge against the other players, use them efficiently and there is no way we can lose, click to continue then try using the lightning bolt on the center collumn")
 	await continueinput
 	hidedialoguestuff()
-	inventoryholder.visible = true
+	GlobalStuff.hideinventory = false
 	await usedthunderitem # come back to add this
-	inventoryholder.visible = false
+	GlobalStuff.hideinventory = true
 	showdialoguestuf()
 	showdialogue("This shocking gamechanger has the ability to show you what boxes should be marked off in a row. Make sure to use this before calling bingo to make sure you aren't calling a false binGO! To call bingo simply click the bingo button at the top of the sheet.")
 	await continueinput
 	showdialogue("Alright, that covers the basics for now lil kit, let's play this board out so you can get the hang of it. Then, you can meet me after the game to talk about playing at different tables")
 	await continueinput
 	hidedialoguestuff()
+	GlobalStuff.hideinventory = false
 	GlobalStuff.startgame = true
 	GlobalStuff.tutorial2 = true
 	await tutorialgamewon
@@ -65,11 +87,10 @@ func tutorialchoosewhattable():
 	await clickedtableone 
 	
 func shopdialoguetutorial():
-	var inventoryholder = $inventory
-	inventoryholder.visible = false
+	GlobalStuff.hideinventory = true
 	showdialoguestuf()
 	showdialogue("Well then, this is the final stop before hitting the boards, here we PURRRRchase PURRRRoducts that give us a winning edge against our opponents. To get you started, ill give you 200 gold. Spend it on abilities to help you get through your first match")
-	GlobalStuff.moneyowned = 200
+	GlobalStuff.moneyowned = 2000000000
 	await continueinput
 	showdialogue("Alright, im leaving everything to you now lil kit, make it to the top and make some serious cash. When your ready to play, click that door behind the shop.")
 	await continueinput
@@ -78,7 +99,7 @@ func shopdialoguetutorial():
 	GlobalStuff.tutorial2 = false
 	GlobalStuff.tutorial3 = false
 	GlobalStuff.tutorial4 = false
-	inventoryholder.visible = true
+	GlobalStuff.hideinventory = false
 	GlobalStuff.gameover = false
 	pass
 
@@ -122,8 +143,9 @@ func _on_button_pressed() -> void:
 		checkforskip = 0
 		continueinput.emit()
 	else:
-		current_tween.kill()
-		text.visible_characters = text.get_total_character_count()
+		if current_tween:
+			current_tween.kill()
+			text.visible_characters = text.get_total_character_count()
 
 func _process(delta: float) -> void:
 	if GlobalStuff.usedthunderfortutorial == true:
@@ -135,22 +157,36 @@ func _process(delta: float) -> void:
 	if GlobalStuff.tutorial == true:
 		GlobalStuff.tutorial = false
 		runtutorial()
-	if GlobalStuff.selecttable == true:
-		GlobalStuff.selecttable = false
-		runselecttable()
-	
 	if GlobalStuff.tutorial3 == true:
 		GlobalStuff.tutorial3 = false
 		tutorialchoosewhattable()
-	
+func runshop():
+	if shoptutorialrunning == false and GlobalStuff.mafiagame == false:
+		showdialoguestuf()
+		imgholder.texture = shopcatpfp
+		GlobalStuff.hideinventory = true
+		showdialogue("What you lookin to buy lil kit?")
+		await continueinput
+		imgholder = friendlycatpfp
+		GlobalStuff.hideinventory = false
+		hidedialoguestuff()
 func runselecttable():
 	if GlobalStuff.tutorial3 == false:
+		showdialoguestuf()
 		showdialogue("Alright lil kit, what table will you be playing at, remember to have some money leftover for the shop")
 		await continueinput
 		hidedialoguestuff()
 		pass
 		
-	
+func checkscenedialogue():
+	if GlobalStuff.selecttable == true:
+		GlobalStuff.selecttable = false
+		runselecttable()
+	if GlobalStuff.shopactive == true:
+		GlobalStuff.shopactive = false
+		runshop()
+
+
 	if callexampledialoguechange == true:
 		# basically change this to call(whatever the dialogue is called)
 		exampledialoguechange()
