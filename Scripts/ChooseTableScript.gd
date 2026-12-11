@@ -3,6 +3,7 @@ extends Node
 @onready var leftarrow = $MarginContainer2/HBoxContainer/LeftArrow
 @onready var rightarrow = $MarginContainer2/HBoxContainer/RightArrow
 @onready var mainbutton = $MarginContainer2/HBoxContainer/TableDecision
+@onready var clicksfx = $AudioStreamPlayer2D
 @onready var checkposition = 0
 # Called when the node enters the scene tree for the first time.
 
@@ -53,11 +54,17 @@ enemies: 8"
 	
 func _on_right_arrow_pressed_right() -> void:
 	checkposition += 1
+	if checkposition < 7:
+		clicksfx.play()
+	
 	
 func _on_left_arrow_pressed_left() -> void:
 	checkposition -= 1
+	if checkposition > -1:
+		clicksfx.play()
 
 func _on_table_decision_pressedmain() -> void:
+	clicksfx.play()
 	GlobalStuff.tutorial4 = true
 	if checkposition == 0:
 		var cost = 0

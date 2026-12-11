@@ -88,7 +88,7 @@ offset_right = 91.0
 offset_bottom = 57.0
 scale = Vector2(1.5, 1.5)
 
-[node name="Lightningboltpurchase" parent="." unique_id=822610949 instance=ExtResource("4_e5ji4")]
+[node name="Lightningboltpurchase" parent="." unique_id=109675072 instance=ExtResource("4_e5ji4")]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://blivnqfpornnr" path="res://Scripts/BuyPowerUp.gd" id="1_xjqc5"]
 [ext_resource type="Texture2D" uid="uid://cjitpfhoabq1b" path="res://SpritesTemp/waterballoon2.png" id="2_xms2c"]
 [ext_resource type="Texture2D" uid="uid://drymhvqfmtj6q" path="res://SpritesTemp/coin.png" id="3_arvwi"]
+[ext_resource type="AudioStream" uid="uid://c8g3b67kxn2xg" path="res://SFX/purchasenew.mp3" id="4_5tt6i"]
 
 [node name="SellItem" type="Control" unique_id=234224669 node_paths=PackedStringArray("card_frame", "costlabel")]
 layout_mode = 3
@@ -40,3 +41,16 @@ offset_bottom = 34.0
 scale = Vector2(0.64, 0.65911806)
 texture = ExtResource("3_arvwi")
 stretch_mode = 3
+
+[node name="Button" type="Button" parent="TextureRect" unique_id=856680698]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=946885933]
+stream = ExtResource("4_5tt6i")
+
+[connection signal="pressed" from="TextureRect/Button" to="." method="_on_button_pressed"]
