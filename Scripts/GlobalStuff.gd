@@ -25,6 +25,7 @@ var numberofops = 0
 var reward = 0
 var selecttable = false
 var numofbingo = 0
+var shoptutorialdone = false
 
 
 func _process(delta) -> void:

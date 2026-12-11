@@ -21,7 +21,7 @@ func _ready() -> void:
 			GlobalStuff.tutorial2 = false
 			GlobalStuff.tutorial3 = true
 	pass # Replace with function body.
-	if GlobalStuff.tutorial4 == true:
+	if GlobalStuff.tutorial4 == true and GlobalStuff.shoptutorialdone == false:
 		shopdialoguetutorial()
 func runtutorial():
 	var inventoryholder = $inventorystuff
@@ -114,7 +114,6 @@ func examplepfpchange():
 
 
 func _on_button_pressed() -> void:
-	print("hello")
 	clickedtableone.emit()
 	if text.visible_characters >= text.get_total_character_count():
 		checkforskip = 1
