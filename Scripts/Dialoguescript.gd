@@ -2,25 +2,24 @@ extends Node
 
 @onready var text = $MarginContainer/HBoxContainer/textcontainer/MarginContainer/Label
 @onready var imgholder = $MarginContainer/HBoxContainer/imgcontainer/TextureRect
-@onready var inventoryholder = $NumbersCalled/inventorystuff
 @export var friendlycatpfp = load("res://SpritesTemp/catphonebad.png")
 @onready var dialogue_text = " a "
-@export var textspeed = 2
+@export var textspeed: float = 2.0
 var checkforskip = 0
 signal continueinput
 signal usedthunderitem
 signal tutorialgamewon
 var current_tween: Tween
+@onready var inventoryholder = $NumbersCalled/inventorystuff
 
 var callexampledialoguechange = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	inventoryholder.visible = false
 	examplepfpchange()
-	GlobalStuff.tutorial = true
 	pass # Replace with function body.
 func runtutorial():
+	inventoryholder.visible = false
 	showdialogue("This is it lil kit, your almost ready for your first game, just gotta go over the basics. After this we will be one step closer to challenging the cat mafia. One step closer to dethroning their control over the underground bingo world. Don't worry kid, we will start at the bottom of the barrel in terms of bingo players, i'll teach you the basics so one day you can beat the cat mafia.")
 	await continueinput
 	showdialogue("Alright, the road to mastering binGO is a simple one, simply watch for what numbers are called and mark them off as you see em, but be careful, calling a false bingo will cause a harsh penalty on your winnings")
@@ -90,6 +89,15 @@ func _process(delta: float) -> void:
 	if GlobalStuff.tutorial == true:
 		GlobalStuff.tutorial = false
 		runtutorial()
+	if GlobalStuff.selecttable == true:
+		GlobalStuff.selecttable = false
+		runselecttable()
+		
+func runselecttable():
+	showdialogue("Alright lil kit, what table will you be playing at, remember to have some money leftover for the shop")
+	await continueinput
+	hidedialoguestuff()
+	pass
 		
 	
 	if callexampledialoguechange == true:

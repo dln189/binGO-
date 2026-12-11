@@ -5,8 +5,7 @@ extends Node
 var actualmulti = 0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	actualmulti = float(text.text)
-	text.text = str(actualmulti)
+	text.text = str(GlobalStuff.mainbasemulti)
 	pass # Replace with function body.
 
 
@@ -19,10 +18,6 @@ func _process(delta: float) -> void:
 
 func adjustmulti():
 	if GlobalStuff.halfscore == true:
-		actualmulti /= 2
+		GlobalStuff.mainbasemulti /= 2
 		GlobalStuff.halfscore = false
-		text.text = str(actualmulti)
-	if GlobalStuff.doublescore == true:
-		actualmulti *= 2
-		GlobalStuff.doublescore = false
-		text.text = str(actualmulti)
+		text.text = str(GlobalStuff.mainbasemulti)
