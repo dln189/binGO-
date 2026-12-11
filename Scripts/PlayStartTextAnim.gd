@@ -22,6 +22,3 @@ func _process(delta: float) -> void:
 	if GlobalStuff.startgame == true:
 			GlobalStuff.startgame = false
 			dostuff()
-	print (GlobalStuff.startgame)
-	print(GlobalStuff.balltext)
-	print(GlobalStuff.ballcolor)
