@@ -8,6 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://54b6a25s6dvf" path="res://SFX/sad.mp3" id="5_hlso6"]
 [ext_resource type="AudioStream" uid="uid://d2lfqumpn6ey" path="res://SFX/youlose.mp3" id="6_gmbt2"]
 [ext_resource type="AudioStream" uid="uid://c65m6rg2kwbn8" path="res://SFX/booing.mp3" id="7_cabso"]
+[ext_resource type="AudioStream" uid="uid://bxk3s18v86pg1" path="res://SFX/rubbingoutsfx.mp3" id="9_ehc2h"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ai6g8"]
 bg_color = Color(0.88393587, 0.31081653, 0.2719036, 1)
@@ -839,6 +840,9 @@ volume_db = -12.772
 [node name="Booing" type="AudioStreamPlayer" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=14710832]
 stream = ExtResource("7_cabso")
 volume_db = -19.158
+
+[node name="rubbingoutsfx" type="AudioStreamPlayer2D" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=2098301423]
+stream = ExtResource("9_ehc2h")
 
 [node name="BingoMessage" type="Label" parent="PlayerBoard" unique_id=239878279]
 visible = false

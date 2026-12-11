@@ -24,27 +24,27 @@ func _ready() -> void:
 	if GlobalStuff.tutorial4 == true:
 		shopdialoguetutorial()
 func runtutorial():
-	var inventoryholder = $NumbersCalled/inventorystuff
+	var inventoryholder = $inventorystuff
 	inventoryholder.visible = false
 	showdialogue("This is it lil kit, your almost ready for your first game, just gotta go over the basics. After this we will be one step closer to challenging the cat mafia. One step closer to dethroning their control over the underground bingo world. Don't worry kid, we will start at the bottom of the barrel in terms of bingo players, i'll teach you the basics so one day you can beat the cat mafia.")
 	await continueinput
-	showdialogue("Alright, the road to mastering binGO is a simple one, simply watch for what numbers are called and mark them off as you see em, but be careful, calling a false bingo will cause a harsh penalty on your winnings")
+	showdialogue("Alright, the road to mastering binGO is a simple one, simply watch for what numbers are called in the top left and mark them off as you see em, but be careful, calling a false bingo will cause a harsh penalty on your winnings")
 	await continueinput
-	showdialogue("Well then, i'll show you our secret weapon to climb the ranks, I have gathered a wide range of underground purroducts that can give us an edge against the other players, use them efficiently and there is no way we can lose, click to continue then try using the lightning bolt on the center collumn")
+	showdialogue("Well then, i'll show you our secret weapon to climb the ranks, I have gathered a wide range of underground PURRRRoducts that can give us an edge against the other players, use them efficiently and there is no way we can lose, click to continue then try using the lightning bolt on the center collumn")
 	await continueinput
 	hidedialoguestuff()
 	inventoryholder.visible = true
 	await usedthunderitem # come back to add this
 	inventoryholder.visible = false
 	showdialoguestuf()
-	showdialogue("This shocking gamechanger has the ability to show you what boxes should be marked off in a row. Make sure to use this before calling bingo to make sure you aren't calling a false binGO! To call bingo simply click bingo button at the top of the sheet.")
+	showdialogue("This shocking gamechanger has the ability to show you what boxes should be marked off in a row. Make sure to use this before calling bingo to make sure you aren't calling a false binGO! To call bingo simply click the bingo button at the top of the sheet.")
 	await continueinput
-	showdialogue("Alright, that covers the basics for now lil kit, let's play this board out so you can get the hang of it then you can meet me after the game to talk about playing at different tables")
+	showdialogue("Alright, that covers the basics for now lil kit, let's play this board out so you can get the hang of it. Then, you can meet me after the game to talk about playing at different tables")
 	await continueinput
 	hidedialoguestuff()
 	GlobalStuff.startgame = true
-	await tutorialgamewon
 	GlobalStuff.tutorial2 = true
+	await tutorialgamewon
 	get_tree().change_scene_to_file("res://Scenes/Choosewhattable.tscn")
 	
 func tutorialchoosewhattable():
@@ -55,7 +55,7 @@ func tutorialchoosewhattable():
 	await continueinput
 	showdialogue("Each table is different but there are three key factors when deciding what table to play at, the first is the cost for entry, this is how much you have to pay in order to have a seat at the table. ")
 	await continueinput
-	showdialogue("The next important factor is the multiplier, this is how much money you make on a win based on the cost for entry, as the first table has no entry fee it has a flat reward of $100. The multipliers make the more expensive tables much more purrofitable ")
+	showdialogue("The next important factor is the multiplier, this is how much money you make on a win based on the cost for entry, as the first table has no entry fee it has a flat reward of $100. The multipliers make the more expensive tables much more PURRRRRofitable ")
 	await continueinput
 	showdialogue("The final factor is how many opponents you will face, more rewarding tables have more enemies which makes them more risky and much more intense, remember the more opponents that finish before you, the more your rewards decrease. ")
 	await continueinput
@@ -68,7 +68,8 @@ func shopdialoguetutorial():
 	var inventoryholder = $inventory
 	inventoryholder.visible = false
 	showdialoguestuf()
-	showdialogue("Well then, this is the final stop before hitting the boards, here we purrchase products that give us a winning edge against our opponents. To get you started, ill give you 200 gold. Spend it on abilities to help you get through your first match")
+	showdialogue("Well then, this is the final stop before hitting the boards, here we PURRRRchase PURRRRoducts that give us a winning edge against our opponents. To get you started, ill give you 200 gold. Spend it on abilities to help you get through your first match")
+	GlobalStuff.moneyowned = 200
 	await continueinput
 	showdialogue("Alright, im leaving everything to you now lil kit, make it to the top and make some serious cash. When your ready to play, click that door behind the shop.")
 	await continueinput
