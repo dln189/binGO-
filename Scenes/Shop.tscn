@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://cs85yjbivy02d" path="res://Scenes/ItemShopStuff/Phoneshop.tscn" id="7_ccd4q"]
 [ext_resource type="PackedScene" uid="uid://yn8wqwbwkcj8" path="res://Scenes/ItemShopStuff/Fifthitemshop.tscn" id="8_1mgah"]
 [ext_resource type="Texture2D" uid="uid://dah7mg5vlbt6x" path="res://SpritesTemp/smoke.png" id="9_ct2yw"]
+[ext_resource type="PackedScene" uid="uid://b13yhaahbtl5j" path="res://Scenes/ShowMoneyOwned.tscn" id="10_ccd4q"]
 
 [sub_resource type="Gradient" id="Gradient_ccd4q"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
@@ -205,3 +206,10 @@ position = Vector2(569.00006, 581.50006)
 scale = Vector2(3.3046877, 0.38888884)
 energy = 1.75
 texture = SubResource("GradientTexture2D_ccd4q")
+
+[node name="ShowMoneyOwned" parent="." unique_id=189258708 instance=ExtResource("10_ccd4q")]
+layout_mode = 1
+offset_left = 2.0
+offset_top = -1.0
+offset_right = 2.0
+offset_bottom = -1.0
