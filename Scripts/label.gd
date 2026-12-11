@@ -35,7 +35,7 @@ func changecall(num) -> void:
 
 
 func _on_timer_timeout() -> void:
-
+	print(calledvers2)
 	if slow == false:
 		if wait == false:
 			_call()
@@ -57,10 +57,7 @@ func _call() -> void:
 					print("All numbers have been called!")
 					GlobalStuff.active = false
 				call = rng.randi_range(1, 75)
-				if called.has(call):
-					_on_timer_timeout()
-				else:
-					if call <= 15:
+				if call <= 15:
 						check1 = check1 + 1
 						if check1 == 15:
 							totalchecks = totalchecks + 1
@@ -70,7 +67,7 @@ func _call() -> void:
 						GlobalStuff.callednumbers.append(call)
 						called.append(call)
 						calledvers2.append(text)
-					elif call <= 30:
+				elif call <= 30:
 						check2 = check2 + 1
 						if check2 == 15:
 							totalchecks = totalchecks + 1
@@ -80,7 +77,7 @@ func _call() -> void:
 						GlobalStuff.callednumbers.append(call)
 						called.append(call)
 						calledvers2.append(text)
-					elif call <= 45:
+				elif call <= 45:
 						check3 = check3 + 1
 						if check3 == 15:
 							totalchecks = totalchecks + 1
@@ -90,7 +87,7 @@ func _call() -> void:
 						GlobalStuff.callednumbers.append(call)
 						called.append(call)
 						calledvers2.append(text)
-					elif call <= 60:
+				elif call <= 60:
 						check4 = check4 + 1
 						if check4 == 15:
 							totalchecks = totalchecks + 1
@@ -100,7 +97,7 @@ func _call() -> void:
 						GlobalStuff.callednumbers.append(call)
 						called.append(call)
 						calledvers2.append(text)
-					elif call <= 75:
+				elif call <= 75:
 						check5 = check5 + 1
 						if check5 == 15:
 							totalchecks = totalchecks + 1
@@ -110,7 +107,7 @@ func _call() -> void:
 						GlobalStuff.callednumbers.append(call)
 						called.append(call)
 						calledvers2.append(text)
-					else: 
+				else: 
 						print("something went wrong, invalid call number")
 		if change == true:
 			text = str(changenum)+"..."
