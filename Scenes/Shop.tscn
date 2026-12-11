@@ -48,8 +48,7 @@ fill_from = Vector2(0.5074929, 0.50427353)
 fill_to = Vector2(0.5533832, 1)
 
 [sub_resource type="Gradient" id="Gradient_n8uo3"]
-offsets = PackedFloat32Array(0, 0.959799, 1)
-colors = PackedColorArray(1, 1, 1, 1, 0.5276382, 0.5276382, 0.5276382, 1, 0, 0, 0, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_ccd4q"]
 gradient = SubResource("Gradient_n8uo3")
@@ -57,6 +56,7 @@ width = 256
 height = 234
 fill = 2
 fill_from = Vector2(0.5, 0.51282054)
+fill_to = Vector2(0.37109375, 0)
 
 [node name="Shop" type="Control" unique_id=1691903983]
 layout_mode = 3
@@ -202,8 +202,8 @@ texture = SubResource("GradientTexture2D_ai6g8")
 texture_scale = 1.45
 
 [node name="PointLight2D5" type="PointLight2D" parent="CanvasModulate" unique_id=576983179]
-position = Vector2(569.00006, 581.50006)
-scale = Vector2(3.3046877, 0.38888884)
+position = Vector2(570, 582.5)
+scale = Vector2(3.3203123, 0.38888907)
 energy = 1.75
 texture = SubResource("GradientTexture2D_ccd4q")
 
