@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://mtlpoafs3ymq" path="res://SpritesTemp/start.png" id="9_uayj6"]
 [ext_resource type="Script" uid="uid://c0lu88sik5b2n" path="res://Scenes/start.gd" id="10_fyxfr"]
 [ext_resource type="Texture2D" uid="uid://bstf0wx5hitsb" path="res://SpritesTemp/catdoor.png" id="10_xo3ka"]
+[ext_resource type="AudioStream" uid="uid://dmacxi0uhenbl" path="res://SFX/click.mp3" id="11_fyxfr"]
 
 [sub_resource type="Gradient" id="Gradient_lgpea"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
@@ -753,6 +754,9 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_uayj6")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_fyxfr")
 theme_override_styles/hover = SubResource("StyleBoxFlat_gwl3n")
 script = ExtResource("10_fyxfr")
+
+[node name="ClickSFX" type="AudioStreamPlayer2D" parent="CanvasLayer/TextureRect/Button" unique_id=165493692]
+stream = ExtResource("11_fyxfr")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1347978672]
 texture_filter = 1

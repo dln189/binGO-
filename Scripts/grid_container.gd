@@ -10,6 +10,7 @@ var bingo = false
 @onready var happysfx = $Celebration
 @onready var booingsfx = $Booing
 @onready var youlosesfx = $Youlose
+@onready var rubbingoursfx = $rubbingoutsfx
 var numofbingo = 0
 var checkforbingoisdone = false
 
@@ -68,6 +69,9 @@ func button_toggled(button: Button) -> void:
 		else:
 			completesquares.erase(int(button.text))
 			comparray.erase(pos)
+			rubbingoursfx.play()
+			anim.play("cross", -1, true)
+			await anim.animation_finished
 			anim.stop()
 			anim.frame = 0
 			anim.visible = false

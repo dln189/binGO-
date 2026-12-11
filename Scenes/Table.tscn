@@ -13,22 +13,22 @@
 [ext_resource type="AudioStream" uid="uid://cf1dtqiv0cdoy" path="res://SFX/lightningsfx.mp3" id="10_wa674"]
 [ext_resource type="PackedScene" uid="uid://whhvr24nd5jj" path="res://Scenes/Balls.tscn" id="11_ja0wn"]
 
-[sub_resource type="Gradient" id="Gradient_gf7yt"]
+[sub_resource type="Gradient" id="Gradient_wa674"]
 offsets = PackedFloat32Array(0, 0.6432161)
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_6sj1v"]
-gradient = SubResource("Gradient_gf7yt")
+gradient = SubResource("Gradient_wa674")
 width = 256
 height = 256
 fill = 1
 fill_from = Vector2(0.52136755, 0.48290598)
 
-[sub_resource type="Gradient" id="Gradient_ja0wn"]
+[sub_resource type="Gradient" id="Gradient_chl0b"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_ja0wn"]
-gradient = SubResource("Gradient_ja0wn")
+gradient = SubResource("Gradient_chl0b")
 fill = 1
 fill_from = Vector2(0.51282054, 0)
 fill_to = Vector2(0, 0.25213677)
@@ -37,12 +37,12 @@ fill_to = Vector2(0, 0.25213677)
 background_mode = 3
 glow_enabled = true
 
-[sub_resource type="Gradient" id="Gradient_j0gky"]
+[sub_resource type="Gradient" id="Gradient_uj6us"]
 offsets = PackedFloat32Array(0.07537688, 0.5125628, 0.9170854, 1)
 colors = PackedColorArray(0, 0, 0, 1, 0.9789514, 0.9789514, 0.9789514, 1, 0.040369093, 0.040369093, 0.040369093, 1, 0, 0, 0, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_8tn5n"]
-gradient = SubResource("Gradient_j0gky")
+gradient = SubResource("Gradient_uj6us")
 width = 256
 
 [node name="Node2D" type="Node2D" unique_id=1146217752]
@@ -137,7 +137,7 @@ texture = SubResource("GradientTexture2D_8tn5n")
 [node name="subtlelightningsfx" type="AudioStreamPlayer2D" parent="Lighting/Lightning" unique_id=211069264]
 position = Vector2(-381, 1)
 stream = ExtResource("10_wa674")
-volume_db = 24.0
+volume_db = -1.0
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2004814634]
 
