@@ -10,6 +10,8 @@ var bingo = false
 @onready var happysfx = $Celebration
 @onready var booingsfx = $Booing
 @onready var youlosesfx = $Youlose
+var numofbingo = 0
+var checkforbingoisdone = false
 
 @export var bingomessage = Label
 # Called when the node enters the scene tree for the first time.
@@ -87,6 +89,8 @@ func _on_button_pressed() -> void:
 				bingo = true
 				GlobalStuff.doublescore = true
 				GlobalStuff.gameover = true
+				GlobalStuff.numofbingo += 1
+				checkforbingoisdone = true
 			else:
 				if bingo == false:
 					print("incorrect bingo")
@@ -103,6 +107,8 @@ func _on_button_pressed() -> void:
 				bingo = true
 				GlobalStuff.doublescore = true
 				GlobalStuff.gameover = true
+				GlobalStuff.numofbingo += 1
+				checkforbingoisdone = true
 			else:
 				if bingo == false:
 					print("incorrect bingo")
@@ -118,6 +124,8 @@ func _on_button_pressed() -> void:
 				bingo = true
 				GlobalStuff.doublescore = true
 				GlobalStuff.gameover = true
+				GlobalStuff.numofbingo += 1
+				checkforbingoisdone = true
 			else:
 				if bingo == false:
 					print("incorrect bingo")
@@ -411,4 +419,9 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 
 func _process(delta) -> void:
 	if GlobalStuff.gameover == true:
+		if checkforbingoisdone == true:
+			checkforbingoisdone = false
+			GlobalStuff.doublescore = true
+			GlobalStuff.moneyowned += GlobalStuff.mainbasemulti*GlobalStuff.reward
 		GlobalStuff.active = false
+		

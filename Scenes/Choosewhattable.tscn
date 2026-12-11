@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dbsyomxmjaqh5" path="res://SpritesTemp/textbg.png" id="1_taiop"]
 [ext_resource type="Script" uid="uid://cn8m08tmcgxrk" path="res://Scripts/ActiveDialogueSelectTable.gd" id="2_g4vts"]
 [ext_resource type="PackedScene" uid="uid://dk1as232bbncd" path="res://Scenes/Dialogue.tscn" id="3_utyby"]
+[ext_resource type="PackedScene" uid="uid://b13yhaahbtl5j" path="res://Scenes/ShowMoneyOwned.tscn" id="5_wsl3b"]
 
 [node name="Choosewhattable" type="Control" unique_id=1237550404]
 layout_mode = 3
@@ -186,6 +187,18 @@ offset_left = -4.0
 offset_top = 51.0
 offset_right = -4.0
 offset_bottom = 51.0
+
+[node name="ShowMoneyOwned" parent="." unique_id=189258708 instance=ExtResource("5_wsl3b")]
+layout_mode = 1
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 65.0
+offset_top = 28.0
+offset_right = 70.0
+offset_bottom = 28.0
+grow_horizontal = 1
+grow_vertical = 1
 
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/TextureRect/Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/TextureRect2/Button" to="." method="_on_button_pressed2"]

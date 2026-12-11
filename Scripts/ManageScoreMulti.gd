@@ -21,3 +21,7 @@ func adjustmulti():
 		GlobalStuff.mainbasemulti /= 2
 		GlobalStuff.halfscore = false
 		text.text = str(GlobalStuff.mainbasemulti)
+	if GlobalStuff.doublescore == true:
+		GlobalStuff.doublescore = false
+		GlobalStuff.mainbasemulti *= (GlobalStuff.numofbingo)
+		text.text = str(GlobalStuff.mainbasemulti)

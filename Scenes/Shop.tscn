@@ -8,54 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://b8cdhdw78geei" path="res://Scenes/ItemShopStuff/MagGlassShop.tscn" id="6_ct2yw"]
 [ext_resource type="PackedScene" uid="uid://cs85yjbivy02d" path="res://Scenes/ItemShopStuff/Phoneshop.tscn" id="7_ccd4q"]
 [ext_resource type="PackedScene" uid="uid://yn8wqwbwkcj8" path="res://Scenes/ItemShopStuff/Fifthitemshop.tscn" id="8_1mgah"]
-[ext_resource type="Texture2D" uid="uid://dah7mg5vlbt6x" path="res://SpritesTemp/smoke.png" id="9_ct2yw"]
-
-[sub_resource type="Gradient" id="Gradient_ccd4q"]
-colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_ct2yw"]
-gradient = SubResource("Gradient_ccd4q")
-fill_from = Vector2(0.5, 0)
-fill_to = Vector2(0.47863248, 0.991453)
-
-[sub_resource type="Gradient" id="Gradient_2aaoe"]
-offsets = PackedFloat32Array(0, 0.40452263, 0.6934673)
-colors = PackedColorArray(1, 1, 1, 1, 0.3043478, 0.3043478, 0.3043478, 1, 0, 0, 0, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_6sj1v"]
-gradient = SubResource("Gradient_2aaoe")
-width = 640
-height = 640
-fill = 1
-fill_from = Vector2(0.48290598, 0.51282054)
-
-[sub_resource type="Environment" id="Environment_6sj1v"]
-glow_enabled = true
-glow_intensity = 1.9
-glow_strength = 1.35
-glow_bloom = 1.0
-
-[sub_resource type="Gradient" id="Gradient_ct2yw"]
-colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_ai6g8"]
-gradient = SubResource("Gradient_ct2yw")
-width = 600
-height = 379
-fill = 1
-fill_from = Vector2(0.5074929, 0.50427353)
-fill_to = Vector2(0.5533832, 1)
-
-[sub_resource type="Gradient" id="Gradient_n8uo3"]
-offsets = PackedFloat32Array(0, 0.959799, 1)
-colors = PackedColorArray(1, 1, 1, 1, 0.5276382, 0.5276382, 0.5276382, 1, 0, 0, 0, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_ccd4q"]
-gradient = SubResource("Gradient_n8uo3")
-width = 256
-height = 234
-fill = 2
-fill_from = Vector2(0.5, 0.51282054)
+[ext_resource type="PackedScene" uid="uid://b13yhaahbtl5j" path="res://Scenes/ShowMoneyOwned.tscn" id="9_ct2yw"]
 
 [node name="Shop" type="Control" unique_id=1691903983]
 layout_mode = 3
@@ -83,11 +36,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 91.0
-offset_top = 57.0
-offset_right = 91.0
-offset_bottom = 57.0
-scale = Vector2(1.5, 1.5)
+offset_left = 59.0
+offset_top = -280.0
+offset_right = 59.0
+offset_bottom = -280.0
 
 [node name="Lightningboltpurchase" parent="." unique_id=822610949 instance=ExtResource("4_e5ji4")]
 layout_mode = 1
@@ -96,11 +48,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -310.0
-offset_top = 56.00003
-offset_right = -310.0
-offset_bottom = 56.00003
-scale = Vector2(1.5, 1.5)
+offset_left = -342.0
+offset_top = -299.0
+offset_right = -342.0
+offset_bottom = -299.0
 
 [node name="ClockShop" parent="." unique_id=1074138070 instance=ExtResource("5_2aaoe")]
 layout_mode = 1
@@ -109,11 +60,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -228.0
-offset_top = 52.0
-offset_right = -228.0
-offset_bottom = 52.0
-scale = Vector2(1.5, 1.5)
+offset_left = -270.0
+offset_top = -296.0
+offset_right = -270.0
+offset_bottom = -296.0
 
 [node name="MagGlassShop" parent="." unique_id=1388257741 instance=ExtResource("6_ct2yw")]
 layout_mode = 1
@@ -122,11 +72,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -142.99997
-offset_top = 56.00003
-offset_right = -142.99997
-offset_bottom = 56.00003
-scale = Vector2(1.5, 1.5)
+offset_left = -199.0
+offset_top = -288.0
+offset_right = -199.0
+offset_bottom = -288.0
 
 [node name="Phoneshop" parent="." unique_id=71470377 instance=ExtResource("7_ccd4q")]
 layout_mode = 1
@@ -135,11 +84,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -69.99997
-offset_top = 55.0
-offset_right = -69.99997
-offset_bottom = 55.0
-scale = Vector2(1.5, 1.5)
+offset_left = -114.0
+offset_top = -283.0
+offset_right = -114.0
+offset_bottom = -283.0
 
 [node name="Fifthitemshop" parent="." unique_id=987195332 instance=ExtResource("8_1mgah")]
 layout_mode = 1
@@ -148,60 +96,14 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 5.0
-offset_top = 57.0
-offset_right = 5.0
-offset_bottom = 57.0
-scale = Vector2(1.5, 1.5)
+offset_left = -33.0
+offset_top = -284.0
+offset_right = -33.0
+offset_bottom = -284.0
 
-[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=2099866524]
-color = Color(0.41598046, 0.41598043, 0.4159804, 1)
-
-[node name="PointLight2D3" type="PointLight2D" parent="CanvasModulate" unique_id=944672792]
-position = Vector2(556.5437, 201.75742)
-scale = Vector2(7.5767593, 3.4450808)
-color = Color(0.90353835, 0.9396017, 0.77602595, 1)
-texture = SubResource("GradientTexture2D_ct2yw")
-
-[node name="PointLight2D2" type="PointLight2D" parent="CanvasModulate" unique_id=473252820]
-position = Vector2(1020.99994, 2.0000005)
-scale = Vector2(0.990647, 1.8056641)
-color = Color(0.75686276, 1, 0.6313726, 1)
-texture = SubResource("GradientTexture2D_6sj1v")
-
-[node name="WorldEnvironment" type="WorldEnvironment" parent="CanvasModulate" unique_id=1784027636]
-environment = SubResource("Environment_6sj1v")
-
-[node name="PointLight2D" type="PointLight2D" parent="CanvasModulate" unique_id=1328095593]
-position = Vector2(137, -4.9999695)
-scale = Vector2(0.9953125, 1.34375)
-color = Color(0.75686276, 1, 0.6313726, 1)
-texture = SubResource("GradientTexture2D_6sj1v")
-
-[node name="CPUParticles2D" type="CPUParticles2D" parent="CanvasModulate" unique_id=1076934300]
-texture_filter = 1
-position = Vector2(1015, 46)
-amount = 20
-texture = ExtResource("9_ct2yw")
-emission_shape = 3
-emission_rect_extents = Vector2(65.135, 31.765)
-direction = Vector2(0, -200)
-spread = 18.25
-gravity = Vector2(0, -41.04)
-initial_velocity_min = 4.86
-initial_velocity_max = 53.57
-scale_amount_min = 1.5
-scale_amount_max = 2.0
-
-[node name="PointLight2D4" type="PointLight2D" parent="CanvasModulate" unique_id=1972611669]
-position = Vector2(568, 417.00003)
-scale = Vector2(1.0999999, 0.55063236)
-color = Color(1, 0.7607843, 0.6509804, 1)
-texture = SubResource("GradientTexture2D_ai6g8")
-texture_scale = 1.45
-
-[node name="PointLight2D5" type="PointLight2D" parent="CanvasModulate" unique_id=576983179]
-position = Vector2(569.00006, 581.50006)
-scale = Vector2(3.3046877, 0.38888884)
-energy = 1.75
-texture = SubResource("GradientTexture2D_ccd4q")
+[node name="ShowMoneyOwned" parent="." unique_id=189258708 instance=ExtResource("9_ct2yw")]
+layout_mode = 1
+offset_left = 2.0
+offset_top = 1.0
+offset_right = 2.0
+offset_bottom = 1.0
