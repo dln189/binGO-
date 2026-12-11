@@ -87,12 +87,14 @@ offset_left = 829.0
 offset_top = 93.0
 offset_right = 829.0
 offset_bottom = 93.0
+mouse_filter = 2
 
 [node name="GameStart" parent="." unique_id=981886103 instance=ExtResource("6_oeoac")]
 offset_left = 575.0
 offset_top = 285.0
 offset_right = 575.0
 offset_bottom = 285.0
+mouse_filter = 2
 
 [node name="Lighting" type="CanvasModulate" parent="." unique_id=751430859]
 color = Color(0.23753911, 0.23753914, 0.23753908, 1)
@@ -141,20 +143,24 @@ volume_db = -1.0
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2004814634]
 
-[node name="Balls" parent="." unique_id=2078641620 instance=ExtResource("11_ja0wn")]
+[node name="Balls" parent="CanvasLayer" unique_id=2078641620 instance=ExtResource("11_ja0wn")]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
+offset_left = -576.0
+offset_top = -324.0
+offset_right = -576.0
+offset_bottom = -324.0
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="Call cooldown" type="Timer" parent="Balls" unique_id=501182914]
+[node name="Call cooldown" type="Timer" parent="CanvasLayer/Balls" unique_id=501182914]
 wait_time = 0.061
 autostart = true
 
-[node name="Control" parent="Balls" unique_id=1217815479 instance=ExtResource("3_3tvtu")]
+[node name="Control" parent="CanvasLayer/Balls" unique_id=1217815479 groups=["inventoryui"] instance=ExtResource("3_3tvtu")]
 layout_mode = 1
 
-[connection signal="timeout" from="Balls/Call cooldown" to="NumbersCalled" method="_on_call_cooldown_timeout"]
+[connection signal="timeout" from="CanvasLayer/Balls/Call cooldown" to="NumbersCalled" method="_on_call_cooldown_timeout"]

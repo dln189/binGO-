@@ -19,7 +19,7 @@ var checkforbingoisdone = false
 func _ready() -> void:
 	rng.randomize()
 	var buttons = get_children()
-
+	GlobalStuff.inventory_changed.emit.call_deferred()
 	for i in range(5): 
 		var number = gennumbersB()
 		var button = buttons[i * 5]
