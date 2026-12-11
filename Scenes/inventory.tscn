@@ -291,6 +291,7 @@ expand_mode = 1
 stretch_mode = 6
 
 [node name="Tooltip" type="PanelContainer" parent="." unique_id=1687892417]
+visible = false
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 125.0
