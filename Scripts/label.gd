@@ -11,7 +11,8 @@ var check3 = 0
 var check4 = 0
 var check5 = 0
 var totalchecks = 0
-
+var change = false
+var changenum = 0
 func _process(delta) -> void:
 	pass
 
@@ -20,68 +21,81 @@ func freeze() -> void:
 	GlobalStuff.active = false
 	await get_tree().create_timer(5).timeout
 	GlobalStuff.active = true
+
+func changecall(num) -> void:
+	change = true
+	changenum = num
+	await get_tree().create_timer(2).timeout
+	change = false
 	
 func _on_timer_timeout() -> void:
 	if GlobalStuff.active == true:
-		if totalchecks <5:
-			if totalchecks == 5:
-				print("All numbers have been called!")
-				GlobalStuff.active = false
-			call = rng.randi_range(1, 75)
-			if called.has(call):
-				_on_timer_timeout()
-			else:
-				if call <= 15:
-					check1 = check1 + 1
-					if check1 == 15:
-						totalchecks = totalchecks + 1
-					text = str(call)+"B"
-					GlobalStuff.balltext = text
-					GlobalStuff.ballcolor = "blue"
-					GlobalStuff.callednumbers.append(call)
-					called.append(call)
-					calledvers2.append(text)
-				elif call <= 30:
-					check2 = check2 + 1
-					if check2 == 15:
-						totalchecks = totalchecks + 1
-					text = str(call)+"I"
-					GlobalStuff.balltext = text
-					GlobalStuff.ballcolor = "red"
-					GlobalStuff.callednumbers.append(call)
-					called.append(call)
-					calledvers2.append(text)
-				elif call <= 45:
-					check3 = check3 + 1
-					if check3 == 15:
-						totalchecks = totalchecks + 1
-					text = str(call)+"N"
-					GlobalStuff.balltext = text
-					GlobalStuff.ballcolor = "yellow"
-					GlobalStuff.callednumbers.append(call)
-					called.append(call)
-					calledvers2.append(text)
-				elif call <= 60:
-					check4 = check4 + 1
-					if check4 == 15:
-						totalchecks = totalchecks + 1
-					text = str(call)+"G"
-					GlobalStuff.balltext = text
-					GlobalStuff.ballcolor = "green"
-					GlobalStuff.callednumbers.append(call)
-					called.append(call)
-					calledvers2.append(text)
-				elif call <= 75:
-					check5 = check5 + 1
-					if check5 == 15:
-						totalchecks = totalchecks + 1
-					text = str(call)+"O"
-					GlobalStuff.balltext = text
-					GlobalStuff.ballcolor = "orange"
-					GlobalStuff.callednumbers.append(call)
-					called.append(call)
-					calledvers2.append(text)
-				else: 
-					print("something went wrong, invalid call number")
+		if change == false:
+			if totalchecks <5:
+				if totalchecks == 5:
+					print("All numbers have been called!")
+					GlobalStuff.active = false
+				call = rng.randi_range(1, 75)
+				if called.has(call):
+					_on_timer_timeout()
+				else:
+					if call <= 15:
+						check1 = check1 + 1
+						if check1 == 15:
+							totalchecks = totalchecks + 1
+						text = str(call)+"B"
+						GlobalStuff.balltext = text
+						GlobalStuff.ballcolor = "blue"
+						GlobalStuff.callednumbers.append(call)
+						called.append(call)
+						calledvers2.append(text)
+					elif call <= 30:
+						check2 = check2 + 1
+						if check2 == 15:
+							totalchecks = totalchecks + 1
+						text = str(call)+"I"
+						GlobalStuff.balltext = text
+						GlobalStuff.ballcolor = "red"
+						GlobalStuff.callednumbers.append(call)
+						called.append(call)
+						calledvers2.append(text)
+					elif call <= 45:
+						check3 = check3 + 1
+						if check3 == 15:
+							totalchecks = totalchecks + 1
+						text = str(call)+"N"
+						GlobalStuff.balltext = text
+						GlobalStuff.ballcolor = "yellow"
+						GlobalStuff.callednumbers.append(call)
+						called.append(call)
+						calledvers2.append(text)
+					elif call <= 60:
+						check4 = check4 + 1
+						if check4 == 15:
+							totalchecks = totalchecks + 1
+						text = str(call)+"G"
+						GlobalStuff.balltext = text
+						GlobalStuff.ballcolor = "green"
+						GlobalStuff.callednumbers.append(call)
+						called.append(call)
+						calledvers2.append(text)
+					elif call <= 75:
+						check5 = check5 + 1
+						if check5 == 15:
+							totalchecks = totalchecks + 1
+						text = str(call)+"O"
+						GlobalStuff.balltext = text
+						GlobalStuff.ballcolor = "orange"
+						GlobalStuff.callednumbers.append(call)
+						called.append(call)
+						calledvers2.append(text)
+					else: 
+						print("something went wrong, invalid call number")
+		if change == true:
+			text = str(changenum)+"..."
+			GlobalStuff.balltext = text
+			GlobalStuff.ballcolor = "orange"
+			GlobalStuff.callednumbers.append(changenum)
+			print(text)
 	else:
 		pass
