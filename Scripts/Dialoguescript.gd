@@ -10,15 +10,21 @@ signal continueinput
 signal usedthunderitem
 signal tutorialgamewon
 var current_tween: Tween
-@onready var inventoryholder = $NumbersCalled/inventorystuff
+signal clickedtableone
 
 var callexampledialoguechange = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	examplepfpchange()
+	if GlobalStuff.tutorial2 == true:
+			GlobalStuff.tutorial2 = false
+			GlobalStuff.tutorial3 = true
 	pass # Replace with function body.
+	if GlobalStuff.tutorial4 == true:
+		shopdialoguetutorial()
 func runtutorial():
+	var inventoryholder = $NumbersCalled/inventorystuff
 	inventoryholder.visible = false
 	showdialogue("This is it lil kit, your almost ready for your first game, just gotta go over the basics. After this we will be one step closer to challenging the cat mafia. One step closer to dethroning their control over the underground bingo world. Don't worry kid, we will start at the bottom of the barrel in terms of bingo players, i'll teach you the basics so one day you can beat the cat mafia.")
 	await continueinput
@@ -36,7 +42,44 @@ func runtutorial():
 	showdialogue("Alright, that covers the basics for now lil kit, let's play this board out so you can get the hang of it then you can meet me after the game to talk about playing at different tables")
 	await continueinput
 	hidedialoguestuff()
+	GlobalStuff.startgame = true
 	await tutorialgamewon
+	GlobalStuff.tutorial2 = true
+	get_tree().change_scene_to_file("res://Scenes/Choosewhattable.tscn")
+	
+func tutorialchoosewhattable():
+	showdialoguestuf()
+	showdialogue("Well done, thats your first binGO of many to come. ")
+	await continueinput
+	showdialogue("Alright, we are finally ready to move onto a real table, now you will be playing against opponents and your goal is to get bingo before them. Each opponent who finishes their board before you halves your reward for winning. ")
+	await continueinput
+	showdialogue("Each table is different but there are three key factors when deciding what table to play at, the first is the cost for entry, this is how much you have to pay in order to have a seat at the table. ")
+	await continueinput
+	showdialogue("The next important factor is the multiplier, this is how much money you make on a win based on the cost for entry, as the first table has no entry fee it has a flat reward of $100. The multipliers make the more expensive tables much more purrofitable ")
+	await continueinput
+	showdialogue("The final factor is how many opponents you will face, more rewarding tables have more enemies which makes them more risky and much more intense, remember the more opponents that finish before you, the more your rewards decrease. ")
+	await continueinput
+	showdialogue("Currently we have no money so let's enter the first table with no entry fee. ")
+	await continueinput
+	hidedialoguestuff()
+	await clickedtableone 
+	
+func shopdialoguetutorial():
+	var inventoryholder = $inventory
+	inventoryholder.visible = false
+	showdialoguestuf()
+	showdialogue("Well then, this is the final stop before hitting the boards, here we purrchase products that give us a winning edge against our opponents. To get you started, ill give you 200 gold. Spend it on abilities to help you get through your first match")
+	await continueinput
+	showdialogue("Alright, im leaving everything to you now lil kit, make it to the top and make some serious cash. When your ready to play, click that door behind the shop.")
+	await continueinput
+	hidedialoguestuff()
+	GlobalStuff.tutorial = false
+	GlobalStuff.tutorial2 = false
+	GlobalStuff.tutorial3 = false
+	GlobalStuff.tutorial4 = false
+	inventoryholder.visible = true
+	pass
+
 
 func hidedialoguestuff():
 	$MarginContainer2/Button.disabled = true
@@ -69,6 +112,8 @@ func examplepfpchange():
 
 
 func _on_button_pressed() -> void:
+	print("hello")
+	clickedtableone.emit()
 	if text.visible_characters >= text.get_total_character_count():
 		checkforskip = 1
 	checkforskip = checkforskip + 1
@@ -80,6 +125,7 @@ func _on_button_pressed() -> void:
 		text.visible_characters = text.get_total_character_count()
 
 func _process(delta: float) -> void:
+
 	if GlobalStuff.usedthunderfortutorial == true:
 		usedthunderitem.emit()
 		GlobalStuff.usedthunderfortutorial = false
@@ -92,12 +138,17 @@ func _process(delta: float) -> void:
 	if GlobalStuff.selecttable == true:
 		GlobalStuff.selecttable = false
 		runselecttable()
-		
+	
+	if GlobalStuff.tutorial3 == true:
+		GlobalStuff.tutorial3 = false
+		tutorialchoosewhattable()
+	
 func runselecttable():
-	showdialogue("Alright lil kit, what table will you be playing at, remember to have some money leftover for the shop")
-	await continueinput
-	hidedialoguestuff()
-	pass
+	if GlobalStuff.tutorial3 == false:
+		showdialogue("Alright lil kit, what table will you be playing at, remember to have some money leftover for the shop")
+		await continueinput
+		hidedialoguestuff()
+		pass
 		
 	
 	if callexampledialoguechange == true:

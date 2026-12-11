@@ -37,7 +37,6 @@ offset_top = 378.0
 offset_right = 586.0
 offset_bottom = 378.0
 friendlycatpfp = ExtResource("5_rlm2d")
-textspeed = null
 
 [node name="NumbersCalled" type="Label" parent="Dialogue" unique_id=687654631]
 unique_name_in_owner = true
@@ -57,7 +56,7 @@ theme_override_font_sizes/font_size = 57
 script = ExtResource("6_3j26a")
 
 [node name="Call cooldown" type="Timer" parent="Dialogue/NumbersCalled" unique_id=1341825922]
-wait_time = 0.156
+wait_time = 0.013999999999999999
 autostart = true
 
 [node name="inventorystuff" parent="Dialogue/NumbersCalled" unique_id=38151276 instance=ExtResource("5_3j26a")]

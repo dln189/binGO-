@@ -7,7 +7,11 @@ var callednumbers = [0]
 var numberofwinningopponents = 0
 var doublescore = false
 var halfscore = false
-var tutorial = false
+var tutorial = true
+var tutorial2 = false
+var tutorial3 = false
+var tutorial4 = false
+
 var startgame = false
 var dialogueactive = false
 var usedthunderfortutorial = false
@@ -24,6 +28,7 @@ var numofbingo = 0
 
 
 func _process(delta) -> void:
+	
 	pass
 
 func activecheckforbuy() -> void:

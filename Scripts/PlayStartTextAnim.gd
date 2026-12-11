@@ -9,11 +9,11 @@ func dostuff():
 		GlobalStuff.startgame = false
 		text.visible = true
 		text.text = "Ready?"
-		await get_tree().create_timer(1.5).timeout
-		text.text = "Set"
-		await get_tree().create_timer(1.5).timeout
-		text.text = "binGO!"
 		await get_tree().create_timer(1).timeout
+		text.text = "Set"
+		await get_tree().create_timer(1).timeout
+		text.text = "binGO!"
+		await get_tree().create_timer(0.5).timeout
 		text.visible = false
 		GlobalStuff.active = true
 

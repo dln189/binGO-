@@ -135,9 +135,9 @@ texture = SubResource("GradientTexture2D_8tn5n")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2004814634]
 
-[node name="Balls" parent="CanvasLayer" unique_id=2078641620 instance=ExtResource("11_ja0wn")]
-texture_filter = 1
-mouse_filter = 2
+[node name="Call cooldown" type="Timer" parent="Balls" unique_id=24042838]
+wait_time = 0.001
+autostart = true
 
 [node name="Inventory" parent="CanvasLayer/Balls" unique_id=1217815479 instance=ExtResource("3_3tvtu")]
 layout_mode = 1

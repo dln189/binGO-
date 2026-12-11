@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://1w7fylbbu6hp" path="res://Scripts/Dialoguescript.gd" id="1_cq6to"]
 [ext_resource type="Texture2D" uid="uid://dbsyomxmjaqh5" path="res://SpritesTemp/textbg.png" id="2_cq6to"]
 [ext_resource type="Texture2D" uid="uid://drymhvqfmtj6q" path="res://SpritesTemp/coin.png" id="2_vqc68"]
+[ext_resource type="Texture2D" uid="uid://dw4nw42etsixh" path="res://SpritesTemp/catphonebad.png" id="2_yfiq0"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vqc68"]
 texture = ExtResource("2_cq6to")
@@ -27,25 +28,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 script = ExtResource("1_cq6to")
-
-[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=528516575]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Button" type="Button" parent="MarginContainer2" unique_id=1603200440]
-custom_minimum_size = Vector2(1300, 1000)
-layout_mode = 2
-mouse_filter = 1
-theme_override_styles/normal = SubResource("StyleBoxTexture_vqc68")
-theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_0hby2")
-theme_override_styles/pressed = SubResource("StyleBoxEmpty_gexym")
-theme_override_styles/hover = SubResource("StyleBoxEmpty_yfiq0")
-theme_override_styles/disabled = SubResource("StyleBoxEmpty_2etbf")
-theme_override_styles/focus = SubResource("StyleBoxEmpty_6v1lj")
+friendlycatpfp = ExtResource("2_yfiq0")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=733495184]
 layout_mode = 1
@@ -83,6 +66,7 @@ size_flags_vertical = 4
 [node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer/textcontainer" unique_id=1098023680]
 custom_minimum_size = Vector2(700, 150)
 layout_mode = 2
+mouse_filter = 2
 texture = ExtResource("2_cq6to")
 
 [node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/textcontainer" unique_id=2065791671]
@@ -104,5 +88,28 @@ layout_mode = 2
 size_flags_vertical = 0
 text = "Temporary text Temporary text Temporary text Temporary text Temporary text Temporary text Temporary text "
 autowrap_mode = 3
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=528516575]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -74.0
+offset_top = -176.0
+offset_right = 74.0
+offset_bottom = 176.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="MarginContainer2" unique_id=1603200440]
+custom_minimum_size = Vector2(1300, 1000)
+layout_mode = 2
+mouse_filter = 1
+theme_override_styles/normal = SubResource("StyleBoxTexture_vqc68")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_0hby2")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_gexym")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_yfiq0")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_2etbf")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_6v1lj")
 
 [connection signal="pressed" from="MarginContainer2/Button" to="." method="_on_button_pressed"]

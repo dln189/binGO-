@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="binGO"
-run/main_scene="uid://7yddpiklfhvo"
+run/main_scene="uid://cbw2jdtq5471l"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://SpritesTemp/icon.svg"
 
