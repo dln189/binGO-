@@ -78,7 +78,6 @@ offset_right = 1097.0
 offset_bottom = 113.0
 theme_override_constants/margin_top = 10
 script = ExtResource("4_2kndx")
-spawn_count = 4
 
 [node name="holdsenemieshere" type="HBoxContainer" parent="EnemyBoardContainer" unique_id=677143967]
 layout_mode = 2

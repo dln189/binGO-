@@ -12,9 +12,14 @@ var startgame = false
 var dialogueactive = false
 var usedthunderfortutorial = false
 var checkforwhattobuy = ""
+var mainbasemulti = 0
 @export var moneyowned = 200
 var balltext = ""
 var ballcolor = ""
+var tablename = ""
+var numberofops = 0
+var reward = 0
+var selecttable = false
 
 func _process(delta) -> void:
 	pass

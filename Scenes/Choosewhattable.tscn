@@ -1,0 +1,196 @@
+[gd_scene format=3 uid="uid://7yddpiklfhvo"]
+
+[ext_resource type="Script" uid="uid://bqn1l5nvgpvyg" path="res://Scripts/ChooseTableScript.gd" id="1_5sses"]
+[ext_resource type="Texture2D" uid="uid://dbsyomxmjaqh5" path="res://SpritesTemp/textbg.png" id="1_taiop"]
+[ext_resource type="Script" uid="uid://cn8m08tmcgxrk" path="res://Scripts/ActiveDialogueSelectTable.gd" id="2_g4vts"]
+[ext_resource type="PackedScene" uid="uid://dk1as232bbncd" path="res://Scenes/Dialogue.tscn" id="3_utyby"]
+
+[node name="Choosewhattable" type="Control" unique_id=1237550404]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5sses")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=145963491]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_g4vts")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=394040740]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Control" type="Control" parent="MarginContainer/VBoxContainer" unique_id=1066896963]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1457260203]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 200
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1423664748]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1_taiop")
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/TextureRect" unique_id=632933705]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Table 1:
+cost for entry: 0
+base reward: 100
+enemies: 2"
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1710995252]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1_taiop")
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/TextureRect2" unique_id=828604784]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Table 2:
+cost for entry: 200
+multi: 4x
+enemies: 3"
+
+[node name="TextureRect3" type="TextureRect" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1130973775]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1_taiop")
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/TextureRect3" unique_id=449067532]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Table 3:
+cost for entry: 800
+multi: 8x
+enemies: 4"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1761120434]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 200
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=340487895]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1_taiop")
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2/TextureRect" unique_id=880970886]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Table 4:
+cost for entry: 3200
+multi: 2.5x
+enemies: 5"
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=2080052683]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1_taiop")
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2/TextureRect2" unique_id=410184727]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Table 2:
+cost for entry: 8000
+multi: 2x
+enemies: 6"
+
+[node name="TextureRect3" type="TextureRect" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=862414688]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1_taiop")
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2/TextureRect3" unique_id=258031409]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Table 3:
+cost for entry: 12000
+multi: 2x
+enemies: 7"
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer" unique_id=1307970891]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("1_taiop")
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/TextureRect4" unique_id=1502841373]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Mafia table:
+cost for entry: 30000
+multi: 100x
+enemies: 8"
+
+[node name="Dialogue" parent="." unique_id=1746848220 instance=ExtResource("3_utyby")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -4.0
+offset_top = 51.0
+offset_right = -4.0
+offset_bottom = 51.0
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/TextureRect/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/TextureRect2/Button" to="." method="_on_button_pressed2"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/TextureRect3/Button" to="." method="_on_button_pressed3"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/TextureRect/Button" to="." method="_on_button_pressed4"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/TextureRect2/Button" to="." method="_on_button_pressed5"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/TextureRect3/Button" to="." method="_on_button_pressed6"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/TextureRect4/Button" to="." method="_on_button_pressed7"]
