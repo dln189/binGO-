@@ -757,6 +757,7 @@ script = ExtResource("10_fyxfr")
 
 [node name="ClickSFX" type="AudioStreamPlayer2D" parent="CanvasLayer/TextureRect/Button" unique_id=165493692]
 stream = ExtResource("11_fyxfr")
+volume_db = 6.783
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1347978672]
 texture_filter = 1
