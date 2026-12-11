@@ -31,6 +31,7 @@ offset_right = 620.0
 offset_bottom = 92.0
 
 [node name="Dialogue" parent="." unique_id=1746848220 instance=ExtResource("1_2o727")]
+texture_filter = 1
 offset_left = 586.0
 offset_top = 378.0
 offset_right = 586.0

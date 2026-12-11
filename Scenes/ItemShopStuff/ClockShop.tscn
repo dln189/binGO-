@@ -17,6 +17,7 @@ costlabel = NodePath("TextureRect/Label")
 powerup_id = "freeze"
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1567757453]
+texture_filter = 1
 layout_mode = 0
 offset_left = -1.0
 offset_right = 39.0
@@ -25,10 +26,10 @@ texture = ExtResource("2_bmthe")
 
 [node name="Label" type="Label" parent="TextureRect" unique_id=1519056457]
 layout_mode = 0
-offset_left = 23.0
-offset_top = 41.0
-offset_right = 63.0
-offset_bottom = 64.0
+offset_left = 15.0
+offset_top = 42.0
+offset_right = 55.0
+offset_bottom = 65.0
 text = "100"
 
 [node name="TextureRect" type="TextureRect" parent="TextureRect/Label" unique_id=1765066478]

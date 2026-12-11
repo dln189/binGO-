@@ -21,6 +21,7 @@ costlabel = NodePath("TextureRect/Label")
 powerup_id = "row check"
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=166912378]
+texture_filter = 1
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -28,10 +29,10 @@ texture = ExtResource("2_fxy70")
 
 [node name="Label" type="Label" parent="TextureRect" unique_id=503290558]
 layout_mode = 0
-offset_left = 23.0
-offset_top = 41.0
-offset_right = 63.0
-offset_bottom = 64.0
+offset_left = 11.0
+offset_top = 40.0
+offset_right = 51.0
+offset_bottom = 63.0
 text = "100"
 
 [node name="TextureRect" type="TextureRect" parent="TextureRect/Label" unique_id=285929543]
