@@ -78,6 +78,7 @@ func shopdialoguetutorial():
 	GlobalStuff.tutorial3 = false
 	GlobalStuff.tutorial4 = false
 	inventoryholder.visible = true
+	GlobalStuff.gameover = false
 	pass
 
 

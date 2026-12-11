@@ -429,4 +429,5 @@ func _process(delta) -> void:
 			GlobalStuff.doublescore = true
 			GlobalStuff.moneyowned += GlobalStuff.mainbasemulti*GlobalStuff.reward
 		GlobalStuff.active = false
+		get_tree().change_scene_to_file("res://Scenes/Choosewhattable.tscn")
 		
