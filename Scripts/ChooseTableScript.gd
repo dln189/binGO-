@@ -77,7 +77,6 @@ func _on_table_decision_pressedmain() -> void:
 			GlobalStuff.reward = 100
 			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
 	if checkposition == 1:
-		leftarrow.visible = true
 		var cost = 200
 		if GlobalStuff.moneyowned >= cost:
 			GlobalStuff.tablename = "two"
@@ -110,7 +109,6 @@ func _on_table_decision_pressedmain() -> void:
 			GlobalStuff.reward = 8000
 			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
 	if checkposition == 5:
-		rightarrow.active = true
 		var cost = 12000
 		if GlobalStuff.moneyowned >= cost:
 			GlobalStuff.moneyowned -= cost
@@ -128,4 +126,5 @@ func _on_table_decision_pressedmain() -> void:
 			GlobalStuff.numberofops = 8
 			GlobalStuff.mainbasemulti = 100
 			GlobalStuff.reward = 30000
+			GlobalStuff.mafiagame = true
 			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bjgfyxwhxnwce"]
 
 [ext_resource type="Texture2D" uid="uid://3dthw0rx5ux7" path="res://SpritesTemp/shop.png" id="1_2aaoe"]
+[ext_resource type="Script" uid="uid://ddj6lxfna3mwa" path="res://Scripts/activeshop.gd" id="1_r8bg4"]
 [ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="2_lagin"]
 [ext_resource type="PackedScene" uid="uid://bnd8nlynpbq6o" path="res://Scenes/ItemShopStuff/Lightningboltpurchase.tscn" id="4_e5ji4"]
 [ext_resource type="PackedScene" uid="uid://tsv35v8xgjob" path="res://Scenes/ItemShopStuff/Wateballoon.tscn" id="4_i4qx4"]
@@ -67,6 +68,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_r8bg4")
 
 [node name="Backround" type="TextureRect" parent="." unique_id=1729863673]
 texture_filter = 1

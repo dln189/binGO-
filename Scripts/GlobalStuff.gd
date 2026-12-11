@@ -13,6 +13,7 @@ var tutorial3 = false
 var tutorial4 = false
 
 var startgame = false
+var hideinventory = false
 var dialogueactive = false
 var usedthunderfortutorial = false
 var checkforwhattobuy = ""
@@ -26,7 +27,8 @@ var reward = 0
 var selecttable = false
 var numofbingo = 0
 var shoptutorialdone = false
-
+var mafiagame = false
+var shopactive = false
 
 func _process(delta) -> void:
 	
