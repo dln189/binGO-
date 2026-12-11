@@ -120,3 +120,7 @@ func _call() -> void:
 			print(text)
 	else:
 		pass
+
+
+func _on_call_cooldown_timeout() -> void:
+	_on_timer_timeout()
