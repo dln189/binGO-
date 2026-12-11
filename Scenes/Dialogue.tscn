@@ -30,8 +30,10 @@ mouse_filter = 1
 script = ExtResource("1_cq6to")
 friendlycatpfp = ExtResource("2_yfiq0")
 
-[node name="MarginContainer" type="MarginContainer" parent="." unique_id=733495184]
-layout_mode = 1
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1081329157]
+layer = 5
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=733495184]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -42,34 +44,34 @@ theme_override_constants/margin_left = 100
 theme_override_constants/margin_top = 335
 theme_override_constants/margin_right = 102
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1607698822]
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MarginContainer" unique_id=1607698822]
 layout_mode = 2
 
-[node name="imgcontainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=1909462170]
+[node name="imgcontainer" type="MarginContainer" parent="CanvasLayer/MarginContainer/HBoxContainer" unique_id=1909462170]
 texture_filter = 1
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer/imgcontainer" unique_id=1794285745]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/MarginContainer/HBoxContainer/imgcontainer" unique_id=1794285745]
 custom_minimum_size = Vector2(200, 200)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 texture = ExtResource("2_vqc68")
 
-[node name="textcontainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=633930444]
+[node name="textcontainer" type="MarginContainer" parent="CanvasLayer/MarginContainer/HBoxContainer" unique_id=633930444]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer/textcontainer" unique_id=1098023680]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/MarginContainer/HBoxContainer/textcontainer" unique_id=1098023680]
 custom_minimum_size = Vector2(700, 150)
 layout_mode = 2
 mouse_filter = 2
 texture = ExtResource("2_cq6to")
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer/textcontainer" unique_id=2065791671]
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/MarginContainer/HBoxContainer/textcontainer" unique_id=2065791671]
 layout_mode = 2
 mouse_filter = 2
 theme_override_constants/margin_left = 7
@@ -77,20 +79,19 @@ theme_override_constants/margin_top = 6
 theme_override_constants/margin_right = 11
 theme_override_constants/margin_bottom = 5
 
-[node name="Ignoredis" type="Label" parent="MarginContainer/HBoxContainer/textcontainer/MarginContainer" unique_id=1024170128]
+[node name="Ignoredis" type="Label" parent="CanvasLayer/MarginContainer/HBoxContainer/textcontainer/MarginContainer" unique_id=1024170128]
 layout_mode = 2
 size_flags_horizontal = 8
 size_flags_vertical = 8
 text = "Click anywhere to continue"
 
-[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/textcontainer/MarginContainer" unique_id=1546495937]
+[node name="Label" type="Label" parent="CanvasLayer/MarginContainer/HBoxContainer/textcontainer/MarginContainer" unique_id=1546495937]
 layout_mode = 2
 size_flags_vertical = 0
 text = "Temporary text Temporary text Temporary text Temporary text Temporary text Temporary text Temporary text "
 autowrap_mode = 3
 
-[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=528516575]
-layout_mode = 1
+[node name="MarginContainer2" type="MarginContainer" parent="CanvasLayer" unique_id=528516575]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -101,7 +102,7 @@ offset_bottom = 176.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Button" type="Button" parent="MarginContainer2" unique_id=1603200440]
+[node name="Button" type="Button" parent="CanvasLayer/MarginContainer2" unique_id=1603200440]
 custom_minimum_size = Vector2(1300, 1000)
 layout_mode = 2
 mouse_filter = 1
@@ -112,4 +113,4 @@ theme_override_styles/hover = SubResource("StyleBoxEmpty_yfiq0")
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_2etbf")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_6v1lj")
 
-[connection signal="pressed" from="MarginContainer2/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/MarginContainer2/Button" to="." method="_on_button_pressed"]

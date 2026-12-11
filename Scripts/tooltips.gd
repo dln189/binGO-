@@ -1,8 +1,8 @@
 extends Control
 
-@onready var grid = $Invbar/MarginContainer/GridContainer
-@onready var tooltip = $Tooltip
-@onready var tooltip_label = $Tooltip/MarginContainer/Label
+@onready var grid = $CanvasLayer/Invbar/MarginContainer/GridContainer
+@onready var tooltip = $CanvasLayer/Tooltip
+@onready var tooltip_label = $CanvasLayer/Tooltip/MarginContainer/Label
 
 func _ready():
 	tooltip.hide()

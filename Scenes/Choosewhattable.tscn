@@ -355,24 +355,28 @@ offset_bottom = 28.0
 grow_horizontal = 1
 grow_vertical = 1
 
-[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=693533949]
-layout_mode = 0
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1719876052]
+stream = ExtResource("12_tf1c8")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=198993555]
+
+[node name="MarginContainer2" type="MarginContainer" parent="CanvasLayer" unique_id=693533949]
 offset_left = 161.0
 offset_top = 162.0
-offset_right = 301.0
+offset_right = 409.0
 offset_bottom = 282.0
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer2" unique_id=2130404648]
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MarginContainer2" unique_id=2130404648]
 layout_mode = 2
 
-[node name="LeftArrow" type="Button" parent="MarginContainer2/HBoxContainer" unique_id=1021251941]
+[node name="LeftArrow" type="Button" parent="CanvasLayer/MarginContainer2/HBoxContainer" unique_id=1021251941]
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 icon = ExtResource("10_35njt")
 
-[node name="TableDecision" type="Button" parent="MarginContainer2/HBoxContainer" unique_id=1545901745]
+[node name="TableDecision" type="Button" parent="CanvasLayer/MarginContainer2/HBoxContainer" unique_id=1545901745]
 custom_minimum_size = Vector2(130, 120)
 layout_mode = 2
 text = "Table 1:
@@ -380,15 +384,12 @@ cost for entry: 0
 base reward: 100
 enemies: 2"
 
-[node name="RightArrow" type="Button" parent="MarginContainer2/HBoxContainer" unique_id=765765174]
+[node name="RightArrow" type="Button" parent="CanvasLayer/MarginContainer2/HBoxContainer" unique_id=765765174]
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 icon = ExtResource("11_tf1c8")
-
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1719876052]
-stream = ExtResource("12_tf1c8")
 
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/TextureRect/Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/TextureRect2/Button" to="." method="_on_button_pressed2"]
@@ -398,6 +399,6 @@ stream = ExtResource("12_tf1c8")
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/TextureRect3/Button" to="." method="_on_button_pressed6"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/TextureRect4/Button" to="." method="_on_button_pressed7"]
 [connection signal="timeout" from="Dialogue/NumbersCalled/Call cooldown" to="Dialogue/NumbersCalled" method="_on_timer_timeout"]
-[connection signal="pressed" from="MarginContainer2/HBoxContainer/LeftArrow" to="." method="_on_left_arrow_pressed_left"]
-[connection signal="pressed" from="MarginContainer2/HBoxContainer/TableDecision" to="." method="_on_table_decision_pressedmain"]
-[connection signal="pressed" from="MarginContainer2/HBoxContainer/RightArrow" to="." method="_on_right_arrow_pressed_right"]
+[connection signal="pressed" from="CanvasLayer/MarginContainer2/HBoxContainer/LeftArrow" to="." method="_on_left_arrow_pressed_left"]
+[connection signal="pressed" from="CanvasLayer/MarginContainer2/HBoxContainer/TableDecision" to="." method="_on_table_decision_pressedmain"]
+[connection signal="pressed" from="CanvasLayer/MarginContainer2/HBoxContainer/RightArrow" to="." method="_on_right_arrow_pressed_right"]

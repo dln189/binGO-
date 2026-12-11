@@ -14,8 +14,10 @@ grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("1_4llw0")
 
-[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1454653770]
-layout_mode = 1
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=198120531]
+layer = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=1454653770]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -23,28 +25,28 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer" unique_id=393196989]
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/MarginContainer" unique_id=393196989]
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 mouse_filter = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer" unique_id=1175719166]
+[node name="TextureRect2" type="TextureRect" parent="CanvasLayer/MarginContainer/MarginContainer" unique_id=1983757672]
+layout_mode = 2
+texture = ExtResource("2_4llw0")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MarginContainer/MarginContainer" unique_id=1175719166]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="TextureRect" type="TextureRect" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=1149570686]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/MarginContainer/MarginContainer/HBoxContainer" unique_id=1149570686]
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 texture = ExtResource("1_30sre")
 
-[node name="Label" type="Label" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=1883662973]
+[node name="Label" type="Label" parent="CanvasLayer/MarginContainer/MarginContainer/HBoxContainer" unique_id=1883662973]
 layout_mode = 2
 text = "200000000"
-
-[node name="TextureRect2" type="TextureRect" parent="MarginContainer/MarginContainer" unique_id=1983757672]
-layout_mode = 2
-texture = ExtResource("2_4llw0")

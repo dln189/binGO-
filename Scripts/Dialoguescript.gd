@@ -1,7 +1,7 @@
 extends Node
 
-@onready var text = $MarginContainer/HBoxContainer/textcontainer/MarginContainer/Label
-@onready var imgholder = $MarginContainer/HBoxContainer/imgcontainer/TextureRect
+@onready var text = $CanvasLayer/MarginContainer/HBoxContainer/textcontainer/MarginContainer/Label
+@onready var imgholder = $CanvasLayer/MarginContainer/HBoxContainer/imgcontainer/TextureRect
 @export var friendlycatpfp = load("res://SpritesTemp/catphonebad.png")
 @onready var dialogue_text = " a "
 @export var textspeed: float = 2.0
@@ -83,14 +83,14 @@ func shopdialoguetutorial():
 
 
 func hidedialoguestuff():
-	$MarginContainer2/Button.disabled = true
-	$MarginContainer.visible = false
-	$MarginContainer2.visible = false
+	$CanvasLayer/MarginContainer2/Button.disabled = true
+	$CanvasLayer/MarginContainer.visible = false
+	$CanvasLayer/MarginContainer2.visible = false
 	
 func showdialoguestuf():
-	$MarginContainer2/Button.disabled = false
-	$MarginContainer.visible = true
-	$MarginContainer2.visible = true
+	$CanvasLayer/MarginContainer2/Button.disabled = false
+	$CanvasLayer/MarginContainer.visible = true
+	$CanvasLayer/MarginContainer2.visible = true
 
 func showdialogue(dialogue_text: String):
 	text.visible_characters = 0

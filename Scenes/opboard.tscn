@@ -861,6 +861,7 @@ theme_override_font_sizes/font_size = 84
 text = "BINGO!!!"
 
 [node name="Node2D" type="Node2D" parent="." unique_id=717415931]
+position = Vector2(-23, 138)
 
 [connection signal="toggled" from="Panel2/enemyboard/MarginContainer/GridContainer/Button" to="Panel2/enemyboard/MarginContainer/GridContainer" method="_on_button_toggled"]
 [connection signal="toggled" from="Panel2/enemyboard/MarginContainer/GridContainer/Button2" to="Panel2/enemyboard/MarginContainer/GridContainer" method="_on_button_2_toggled"]

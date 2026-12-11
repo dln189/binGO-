@@ -1,8 +1,8 @@
 extends Node
 
-@onready var leftarrow = $MarginContainer2/HBoxContainer/LeftArrow
-@onready var rightarrow = $MarginContainer2/HBoxContainer/RightArrow
-@onready var mainbutton = $MarginContainer2/HBoxContainer/TableDecision
+@onready var leftarrow = $CanvasLayer/MarginContainer2/HBoxContainer/LeftArrow
+@onready var rightarrow = $CanvasLayer/MarginContainer2/HBoxContainer/RightArrow
+@onready var mainbutton = $CanvasLayer/MarginContainer2/HBoxContainer/TableDecision
 @onready var clicksfx = $AudioStreamPlayer2D
 @onready var checkposition = 0
 # Called when the node enters the scene tree for the first time.

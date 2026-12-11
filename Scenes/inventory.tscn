@@ -32,16 +32,17 @@ grow_vertical = 2
 script = ExtResource("1_sd8fj")
 metadata/_edit_use_anchors_ = true
 
-[node name="Invbar" type="TextureRect" parent="." unique_id=657248403]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1365668403]
+
+[node name="Invbar" type="TextureRect" parent="CanvasLayer" unique_id=657248403]
 texture_filter = 1
-layout_mode = 0
 offset_left = 145.0
 offset_top = 536.0
 offset_right = 1000.0
 offset_bottom = 638.0
 texture = ExtResource("2_aqnmd")
 
-[node name="MarginContainer" type="MarginContainer" parent="Invbar" unique_id=548442314]
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Invbar" unique_id=548442314]
 layout_mode = 0
 offset_right = 846.0
 offset_bottom = 90.0
@@ -50,18 +51,18 @@ theme_override_constants/margin_top = 11
 theme_override_constants/margin_right = 5
 theme_override_constants/margin_bottom = 5
 
-[node name="GridContainer" type="GridContainer" parent="Invbar/MarginContainer" unique_id=594650455]
+[node name="GridContainer" type="GridContainer" parent="CanvasLayer/Invbar/MarginContainer" unique_id=594650455]
 layout_mode = 2
 columns = 10
 
-[node name="Panel" type="Panel" parent="Invbar/MarginContainer/GridContainer" unique_id=659352267]
+[node name="Panel" type="Panel" parent="CanvasLayer/Invbar/MarginContainer/GridContainer" unique_id=659352267]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "colom check"
 powerups = 3
 
-[node name="TextureRect" type="TextureRect" parent="Invbar/MarginContainer/GridContainer/Panel" unique_id=1264409834]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel" unique_id=1264409834]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -77,7 +78,7 @@ texture = ExtResource("2_yxepq")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Count" type="Label" parent="Invbar/MarginContainer/GridContainer/Panel/TextureRect" unique_id=1837853747]
+[node name="Count" type="Label" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel/TextureRect" unique_id=1837853747]
 layout_mode = 0
 offset_left = 57.0
 offset_top = 48.0
@@ -85,13 +86,13 @@ offset_right = 97.0
 offset_bottom = 71.0
 text = "3"
 
-[node name="Panel2" type="Panel" parent="Invbar/MarginContainer/GridContainer" unique_id=127957645]
+[node name="Panel2" type="Panel" parent="CanvasLayer/Invbar/MarginContainer/GridContainer" unique_id=127957645]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "freeze"
 
-[node name="TextureRect" type="TextureRect" parent="Invbar/MarginContainer/GridContainer/Panel2" unique_id=521945334]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel2" unique_id=521945334]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -107,7 +108,7 @@ texture = ExtResource("4_trvqw")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Count" type="Label" parent="Invbar/MarginContainer/GridContainer/Panel2/TextureRect" unique_id=1359378149]
+[node name="Count" type="Label" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel2/TextureRect" unique_id=1359378149]
 layout_mode = 0
 offset_left = 57.0
 offset_top = 48.0
@@ -115,14 +116,14 @@ offset_right = 97.0
 offset_bottom = 71.0
 text = "3"
 
-[node name="Panel3" type="Panel" parent="Invbar/MarginContainer/GridContainer" unique_id=2135131721]
+[node name="Panel3" type="Panel" parent="CanvasLayer/Invbar/MarginContainer/GridContainer" unique_id=2135131721]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "row check"
 powerups = 3
 
-[node name="TextureRect" type="TextureRect" parent="Invbar/MarginContainer/GridContainer/Panel3" unique_id=711979105]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel3" unique_id=711979105]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -138,7 +139,7 @@ texture = ExtResource("4_k1vlg")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Count" type="Label" parent="Invbar/MarginContainer/GridContainer/Panel3/TextureRect" unique_id=208960342]
+[node name="Count" type="Label" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel3/TextureRect" unique_id=208960342]
 layout_mode = 0
 offset_left = 58.0
 offset_top = 48.0
@@ -146,14 +147,14 @@ offset_right = 98.0
 offset_bottom = 71.0
 text = "3"
 
-[node name="Panel4" type="Panel" parent="Invbar/MarginContainer/GridContainer" unique_id=535065344]
+[node name="Panel4" type="Panel" parent="CanvasLayer/Invbar/MarginContainer/GridContainer" unique_id=535065344]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "phone"
 powerups = 2
 
-[node name="TextureRect" type="TextureRect" parent="Invbar/MarginContainer/GridContainer/Panel4" unique_id=922037088]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel4" unique_id=922037088]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -169,7 +170,7 @@ texture = ExtResource("5_c5ffv")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Count" type="Label" parent="Invbar/MarginContainer/GridContainer/Panel4/TextureRect" unique_id=1757639476]
+[node name="Count" type="Label" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel4/TextureRect" unique_id=1757639476]
 layout_mode = 0
 offset_left = 58.0
 offset_top = 48.0
@@ -177,13 +178,13 @@ offset_right = 98.0
 offset_bottom = 71.0
 text = "3"
 
-[node name="Panel5" type="Panel" parent="Invbar/MarginContainer/GridContainer" unique_id=1779215332]
+[node name="Panel5" type="Panel" parent="CanvasLayer/Invbar/MarginContainer/GridContainer" unique_id=1779215332]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "slow"
 
-[node name="TextureRect" type="TextureRect" parent="Invbar/MarginContainer/GridContainer/Panel5" unique_id=1513061018]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel5" unique_id=1513061018]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -199,7 +200,7 @@ texture = ExtResource("3_0n8tc")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Count" type="Label" parent="Invbar/MarginContainer/GridContainer/Panel5/TextureRect" unique_id=1350545902]
+[node name="Count" type="Label" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel5/TextureRect" unique_id=1350545902]
 layout_mode = 0
 offset_left = 58.0
 offset_top = 48.0
@@ -207,13 +208,13 @@ offset_right = 98.0
 offset_bottom = 71.0
 text = "3"
 
-[node name="Panel6" type="Panel" parent="Invbar/MarginContainer/GridContainer" unique_id=209511982]
+[node name="Panel6" type="Panel" parent="CanvasLayer/Invbar/MarginContainer/GridContainer" unique_id=209511982]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "Splash"
 
-[node name="TextureRect" type="TextureRect" parent="Invbar/MarginContainer/GridContainer/Panel6" unique_id=1897153677]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel6" unique_id=1897153677]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -229,12 +230,12 @@ texture = ExtResource("8_trvqw")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Panel7" type="Panel" parent="Invbar/MarginContainer/GridContainer" unique_id=958991679]
+[node name="Panel7" type="Panel" parent="CanvasLayer/Invbar/MarginContainer/GridContainer" unique_id=958991679]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 
-[node name="TextureRect" type="TextureRect" parent="Invbar/MarginContainer/GridContainer/Panel7" unique_id=879383307]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel7" unique_id=879383307]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -249,12 +250,12 @@ grow_vertical = 2
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Panel8" type="Panel" parent="Invbar/MarginContainer/GridContainer" unique_id=1258627776]
+[node name="Panel8" type="Panel" parent="CanvasLayer/Invbar/MarginContainer/GridContainer" unique_id=1258627776]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 
-[node name="TextureRect" type="TextureRect" parent="Invbar/MarginContainer/GridContainer/Panel8" unique_id=1527503563]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel8" unique_id=1527503563]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -269,12 +270,12 @@ grow_vertical = 2
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Panel9" type="Panel" parent="Invbar/MarginContainer/GridContainer" unique_id=2035982723]
+[node name="Panel9" type="Panel" parent="CanvasLayer/Invbar/MarginContainer/GridContainer" unique_id=2035982723]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 
-[node name="TextureRect" type="TextureRect" parent="Invbar/MarginContainer/GridContainer/Panel9" unique_id=1097579106]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel9" unique_id=1097579106]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -289,12 +290,12 @@ grow_vertical = 2
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Panel10" type="Panel" parent="Invbar/MarginContainer/GridContainer" unique_id=1016667921]
+[node name="Panel10" type="Panel" parent="CanvasLayer/Invbar/MarginContainer/GridContainer" unique_id=1016667921]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 
-[node name="TextureRect" type="TextureRect" parent="Invbar/MarginContainer/GridContainer/Panel10" unique_id=1819015040]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel10" unique_id=1819015040]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -309,22 +310,21 @@ grow_vertical = 2
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Tooltip" type="PanelContainer" parent="." unique_id=1687892417]
+[node name="Tooltip" type="PanelContainer" parent="CanvasLayer" unique_id=1687892417]
 visible = false
-layout_mode = 0
 offset_right = 100.0
 offset_bottom = 125.0
 mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_sd8fj")
 
-[node name="MarginContainer" type="MarginContainer" parent="Tooltip" unique_id=1192113109]
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Tooltip" unique_id=1192113109]
 layout_mode = 2
 theme_override_constants/margin_left = 10
 theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 74
 
-[node name="Label" type="Label" parent="Tooltip/MarginContainer" unique_id=259906398]
+[node name="Label" type="Label" parent="CanvasLayer/Tooltip/MarginContainer" unique_id=259906398]
 visible = false
 layout_mode = 2
 theme_override_font_sizes/font_size = 11
