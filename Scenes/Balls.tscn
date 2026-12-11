@@ -89,6 +89,7 @@ grow_vertical = 2
 mouse_filter = 2
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="MarginContainer" unique_id=1648580846]
+texture_filter = 1
 position = Vector2(60, 60)
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_5brml")
@@ -97,6 +98,7 @@ frame_progress = 0.4704432
 
 [node name="Blueball" type="Sprite2D" parent="MarginContainer" unique_id=1053641757]
 visible = false
+texture_filter = 1
 position = Vector2(140, 69)
 scale = Vector2(2, 2)
 texture = ExtResource("2_s4jbr")
@@ -114,6 +116,7 @@ vertical_alignment = 1
 
 [node name="Redball2" type="Sprite2D" parent="MarginContainer" unique_id=1535428021]
 visible = false
+texture_filter = 1
 position = Vector2(140, 69)
 scale = Vector2(2, 2)
 texture = ExtResource("4_y77ei")
@@ -131,6 +134,7 @@ vertical_alignment = 1
 
 [node name="Yellowball3" type="Sprite2D" parent="MarginContainer" unique_id=464687757]
 visible = false
+texture_filter = 1
 position = Vector2(140, 69)
 scale = Vector2(2, 2)
 texture = ExtResource("5_ov7qs")
@@ -148,6 +152,7 @@ vertical_alignment = 1
 
 [node name="Greenball4" type="Sprite2D" parent="MarginContainer" unique_id=138750943]
 visible = false
+texture_filter = 1
 position = Vector2(140, 69)
 scale = Vector2(2, 2)
 texture = ExtResource("6_hy2pm")
@@ -165,6 +170,7 @@ vertical_alignment = 1
 
 [node name="Orangeball5" type="Sprite2D" parent="MarginContainer" unique_id=109873336]
 visible = false
+texture_filter = 1
 position = Vector2(140, 69)
 scale = Vector2(2, 2)
 texture = ExtResource("7_vckwc")
