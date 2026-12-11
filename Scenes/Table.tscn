@@ -144,6 +144,7 @@ energy = 2.79
 texture = SubResource("GradientTexture2D_8tn5n")
 
 [node name="Balls" parent="." unique_id=2078641620 instance=ExtResource("11_ja0wn")]
+texture_filter = 1
 
 [node name="Call cooldown" type="Timer" parent="Balls" unique_id=24042838]
 autostart = true
