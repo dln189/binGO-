@@ -70,57 +70,70 @@ func _on_table_decision_pressedmain() -> void:
 		var cost = 0
 		leftarrow.visible = false
 		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.newcheckformafia = false
 			GlobalStuff.moneyowned -= cost
 			GlobalStuff.tablename = "one"
 			GlobalStuff.numberofops = 2
 			GlobalStuff.mainbasemulti = 2
 			GlobalStuff.reward = 100
+			GlobalStuff.mafiagame = false
 			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
 	if checkposition == 1:
 		var cost = 200
 		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.newcheckformafia = false
 			GlobalStuff.tablename = "two"
 			GlobalStuff.numberofops = 3
 			GlobalStuff.mainbasemulti = 4
 			GlobalStuff.reward = 200
+			GlobalStuff.mafiagame = false
 			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
 	if checkposition == 2:
 		var cost = 800
 		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.newcheckformafia = false
 			GlobalStuff.tablename = "three"
 			GlobalStuff.numberofops = 4
 			GlobalStuff.mainbasemulti = 8
 			GlobalStuff.reward = 800
+			GlobalStuff.mafiagame = false
 			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
 	if checkposition == 3:
 		var cost = 3200
 		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.newcheckformafia = false
 			GlobalStuff.tablename = "four"
 			GlobalStuff.numberofops = 5
 			GlobalStuff.mainbasemulti = 2.5
 			GlobalStuff.reward = 3200
+			GlobalStuff.mafiagame = false
 			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
 	if checkposition == 4:
 		var cost = 8000
 		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.newcheckformafia = false
 			GlobalStuff.tablename = "five"
 			GlobalStuff.numberofops = 6
 			GlobalStuff.mainbasemulti = 2
 			GlobalStuff.reward = 8000
+			GlobalStuff.mafiagame = false
 			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
 	if checkposition == 5:
 		var cost = 12000
 		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.newcheckformafia = false
 			GlobalStuff.moneyowned -= cost
 			GlobalStuff.tablename = "six"
 			GlobalStuff.numberofops = 7
 			GlobalStuff.mainbasemulti = 2
 			GlobalStuff.reward = 12000
+			GlobalStuff.mafiagame = false
 			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
 	if checkposition == 6:
 		rightarrow.disabled = false
 		var cost = 30000
 		if GlobalStuff.moneyowned >= cost:
+			GlobalStuff.newcheckformafia = false
 			GlobalStuff.moneyowned -= cost
 			GlobalStuff.tablename = "seven"
 			GlobalStuff.numberofops = 8
@@ -128,3 +141,5 @@ func _on_table_decision_pressedmain() -> void:
 			GlobalStuff.reward = 30000
 			GlobalStuff.mafiagame = true
 			get_tree().change_scene_to_file("res://Scenes/Shop.tscn")
+	if checkposition >=7:
+		checkposition = 6

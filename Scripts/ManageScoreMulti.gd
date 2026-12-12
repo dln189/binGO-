@@ -15,6 +15,12 @@ func _process(delta: float) -> void:
 		adjustmulti()
 	if GlobalStuff.doublescore == true:
 		adjustmulti()
+	if GlobalStuff.mafiagame == true:
+		if GlobalStuff.gameover == true:
+			if GlobalStuff.mainbasemulti >= 1.5:
+				GlobalStuff.wongame = true
+			else:
+				GlobalStuff.lostgame = true
 
 func adjustmulti():
 	if GlobalStuff.halfscore == true:
