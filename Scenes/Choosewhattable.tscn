@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://b13yhaahbtl5j" path="res://Scenes/ShowMoneyOwned.tscn" id="5_wsl3b"]
 [ext_resource type="PackedScene" uid="uid://bm6w88myq510h" path="res://Scenes/inventory.tscn" id="6_u3h3o"]
 [ext_resource type="Texture2D" uid="uid://bc4k8ralw58fh" path="res://SpritesTemp/leftarrow.png" id="10_35njt"]
+[ext_resource type="Texture2D" uid="uid://dib1w8wradge1" path="res://SpritesTemp/tablebox.png" id="11_1oood"]
 [ext_resource type="Texture2D" uid="uid://bvu7ri4ve5g8h" path="res://SpritesTemp/rightarrow.png" id="11_tf1c8"]
 [ext_resource type="AudioStream" uid="uid://dmacxi0uhenbl" path="res://SFX/click.mp3" id="12_tf1c8"]
 
@@ -359,6 +360,15 @@ grow_vertical = 1
 stream = ExtResource("12_tf1c8")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=198993555]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=822260066]
+texture_filter = 1
+offset_left = 133.76315
+offset_top = 129.0
+offset_right = 475.75
+offset_bottom = 317.0
+mouse_filter = 2
+texture = ExtResource("11_1oood")
 
 [node name="MarginContainer2" type="MarginContainer" parent="CanvasLayer" unique_id=693533949]
 offset_left = 161.0

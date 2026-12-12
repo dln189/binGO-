@@ -45,6 +45,12 @@ colors = PackedColorArray(0, 0, 0, 1, 0.9789514, 0.9789514, 0.9789514, 1, 0.0403
 gradient = SubResource("Gradient_uj6us")
 width = 256
 
+[sub_resource type="Gradient" id="Gradient_5gw1s"]
+colors = PackedColorArray(1, 1, 1, 0.06666667, 1, 1, 1, 0.06666667)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_wa674"]
+gradient = SubResource("Gradient_5gw1s")
+
 [node name="Node2D" type="Node2D" unique_id=1146217752]
 script = ExtResource("1_y052y")
 
@@ -140,6 +146,11 @@ texture = SubResource("GradientTexture2D_8tn5n")
 position = Vector2(-381, 1)
 stream = ExtResource("10_wa674")
 volume_db = -1.0
+
+[node name="PointLight2D2" type="PointLight2D" parent="Lighting" unique_id=935812756]
+position = Vector2(557.5, 354.49997)
+scale = Vector2(4.8906255, 4.890625)
+texture = SubResource("GradientTexture2D_wa674")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2004814634]
 
