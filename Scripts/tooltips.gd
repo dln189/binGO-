@@ -45,9 +45,8 @@ func _process(_delta):
 
 func _on_slot_hovered(slot: Panel):
 	var tex_rect = slot.get_node("TextureRect")
-	if tex_rect.texture != null:
-		tooltip_label.text = str(slot.powerup_id)
-		tooltip.show()
+
+
 
 func _on_slot_unhovered():
-	tooltip.hide()
+	pass
