@@ -60,7 +60,6 @@ custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "colom check"
-powerups = 0
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel" unique_id=1264409834]
 texture_filter = 1
@@ -91,7 +90,6 @@ custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "freeze"
-powerups = 0
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel2" unique_id=521945334]
 texture_filter = 1
@@ -122,7 +120,6 @@ custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "row check"
-powerups = 0
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel3" unique_id=711979105]
 texture_filter = 1
@@ -153,7 +150,6 @@ custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "phone"
-powerups = 0
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel4" unique_id=922037088]
 texture_filter = 1
@@ -184,7 +180,6 @@ custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "slow"
-powerups = 0
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel5" unique_id=1513061018]
 texture_filter = 1
@@ -215,7 +210,6 @@ custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
 powerup_id = "Splash"
-powerups = 0
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel6" unique_id=1897153677]
 texture_filter = 1
@@ -245,7 +239,6 @@ text = "3"
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
-powerups = 0
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel7" unique_id=879383307]
 texture_filter = 1
@@ -266,7 +259,6 @@ stretch_mode = 6
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
-powerups = 0
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel8" unique_id=1527503563]
 texture_filter = 1
@@ -287,7 +279,6 @@ stretch_mode = 6
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
-powerups = 0
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel9" unique_id=1097579106]
 texture_filter = 1
@@ -308,7 +299,6 @@ stretch_mode = 6
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
 script = ExtResource("1_psafj")
-powerups = 0
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel10" unique_id=1819015040]
 texture_filter = 1

@@ -30,7 +30,7 @@ var numofbingo = 0
 var shoptutorialdone = false
 var mafiagame = false
 var shopactive = false
-var inv = ["colom check", "freeze", "row check", "phone", "slow", "Splash"]
+var inv = ["colom check",]
 
 func _process(delta) -> void:
 	
@@ -42,9 +42,18 @@ func activecheckforbuy() -> void:
 func deactivecheckforbuy() -> void:
 	checkforbuy = false
 	checkforwhattobuy = ""
+#
+#func buy_powerup(id: String) -> void:
+	#checkforwhattobuy = id
+	#checkforbuy = true
+	#inv.append(id)
+	#print(inv)
+
 
 func buy_powerup(id: String) -> void:
-	checkforwhattobuy = id
-	checkforbuy = true
 	inv.append(id)
-	print(inv)
+	inventory_changed.emit()
+	
+func remove_powerup(id: String) -> void:
+	inv.erase(id)
+	inventory_changed.emit()
