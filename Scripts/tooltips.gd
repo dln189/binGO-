@@ -11,6 +11,7 @@ func _ready():
 		slot.mouse_entered.connect(_on_slot_hovered.bind(slot))
 		slot.mouse_exited.connect(_on_slot_unhovered)
 	GlobalStuff.inventory_changed.connect(_update_inv)
+	_update_inv()
 
 
 func _update_inv() -> void:

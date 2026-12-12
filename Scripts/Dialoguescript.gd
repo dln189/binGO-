@@ -119,7 +119,6 @@ func showdialoguestuf():
 func showdialogue(dialogue_text: String):
 	text.visible_characters = 0
 	text.text = dialogue_text
-	
 	current_tween = create_tween()
 	current_tween.tween_property(text, "visible_characters", text.get_total_character_count(), textspeed)
 

@@ -17,6 +17,8 @@ var checkforbingoisdone = false
 @export var bingomessage = Label
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	GlobalStuff.gameover = false
+	GlobalStuff.doublescore = false
 	rng.randomize()
 	var buttons = get_children()
 	GlobalStuff.inventory_changed.emit.call_deferred()
@@ -55,12 +57,15 @@ func _ready() -> void:
 
 
 func button_toggled(button: Button) -> void:
+	if GlobalStuff.active == false:
+		return
 	if GlobalStuff.active == true:
 #	if Enemyaiboards.gameover == false:
-		crossingoutsfx.play()
+		
 		var pos = button.get_index()
 		var anim = button.get_node("AnimatedSprite2D")
 		if button.button_pressed:
+			crossingoutsfx.play()
 			completesquares.append(int(button.text))
 			#free space is 0, need to write that into called by default!
 			comparray.append(pos)
@@ -69,11 +74,11 @@ func button_toggled(button: Button) -> void:
 		else:
 			completesquares.erase(int(button.text))
 			comparray.erase(pos)
-			rubbingoursfx.play()
-			anim.play("cross", -1, true)
-			await anim.animation_finished
-			anim.stop()
-			anim.frame = 0
+	#		rubbingoursfx.play()
+	#		anim.play("cross", -1, true)
+	#		await anim.animation_finished
+	#		anim.stop()
+	#		anim.frame = 0
 			anim.visible = false
 		
 func _on_button_pressed() -> void:
