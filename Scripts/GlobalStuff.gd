@@ -31,6 +31,9 @@ var shoptutorialdone = false
 var mafiagame = false
 var shopactive = false
 var inv = ["colom check",]
+var wongame = false
+var lostgame = false
+var newcheckformafia = false
 
 func _process(delta) -> void:
 	

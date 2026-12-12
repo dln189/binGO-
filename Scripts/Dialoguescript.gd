@@ -18,21 +18,69 @@ var shoptutorialrunning = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	hidedialoguestuff()
 	examplepfpchange()
 	if GlobalStuff.tutorial2 == true:
 			GlobalStuff.tutorial2 = false
 			GlobalStuff.tutorial3 = true
-	pass # Replace with function body.
-	if GlobalStuff.tutorial4 == true and GlobalStuff.shoptutorialdone == false:
-		shoptutorialrunning = true
-		GlobalStuff.shoptutorialdone = true
-		shopdialoguetutorial()
-		
-	if GlobalStuff.mafiagame == true:
+	call_deferred("pickdialogue")
+
+func pickdialogue():
+	var inselecttable = GlobalStuff.selecttable
+	var inshop = GlobalStuff.shopactive
+	GlobalStuff.selecttable = false
+	GlobalStuff.shopactive = false
+	
+	if GlobalStuff.tutorial == true:
+		GlobalStuff.tutorial = false
+		runtutorial()
+		return
+	if GlobalStuff.wongame or GlobalStuff.lostgame:
+		var won = GlobalStuff.wongame
+		GlobalStuff.wongame = false
+		GlobalStuff.lostgame = false
 		GlobalStuff.mafiagame = false
-		runmafiadialogue()
-	else:
-		call_deferred("checkscenedialogue")
+		GlobalStuff.gameover = false
+		if won == true:
+			await gamewon()
+		else:
+			await gamelost()
+		if inselecttable == true:
+			runselecttable()
+		return
+	
+	if inselecttable and GlobalStuff.tutorial3:
+		GlobalStuff.tutorial3 = false
+		tutorialchoosewhattable()
+		return
+	if inselecttable:
+		runselecttable()
+		return
+	if inshop == true:
+		if GlobalStuff.tutorial4 == true:
+			if GlobalStuff.shoptutorialdone == false:
+				GlobalStuff.shoptutorialdone = true
+				shopdialoguetutorial()
+				return
+	if inshop == true:
+		if GlobalStuff.mafiagame == true:
+			runmafiadialogue()
+			return
+	if inshop == true:
+		runshop()
+func gamewon():
+	showdialoguestuf()
+	showdialogue("Well done lil kit, to think you made it to the top and won, I couldn't be more PURRRoud. With enough money to purchase as much fish as you want, all that's left is to keep winning and take the mafia for all they got, got luck lil kit.")
+	await continueinput
+	showdialogue("Thanks so much for playing binGO, and best of luck for the future lil kit.")
+	await continueinput
+	hidedialoguestuff()
+func gamelost():
+	showdialoguestuf()
+	showdialogue("Well damn kid, so close yet so far. If we truely want to make it big we gotta win for more than that, give it another try and let's make some real profit so we can live the easy life")
+	await continueinput
+	hidedialoguestuff()
+	
 func runmafiadialogue():
 	showdialoguestuf()
 	GlobalStuff.hideinventory = true
@@ -44,6 +92,7 @@ func runmafiadialogue():
 	GlobalStuff.hideinventory = false
 	hidedialoguestuff()
 	imgholder = friendlycatpfp
+
 	
 func runtutorial():
 	GlobalStuff.hideinventory = true
