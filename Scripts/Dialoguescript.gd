@@ -108,11 +108,13 @@ func hidedialoguestuff():
 	$CanvasLayer/MarginContainer2/Button.disabled = true
 	$CanvasLayer/MarginContainer.visible = false
 	$CanvasLayer/MarginContainer2.visible = false
+	$CanvasLayer/TextureRect.visible = false
 	
 func showdialoguestuf():
 	$CanvasLayer/MarginContainer2/Button.disabled = false
 	$CanvasLayer/MarginContainer.visible = true
 	$CanvasLayer/MarginContainer2.visible = true
+	$CanvasLayer/TextureRect.visible = true
 
 func showdialogue(dialogue_text: String):
 	text.visible_characters = 0

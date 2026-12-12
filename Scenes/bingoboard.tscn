@@ -1,17 +1,17 @@
 [gd_scene format=3 uid="uid://1sndk1u16ba0"]
 
+[ext_resource type="Texture2D" uid="uid://b7uk7hxdgh72u" path="res://SpritesTemp/Bingoboard.png" id="1_2bf38"]
 [ext_resource type="Script" uid="uid://ba7obfp84ijfr" path="res://Scripts/grid_container.gd" id="1_fb4eq"]
 [ext_resource type="Script" uid="uid://byj4jiw8lqju4" path="res://Scripts/button.gd" id="2_6cwex"]
 [ext_resource type="Texture2D" uid="uid://dtvqvngabdmhh" path="res://SpritesTemp/Cross.png.png" id="2_tr31s"]
+[ext_resource type="FontFile" uid="uid://daco64s1llssq" path="res://SpritesTemp/font/SevenSegmentiments-ywMVM.ttf" id="3_5a50v"]
 [ext_resource type="AudioStream" uid="uid://bmn3uqmcli1vu" path="res://SFX/Crossingoutsfxfinal.mp3" id="3_6cwex"]
+[ext_resource type="Texture2D" uid="uid://cy5m5yik2r0sb" path="res://SpritesTemp/BingoboardTILE.png" id="3_lmb8h"]
 [ext_resource type="AudioStream" uid="uid://biajyfhtippoa" path="res://SFX/Celebration.mp3" id="4_irmcb"]
 [ext_resource type="AudioStream" uid="uid://54b6a25s6dvf" path="res://SFX/sad.mp3" id="5_hlso6"]
 [ext_resource type="AudioStream" uid="uid://d2lfqumpn6ey" path="res://SFX/youlose.mp3" id="6_gmbt2"]
 [ext_resource type="AudioStream" uid="uid://c65m6rg2kwbn8" path="res://SFX/booing.mp3" id="7_cabso"]
 [ext_resource type="AudioStream" uid="uid://bxk3s18v86pg1" path="res://SFX/rubbingoutsfx.mp3" id="9_ehc2h"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ai6g8"]
-bg_color = Color(0.88393587, 0.31081653, 0.2719036, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ig4es"]
 bg_color = Color(1, 1, 1, 1)
@@ -223,17 +223,26 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ai6g8"]
+bg_color = Color(0.88393587, 0.31081653, 0.2719036, 1)
+
+[sub_resource type="Environment" id="Environment_6sj1v"]
+background_mode = 3
+glow_enabled = true
+
 [node name="Control" type="Control" unique_id=1065490410]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="PlayerBoard" type="Panel" parent="." unique_id=835718865]
+[node name="PlayerBoard" type="TextureRect" parent="." unique_id=1470417466]
+texture_filter = 1
 layout_mode = 0
 offset_right = 400.0
-offset_bottom = 489.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_ai6g8")
+offset_bottom = 490.0
+mouse_filter = 2
+texture = ExtResource("1_2bf38")
 
 [node name="Button" type="Button" parent="PlayerBoard" unique_id=844812615]
 layout_mode = 0
@@ -243,6 +252,7 @@ offset_right = 395.0
 offset_bottom = 87.0
 
 [node name="Label" type="Label" parent="PlayerBoard" unique_id=999982397]
+visible = false
 layout_mode = 0
 offset_left = 6.0
 offset_top = -10.0
@@ -255,9 +265,13 @@ text = "B  I  N G O"
 layout_mode = 1
 anchors_preset = -1
 anchor_left = -0.00125
-anchor_top = 0.1799591
-anchor_right = 1.00125
-anchor_bottom = 1.0
+anchor_top = 0.016913528
+anchor_right = 0.09899994
+anchor_bottom = 0.09257576
+offset_left = -0.45
+offset_top = 80.801636
+offset_right = 360.45
+offset_bottom = 449.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/margin_left = 5
@@ -273,19 +287,24 @@ script = ExtResource("1_fb4eq")
 bingomessage = NodePath("../../BingoMessage")
 
 [node name="Button" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=222860001]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button" unique_id=632464736]
@@ -295,19 +314,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button2" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=1340027025]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button2" unique_id=1321404671]
@@ -317,19 +341,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button3" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=114472941]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button3" unique_id=1427495160]
@@ -339,19 +368,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button4" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=1320778695]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button4" unique_id=1533286439]
@@ -361,19 +395,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button5" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=206954854]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button5" unique_id=371166599]
@@ -383,19 +422,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button6" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=1194258361]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button6" unique_id=1702599088]
@@ -405,19 +449,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button7" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=1163788282]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button7" unique_id=1845698875]
@@ -427,19 +476,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button8" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=139725738]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button8" unique_id=499952557]
@@ -449,19 +503,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button9" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=1816807324]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button9" unique_id=199217570]
@@ -471,19 +530,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button17" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=1411527023]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button17" unique_id=788355673]
@@ -493,19 +557,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button18" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=88204264]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button18" unique_id=329379557]
@@ -515,19 +584,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button19" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=519325114]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button19" unique_id=982399225]
@@ -537,20 +611,25 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Free Space" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=42421153]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
 autowrap_mode = 2
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Free Space" unique_id=688344924]
@@ -560,19 +639,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button21" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=1161842777]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button21" unique_id=994081451]
@@ -582,19 +666,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button22" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=176414682]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button22" unique_id=1215571736]
@@ -604,19 +693,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button23" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=268328686]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button23" unique_id=2091487758]
@@ -626,19 +720,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button24" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=1565617615]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button24" unique_id=913000987]
@@ -648,19 +747,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button25" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=1516052135]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button25" unique_id=817301225]
@@ -670,19 +774,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button10" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=1585160806]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button10" unique_id=1796988950]
@@ -692,19 +801,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button11" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=1755486706]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button11" unique_id=1292714181]
@@ -714,19 +828,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button12" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=545960426]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button12" unique_id=684677966]
@@ -736,19 +855,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button13" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=467141276]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button13" unique_id=323657164]
@@ -758,19 +882,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button14" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=90064135]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button14" unique_id=704287779]
@@ -780,19 +909,24 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button15" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=98116636]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button15" unique_id=818619068]
@@ -802,19 +936,25 @@ sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
 [node name="Button16" type="Button" parent="PlayerBoard/MarginContainer/GridContainer" unique_id=201485467]
+self_modulate = Color(1.4369954, 1.4369954, 1.4369954, 1)
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(4.165, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
-theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(4.165, 0, 0, 1)
 theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_5a50v")
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig4es")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xp3j2")
 theme_override_styles/hover = SubResource("StyleBoxFlat_tr31s")
 theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_6cwex")
 toggle_mode = true
+icon = ExtResource("3_lmb8h")
+flat = true
+icon_alignment = 1
+expand_icon = true
 script = ExtResource("2_6cwex")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PlayerBoard/MarginContainer/GridContainer/Button16" unique_id=332359186]
@@ -854,6 +994,16 @@ offset_bottom = 366.0
 theme_override_colors/font_color = Color(0.66130006, 0.5809445, 0.16868545, 1)
 theme_override_font_sizes/font_size = 84
 text = "BINGO!!!"
+
+[node name="PlayerBoard3" type="Panel" parent="." unique_id=835718865]
+visible = false
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 489.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ai6g8")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1117744346]
+environment = SubResource("Environment_6sj1v")
 
 [connection signal="pressed" from="PlayerBoard/Button" to="PlayerBoard/MarginContainer/GridContainer" method="_on_button_pressed"]
 [connection signal="toggled" from="PlayerBoard/MarginContainer/GridContainer/Button" to="PlayerBoard/MarginContainer/GridContainer" method="_on_button_toggled"]

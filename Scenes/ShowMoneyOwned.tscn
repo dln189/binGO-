@@ -41,6 +41,7 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/MarginContainer/MarginContainer/HBoxContainer" unique_id=1149570686]
+texture_filter = 1
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 size_flags_horizontal = 0
