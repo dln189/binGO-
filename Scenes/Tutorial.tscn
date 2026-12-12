@@ -130,7 +130,7 @@ stream = ExtResource("5_5gw1s")
 volume_db = -1.0
 
 [node name="PointLight2D2" type="PointLight2D" parent="Lighting" unique_id=821485495]
-position = Vector2(549.5, 307.5)
+position = Vector2(557.99994, 308)
 scale = Vector2(6.1093755, 6.1093755)
 texture = SubResource("GradientTexture2D_6sj1v")
 
