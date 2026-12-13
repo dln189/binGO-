@@ -1,7 +1,7 @@
 extends Node
 
-@onready var text = $CanvasLayer/MarginContainer/Label
-@onready var basemulti = $CanvasLayer/MarginContainer/Label.text
+@onready var text = $CanvasLayer/MarginContainer/HBoxContainer/Label
+@onready var basemulti = $CanvasLayer/MarginContainer/HBoxContainer/Label.text
 var actualmulti = 0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
