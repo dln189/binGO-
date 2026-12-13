@@ -38,6 +38,7 @@ var wongame = false
 var lostgame = false
 var newcheckformafia = false
 
+
 func _process(delta) -> void:
 	
 	pass
