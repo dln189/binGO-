@@ -57,7 +57,7 @@ func _on_timer_timeout() -> void:
 		slow = false
 
 func _call() -> void:
-	if timer.wait_time >= 1:
+	if timer.wait_time >= 1.5:
 		timer.wait_time -= .02
 	if GlobalStuff.active == true:
 		if change == false:
