@@ -180,7 +180,7 @@ offset_bottom = -374.0
 mouse_filter = 2
 
 [node name="Call cooldown" type="Timer" parent="CanvasLayer/Balls" unique_id=1341825922]
-wait_time = 0.133
+wait_time = 2.5
 autostart = true
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=255579042]

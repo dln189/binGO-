@@ -168,7 +168,7 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 
 [node name="Call cooldown" type="Timer" parent="CanvasLayer/Balls" unique_id=501182914]
-wait_time = 0.517
+wait_time = 2.0
 autostart = true
 
 [node name="Control" parent="CanvasLayer/Balls" unique_id=1217815479 groups=["inventoryui"] instance=ExtResource("3_3tvtu")]

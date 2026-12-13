@@ -18,7 +18,6 @@ var shoptutorialrunning = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	hidedialoguestuff()
 	examplepfpchange()
 	if GlobalStuff.tutorial2 == true:
 			GlobalStuff.tutorial2 = false
@@ -70,7 +69,7 @@ func pickdialogue():
 		runshop()
 func gamewon():
 	showdialoguestuf()
-	showdialogue("Well done lil kit, to think you made it to the top and won, I couldn't be more PURRRoud. With enough money to purchase as much fish as you want, all that's left is to keep winning and take the mafia for all they got, got luck lil kit.")
+	showdialogue("Well done lil kit, to think you made it to the top and won, I couldn't be more PURRRoud. With enough money to purchase as much fish as you want, all that's left is to keep winning and take the mafia for all they got, good luck lil kit.")
 	await continueinput
 	showdialogue("Thanks so much for playing binGO, and best of luck for the future lil kit.")
 	await continueinput
@@ -96,11 +95,11 @@ func runmafiadialogue():
 	
 func runtutorial():
 	GlobalStuff.hideinventory = true
-	showdialogue("This is it lil kit, your almost ready for your first game, just gotta go over the basics. After this we will be one step closer to challenging the cat mafia. One step closer to dethroning their control over the underground bingo world. Don't worry kid, we will start at the bottom of the barrel in terms of bingo players, i'll teach you the basics so one day you can beat the cat mafia.")
+	showdialogue("This is it lil kit, your almost ready for your first game, just gotta go over the basics. After this we will be one step closer to challenging the cat mafia.")
 	await continueinput
 	showdialogue("Alright, the road to mastering binGO is a simple one, simply watch for what numbers are called in the top left and mark them off as you see em, but be careful, calling a false bingo will cause a harsh penalty on your winnings")
 	await continueinput
-	showdialogue("Well then, i'll show you our secret weapon to climb the ranks, I have gathered a wide range of underground PURRRRoducts that can give us an edge against the other players, use them efficiently and there is no way we can lose, click to continue then try using the lightning bolt on the center collumn")
+	showdialogue("Well then, i'll show you our secret weapon to climb the ranks, I have gathered a wide range of underground PURRRRoducts that can give us an edge against the other players, use them efficiently and there is no way we can lose, click to continue then try dragging the lightning bolt onto the center collumn")
 	await continueinput
 	hidedialoguestuff()
 	GlobalStuff.hideinventory = false
@@ -109,7 +108,7 @@ func runtutorial():
 	showdialoguestuf()
 	showdialogue("This shocking gamechanger has the ability to show you what boxes should be marked off in a row. Make sure to use this before calling bingo to make sure you aren't calling a false binGO! To call bingo simply click the bingo button at the top of the sheet.")
 	await continueinput
-	showdialogue("Alright, that covers the basics for now lil kit, let's play this board out so you can get the hang of it. Then, you can meet me after the game to talk about playing at different tables")
+	showdialogue("Alright, that covers the basics for now lil kit, let's play this board out so you can get the hang of it. Then, you can meet me after the game to talk about playing at different tables.")
 	await continueinput
 	hidedialoguestuff()
 	GlobalStuff.hideinventory = false
@@ -139,7 +138,7 @@ func shopdialoguetutorial():
 	GlobalStuff.hideinventory = true
 	showdialoguestuf()
 	showdialogue("Well then, this is the final stop before hitting the boards, here we PURRRRchase PURRRRoducts that give us a winning edge against our opponents. To get you started, ill give you 200 gold. Spend it on abilities to help you get through your first match")
-	GlobalStuff.moneyowned = 2000000000
+	GlobalStuff.moneyowned = 200
 	await continueinput
 	showdialogue("Alright, im leaving everything to you now lil kit, make it to the top and make some serious cash. When your ready to play, click that door behind the shop.")
 	await continueinput
