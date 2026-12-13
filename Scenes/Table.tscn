@@ -78,7 +78,7 @@ theme_override_font_sizes/font_size = 57
 script = ExtResource("2_ab3gw")
 
 [node name="Call cooldown" type="Timer" parent="NumbersCalled" unique_id=630149683]
-wait_time = 2.0
+wait_time = 0.19
 autostart = true
 
 [node name="EnemyBoardContainer" type="MarginContainer" parent="." unique_id=748117074]
@@ -185,14 +185,5 @@ stream = ExtResource("13_chl0b")
 volume_db = -14.102
 autoplay = true
 parameters/looping = true
-
-[node name="enemycallsbingo" type="Label" parent="." unique_id=1275721955]
-offset_left = 205.0
-offset_top = 21.0
-offset_right = 1366.0
-offset_bottom = 219.0
-size_flags_horizontal = 4
-theme_override_font_sizes/font_size = 143
-text = "ENEMY BINGO!!"
 
 [connection signal="timeout" from="NumbersCalled/Call cooldown" to="NumbersCalled" method="_on_call_cooldown_timeout"]
