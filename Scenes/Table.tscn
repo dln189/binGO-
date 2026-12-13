@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://c2pqglaysfbpi" path="res://Scripts/Test.gd" id="4_2kndx"]
 [ext_resource type="PackedScene" uid="uid://dt65a0ffr7yje" path="res://Scenes/GameStart.tscn" id="6_oeoac"]
 [ext_resource type="PackedScene" uid="uid://cjwa24t15770a" path="res://Scenes/ScoreMulti.tscn" id="7_gf7yt"]
+[ext_resource type="AudioStream" uid="uid://ban01f855k6bo" path="res://SFX/vadim_makes_sound-retro-arcade-game-over-622954.mp3" id="7_uj6us"]
 [ext_resource type="Texture2D" uid="uid://dm3nx05rx31py" path="res://SpritesTemp/lightningbolt.png" id="8_n8uo3"]
 [ext_resource type="Script" uid="uid://kj210rpq67r" path="res://Scripts/lightning.gd" id="9_j0gky"]
 [ext_resource type="AudioStream" uid="uid://cf1dtqiv0cdoy" path="res://SFX/lightningsfx.mp3" id="10_wa674"]
@@ -99,6 +100,9 @@ offset_top = 93.0
 offset_right = 829.0
 offset_bottom = 93.0
 mouse_filter = 2
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="ScoreMulti" unique_id=1271654700]
+stream = ExtResource("7_uj6us")
 
 [node name="GameStart" parent="." unique_id=981886103 instance=ExtResource("6_oeoac")]
 offset_left = 575.0

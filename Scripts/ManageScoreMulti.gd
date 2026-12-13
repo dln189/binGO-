@@ -3,6 +3,7 @@ extends Node
 @onready var text = $CanvasLayer/MarginContainer/HBoxContainer/Label
 @onready var basemulti = $CanvasLayer/MarginContainer/HBoxContainer/Label.text
 var actualmulti = 0
+@onready var sadsfx = $AudioStreamPlayer
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	text.text = str(GlobalStuff.mainbasemulti)
@@ -29,6 +30,7 @@ func adjustmulti():
 		GlobalStuff.mainbasemulti /= 2
 		GlobalStuff.halfscore = false
 		text.text = "%.2f" % GlobalStuff.mainbasemulti
+		sadsfx.play()
 	if GlobalStuff.doublescore == true:
 		GlobalStuff.doublescore = false
 		GlobalStuff.mainbasemulti *= (GlobalStuff.numofbingo)
