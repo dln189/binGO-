@@ -11,6 +11,10 @@ var bingo = false
 @onready var booingsfx = $Booing
 @onready var youlosesfx = $Youlose
 @onready var rubbingoursfx = $rubbingoutsfx
+@onready var clinksfx = $clink
+@onready var slowsfx = $Slow
+@onready var freezesfx = $Freeze
+@onready var phonesfx = $Phone
 var numofbingo = 0
 var checkforbingoisdone = false
 
@@ -190,13 +194,17 @@ func use_powerup(powerup_id: String, target_button: Button) -> void:
 	var indexgrid = target_button.get_index()
 	var row = indexgrid / 5
 	if powerup_id == "slow":
+		slowsfx.play()
 		get_tree().current_scene.get_node("%NumbersCalled")._slow()
 	if powerup_id == "phone":
+		phonesfx.play()
 		var num = int(get_child(indexgrid).text)
 		get_tree().current_scene.get_node("%NumbersCalled").changecall(num)
 	if powerup_id == "freeze":
+		freezesfx.play()
 		get_tree().current_scene.get_node("%NumbersCalled").freeze()
 	if powerup_id == "row check":
+		clinksfx.play()
 		if row == 0:
 			for i in range(5):
 				var btn = get_child(row * 5 + i)
