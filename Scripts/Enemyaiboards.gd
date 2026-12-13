@@ -99,19 +99,19 @@ func checkforbingo() -> void:
 
 
 func checkaiboard() -> void:
-	
-	for pos in range(buttons.size()):
-	#for pos in line:
-		var btn = buttons[pos]
-		if btn is Button:
-			var ball_number = int(btn.text)
-			if ball_number in GlobalStuff.callednumbers:
-				if pos not in markednumbers:
-					markednumbers.append(pos)
-					var anim = buttons[pos].get_node("AnimatedSprite2D")
-					anim.visible = true
-					anim.play("cross")
-					checkforbingo()
+	if dead == false:
+		for pos in range(buttons.size()):
+		#for pos in line:
+			var btn = buttons[pos]
+			if btn is Button:
+				var ball_number = int(btn.text)
+				if ball_number in GlobalStuff.callednumbers:
+					if pos not in markednumbers:
+						markednumbers.append(pos)
+						var anim = buttons[pos].get_node("AnimatedSprite2D")
+						anim.visible = true
+						anim.play("cross")
+						checkforbingo()
 	
 
 
@@ -167,12 +167,14 @@ func gennumbersO() -> int:
  
 func use_powerup(powerup_id: String, target_button: Panel) -> void:
 	var indexgrid = target_button.get_index()
+	dead = true
 	for child in get_children():
 		var anim = child.get_node_or_null("AnimatedSprite2D")
 		if anim:
 			anim.stop()
 			anim.frame = 0
 			anim.visible = false
+		
 	#var indexgrid = target_button.get_index()
 	#var row = indexgrid / 5
 	#if powerup_id == "slow":

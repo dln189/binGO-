@@ -74,7 +74,7 @@ func _on_button_pressed() -> void:
 			if GlobalStuff.moneyowned >= cost:
 				
 				if powerup_id == "colom check":
-					if GlobalStuff.inv.count("colom check") <= 2:
+					if GlobalStuff.inv.count("colom check") <= 4:
 						
 						purchasesfx.play()
 						print("Wow you are a rich man!")
@@ -86,7 +86,7 @@ func _on_button_pressed() -> void:
 						print("sold out")
 						
 				if powerup_id == "freeze":
-					if GlobalStuff.inv.count("freeze") <= 1:
+					if GlobalStuff.inv.count("freeze") <= 2:
 						
 						purchasesfx.play()
 						print("Wow you are a rich man!")
@@ -98,7 +98,7 @@ func _on_button_pressed() -> void:
 						print("sold out")
 				
 				if powerup_id == "row check":
-					if GlobalStuff.inv.count("row check") <= 2:
+					if GlobalStuff.inv.count("row check") <= 4:
 						
 						purchasesfx.play()
 						print("Wow you are a rich man!")
