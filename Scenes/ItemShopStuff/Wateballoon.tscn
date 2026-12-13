@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://blivnqfpornnr" path="res://Scripts/BuyPowerUp.gd" id="1_xjqc5"]
 [ext_resource type="Texture2D" uid="uid://cjitpfhoabq1b" path="res://SpritesTemp/waterballoon2.png" id="2_xms2c"]
 [ext_resource type="Texture2D" uid="uid://dcn85321osxab" path="res://SpritesTemp/tag.png" id="3_7ghyv"]
+[ext_resource type="Script" uid="uid://bwsgi7nnio53v" path="res://Scripts/Waterballooncheck.gd" id="3_52d8k"]
 [ext_resource type="AudioStream" uid="uid://c8g3b67kxn2xg" path="res://SFX/purchasenew.mp3" id="4_5tt6i"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u08nu"]
@@ -26,6 +27,7 @@ layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 texture = ExtResource("2_xms2c")
+script = ExtResource("3_52d8k")
 
 [node name="TextureRect2" type="TextureRect" parent="TextureRect" unique_id=1913236905]
 texture_filter = 1

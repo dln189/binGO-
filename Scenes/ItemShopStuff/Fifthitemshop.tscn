@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://blivnqfpornnr" path="res://Scripts/BuyPowerUp.gd" id="1_ih44g"]
 [ext_resource type="Texture2D" uid="uid://bncmkl20obdtk" path="res://SpritesTemp/clock.png" id="2_u1to1"]
+[ext_resource type="Script" uid="uid://cqbwmr0q8yu7i" path="res://Scripts/ActualClockcheckasiyfbawuy.gd" id="3_tjvsd"]
 [ext_resource type="Texture2D" uid="uid://dcn85321osxab" path="res://SpritesTemp/tag.png" id="3_u1to1"]
 [ext_resource type="AudioStream" uid="uid://c8g3b67kxn2xg" path="res://SFX/purchasenew.mp3" id="4_u1to1"]
 
@@ -26,6 +27,7 @@ layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 texture = ExtResource("2_u1to1")
+script = ExtResource("3_tjvsd")
 
 [node name="Button" type="Button" parent="TextureRect" unique_id=625286751]
 layout_mode = 1
