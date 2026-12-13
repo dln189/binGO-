@@ -12,6 +12,8 @@
 [ext_resource type="Texture2D" uid="uid://dah7mg5vlbt6x" path="res://SpritesTemp/smoke.png" id="9_ct2yw"]
 [ext_resource type="PackedScene" uid="uid://b13yhaahbtl5j" path="res://Scenes/ShowMoneyOwned.tscn" id="10_ccd4q"]
 [ext_resource type="PackedScene" uid="uid://dk1as232bbncd" path="res://Scenes/Dialogue.tscn" id="11_1mgah"]
+[ext_resource type="AudioStream" uid="uid://cwv702ebdh7fr" path="res://SFX/backroundbasic.mp3" id="13_m1c0q"]
+[ext_resource type="AudioStream" uid="uid://csf8p8iot6b5k" path="res://SFX/steam.mp3" id="14_dael7"]
 
 [sub_resource type="Gradient" id="Gradient_r8bg4"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
@@ -242,5 +244,16 @@ offset_top = -375.0
 offset_right = -525.0
 offset_bottom = -375.0
 mouse_filter = 2
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=661983495]
+stream = ExtResource("13_m1c0q")
+autoplay = true
+parameters/looping = true
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=1129698263]
+stream = ExtResource("14_dael7")
+volume_db = -31.632
+autoplay = true
+parameters/looping = true
 
 [connection signal="pressed" from="Leaveshop" to="waterballoonshop" method="_on_leaveshop_pressed"]

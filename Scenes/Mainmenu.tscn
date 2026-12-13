@@ -13,6 +13,9 @@
 [ext_resource type="Script" uid="uid://c0lu88sik5b2n" path="res://Scenes/start.gd" id="10_fyxfr"]
 [ext_resource type="Texture2D" uid="uid://bstf0wx5hitsb" path="res://SpritesTemp/catdoor.png" id="10_xo3ka"]
 [ext_resource type="AudioStream" uid="uid://dmacxi0uhenbl" path="res://SFX/click.mp3" id="11_fyxfr"]
+[ext_resource type="AudioStream" uid="uid://csf8p8iot6b5k" path="res://SFX/steam.mp3" id="15_fxf0u"]
+[ext_resource type="AudioStream" uid="uid://cwv702ebdh7fr" path="res://SFX/backroundbasic.mp3" id="15_gvjxx"]
+[ext_resource type="AudioStream" uid="uid://djmif8p3i41w5" path="res://SFX/buzz.mp3" id="16_fxf0u"]
 
 [sub_resource type="Gradient" id="Gradient_lgpea"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
@@ -791,3 +794,20 @@ texture = SubResource("GradientTexture2D_ai6g8")
 position = Vector2(1133.75, 79.25)
 scale = Vector2(0.117186815, 0.67968756)
 texture = SubResource("GradientTexture2D_ai6g8")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1301587320]
+stream = ExtResource("15_gvjxx")
+autoplay = true
+parameters/looping = true
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=771846942]
+stream = ExtResource("15_fxf0u")
+volume_db = -31.632
+autoplay = true
+parameters/looping = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1586223007]
+stream = ExtResource("16_fxf0u")
+volume_db = -2.938
+autoplay = true
+parameters/looping = true
