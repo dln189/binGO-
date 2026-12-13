@@ -220,7 +220,7 @@ volume_db = 6.783
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1693754477]
 stream = ExtResource("15_brn58")
-volume_db = -12.339
+volume_db = -14.102
 autoplay = true
 parameters/looping = true
 

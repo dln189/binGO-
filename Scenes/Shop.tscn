@@ -51,18 +51,6 @@ fill = 1
 fill_from = Vector2(0.5074929, 0.50427353)
 fill_to = Vector2(0.5533832, 1)
 
-[sub_resource type="Gradient" id="Gradient_gufdo"]
-offsets = PackedFloat32Array(0, 0.959799, 1)
-colors = PackedColorArray(1, 1, 1, 1, 0.5276382, 0.5276382, 0.5276382, 1, 0, 0, 0, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_ccd4q"]
-gradient = SubResource("Gradient_gufdo")
-width = 256
-height = 234
-fill = 2
-fill_from = Vector2(0.5, 0.51282054)
-fill_to = Vector2(0.37109375, 0)
-
 [node name="Shop" type="Control" unique_id=1691903983]
 layout_mode = 3
 anchors_preset = 15
@@ -203,12 +191,6 @@ scale = Vector2(1.0999999, 0.55063236)
 color = Color(1, 0.7607843, 0.6509804, 1)
 texture = SubResource("GradientTexture2D_ai6g8")
 texture_scale = 1.45
-
-[node name="PointLight2D5" type="PointLight2D" parent="CanvasModulate" unique_id=576983179]
-position = Vector2(570, 582.5)
-scale = Vector2(3.3203123, 0.38888907)
-energy = 1.75
-texture = SubResource("GradientTexture2D_ccd4q")
 
 [node name="ShowMoneyOwned" parent="." unique_id=189258708 instance=ExtResource("10_ccd4q")]
 layout_mode = 1

@@ -13,7 +13,7 @@ func updatetext() -> void:
 	count_label.text = str(powerups)
 
 func _get_drag_data(_at_position: Vector2) -> Variant:
-	if icon.texture == null:
+	if powerups == 0:
 		return null
 
 	var preview := duplicate()
