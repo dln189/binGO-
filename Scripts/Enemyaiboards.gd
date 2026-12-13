@@ -8,8 +8,7 @@ var bingo = false
 var markednumbers = []
 var buttons = []
 var stop = false
-
-@export var bingomessage = Label
+@onready var callbingo = $BingoMessage
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	rng.randomize()
@@ -169,6 +168,7 @@ func use_powerup(powerup_id: String, target_button: Panel) -> void:
 			anim.stop()
 			anim.frame = 0
 			anim.visible = false
+		
 	#var indexgrid = target_button.get_index()
 	#var row = indexgrid / 5
 	#if powerup_id == "slow":

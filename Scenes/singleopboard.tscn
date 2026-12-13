@@ -272,7 +272,7 @@ size_flags_vertical = 4
 mouse_filter = 2
 columns = 5
 script = ExtResource("2_yqddj")
-bingomessage = NodePath("../../BingoMessage")
+bingomessage = NodePath("")
 
 [node name="Button" type="Button" parent="enemyboard/MarginContainer/GridContainer" unique_id=1196774254]
 custom_minimum_size = Vector2(75, 75)
@@ -851,17 +851,6 @@ offset_right = 429.99997
 offset_bottom = 519.99994
 theme_override_styles/panel = SubResource("StyleBoxFlat_da654")
 script = ExtResource("1_aykvd")
-
-[node name="BingoMessage" type="Label" parent="enemyboard" unique_id=1728776206]
-visible = false
-layout_mode = 0
-offset_left = 34.0
-offset_top = 229.0
-offset_right = 377.0
-offset_bottom = 366.0
-theme_override_colors/font_color = Color(0.66130006, 0.5809445, 0.16868545, 1)
-theme_override_font_sizes/font_size = 84
-text = "BINGO!!!"
 
 [connection signal="toggled" from="enemyboard/MarginContainer/GridContainer/Button" to="enemyboard/MarginContainer/GridContainer" method="_on_button_toggled"]
 [connection signal="toggled" from="enemyboard/MarginContainer/GridContainer/Button2" to="enemyboard/MarginContainer/GridContainer" method="_on_button_2_toggled"]
