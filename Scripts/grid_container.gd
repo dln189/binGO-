@@ -104,9 +104,6 @@ func _on_button_pressed() -> void:
 				if bingo == false:
 					GlobalStuff.halfscore = true
 					print("incorrect bingo")
-					sadsfx.play()
-					booingsfx.play()
-					youlosesfx.play()
 			
 		for possibleverticalwinninglines in verticalpossiblebingos:
 			if possibleverticalwinninglines.all(comparray.has) and real_bingo(possibleverticalwinninglines):
@@ -123,9 +120,6 @@ func _on_button_pressed() -> void:
 				if bingo == false:
 					GlobalStuff.halfscore = true
 					print("incorrect bingo")
-					sadsfx.play()
-					booingsfx.play()
-					youlosesfx.play()
 		for possiblediagonalwinninglines in diagonalpossiblebingos:
 			if possiblediagonalwinninglines.all(comparray.has) and real_bingo(possiblediagonalwinninglines):
 				print("Bababababababingoooooo! diagonally!")
@@ -141,9 +135,6 @@ func _on_button_pressed() -> void:
 				if bingo == false:
 					GlobalStuff.halfscore = true
 					print("incorrect bingo")
-					sadsfx.play()
-					booingsfx.play()
-					youlosesfx.play()
 
 func real_bingo(line: Array) -> bool:
 	for pos in line:

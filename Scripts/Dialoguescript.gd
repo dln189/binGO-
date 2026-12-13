@@ -142,8 +142,8 @@ func tutorialchoosewhattable():
 	showdialogue("Currently we have no money so let's enter the first table with no entry fee. ")
 	await continueinput
 	hidedialoguestuff()
-	await clickedtableone 
-	
+	await clickedtableone
+
 func shopdialoguetutorial():
 	GlobalStuff.hideinventory = true
 	showdialoguestuf()

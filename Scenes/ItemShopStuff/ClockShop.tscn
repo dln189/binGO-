@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://blivnqfpornnr" path="res://Scripts/BuyPowerUp.gd" id="1_6t7wy"]
 [ext_resource type="Texture2D" uid="uid://db25ak0c5xnea" path="res://SpritesTemp/freezeTEMP.png" id="2_bmthe"]
 [ext_resource type="Texture2D" uid="uid://dcn85321osxab" path="res://SpritesTemp/tag.png" id="3_bmthe"]
+[ext_resource type="Script" uid="uid://c4yi4mqeam3mi" path="res://Scripts/Clockchecksoldoutgoatthingyhellothisisareasonablynamedscriptdontuthinkdln.gd" id="3_m4jxo"]
 [ext_resource type="AudioStream" uid="uid://c8g3b67kxn2xg" path="res://SFX/purchasenew.mp3" id="4_bmthe"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bmthe"]
@@ -27,6 +28,7 @@ offset_left = 2.0
 offset_right = 42.0
 offset_bottom = 40.0
 texture = ExtResource("2_bmthe")
+script = ExtResource("3_m4jxo")
 
 [node name="Button" type="Button" parent="TextureRect" unique_id=1985030762]
 layout_mode = 1
@@ -58,6 +60,16 @@ theme_override_font_sizes/font_size = 20
 text = "50"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="TextureRect" unique_id=978999170]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 15.0
+theme_override_colors/font_color = Color(1, 0.36635593, 0.3125776, 1)
+theme_override_font_sizes/font_size = 18
+text = "Sold
+Out"
+horizontal_alignment = 1
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1836829124]
 stream = ExtResource("4_bmthe")

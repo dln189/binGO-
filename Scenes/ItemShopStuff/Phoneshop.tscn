@@ -60,6 +60,16 @@ text = "200"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="Label2" type="Label" parent="TextureRect" unique_id=955130376]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 15.0
+theme_override_colors/font_color = Color(1, 0.36635593, 0.3125776, 1)
+theme_override_font_sizes/font_size = 18
+text = "Sold
+Out"
+horizontal_alignment = 1
+
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1799327770]
 stream = ExtResource("4_wwbt4")
 
