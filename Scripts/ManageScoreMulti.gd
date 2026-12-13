@@ -24,6 +24,8 @@ func _process(delta: float) -> void:
 
 func adjustmulti():
 	if GlobalStuff.halfscore == true:
+		if GlobalStuff.tablename == "one":
+			GlobalStuff.mainbasemulti *= .8
 		GlobalStuff.mainbasemulti /= 2
 		GlobalStuff.halfscore = false
 		text.text = "%.2f" % GlobalStuff.mainbasemulti
