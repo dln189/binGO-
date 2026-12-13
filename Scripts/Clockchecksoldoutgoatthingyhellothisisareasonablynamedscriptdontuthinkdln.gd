@@ -8,5 +8,5 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-					if GlobalStuff.inv.count("freeze") == 2:
+					if GlobalStuff.inv.count("freeze") == 3:
 						soldout.visible = true
