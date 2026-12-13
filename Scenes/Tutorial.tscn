@@ -149,6 +149,7 @@ offset_bottom = 378.0
 
 [node name="NumbersCalled" type="Label" parent="Dialogue" unique_id=687654631]
 unique_name_in_owner = true
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -181,6 +182,11 @@ offset_bottom = -374.0
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1348362927]
 
 [node name="Balls" parent="CanvasLayer" unique_id=2078641620 instance=ExtResource("6_x7a1n")]
+offset_left = -15.0
+offset_top = -22.0
+offset_right = -15.0
+offset_bottom = -22.0
+scale = Vector2(1.5, 1.5)
 mouse_filter = 2
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=255579042]
