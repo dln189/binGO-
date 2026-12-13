@@ -104,6 +104,7 @@ scale = Vector2(2, 2)
 texture = ExtResource("2_s4jbr")
 
 [node name="Label" type="Label" parent="MarginContainer/Blueball" unique_id=1746696160]
+texture_filter = 1
 offset_left = -20.0
 offset_top = -11.333334
 offset_right = 20.0
@@ -122,6 +123,7 @@ scale = Vector2(2, 2)
 texture = ExtResource("4_y77ei")
 
 [node name="Label" type="Label" parent="MarginContainer/Redball2" unique_id=1235641170]
+texture_filter = 1
 offset_left = -20.0
 offset_top = -11.333334
 offset_right = 20.0
@@ -140,6 +142,7 @@ scale = Vector2(2, 2)
 texture = ExtResource("5_ov7qs")
 
 [node name="Label" type="Label" parent="MarginContainer/Yellowball3" unique_id=37223655]
+texture_filter = 1
 offset_left = -20.0
 offset_top = -11.333334
 offset_right = 20.0
@@ -158,6 +161,7 @@ scale = Vector2(2, 2)
 texture = ExtResource("6_hy2pm")
 
 [node name="Label" type="Label" parent="MarginContainer/Greenball4" unique_id=274661424]
+texture_filter = 1
 offset_left = -20.0
 offset_top = -11.333334
 offset_right = 20.0
@@ -176,6 +180,7 @@ scale = Vector2(2, 2)
 texture = ExtResource("7_vckwc")
 
 [node name="Label" type="Label" parent="MarginContainer/Orangeball5" unique_id=1883835877]
+texture_filter = 1
 offset_left = -20.0
 offset_top = -11.333334
 offset_right = 20.0
