@@ -158,7 +158,24 @@ func gennumbersO() -> int:
 			numbers.append(random)
 			return random
  
-
+func use_powerup(powerup_id: String, target_button: Panel) -> void:
+	var indexgrid = target_button.get_index()
+	for child in get_children():
+		var anim = child.get_node_or_null("AnimatedSprite2D")
+		if anim:
+			anim.stop()
+			anim.frame = 0
+			anim.visible = false
+	#var indexgrid = target_button.get_index()
+	#var row = indexgrid / 5
+	#if powerup_id == "slow":
+	#	get_tree().current_scene.get_node("%NumbersCalled")._slow()
+	#if powerup_id == "phone":
+	#	var num = int(get_child(indexgrid).text)
+	#	get_tree().current_scene.get_node("%NumbersCalled").changecall(num)
+	#if powerup_id == "freeze":
+	#	get_tree().current_scene.get_node("%NumbersCalled").freeze()
+	#if powerup_id == "row check":
 
 	# What im thinking for checking for bingo is we make a bunch of arrays 
 	# with the possible victory lines e.g box 1, box 2, box 3, box 4, box 5

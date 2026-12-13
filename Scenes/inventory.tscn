@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://db25ak0c5xnea" path="res://SpritesTemp/freezeTEMP.png" id="4_trvqw"]
 [ext_resource type="Texture2D" uid="uid://dw4nw42etsixh" path="res://SpritesTemp/catphonebad.png" id="5_c5ffv"]
 [ext_resource type="Texture2D" uid="uid://cjitpfhoabq1b" path="res://SpritesTemp/waterballoon2.png" id="8_trvqw"]
+[ext_resource type="Script" uid="uid://dmgxro1dx3eiy" path="res://Scenes/invballon.gd" id="9_o4ksx"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sd8fj"]
 bg_color = Color(0.20152655, 0.20152661, 0.20152646, 0.6039216)
@@ -213,8 +214,8 @@ text = "3"
 [node name="Panel6" type="Panel" parent="CanvasLayer/Invbar/MarginContainer/GridContainer" unique_id=209511982]
 custom_minimum_size = Vector2(80, 80)
 layout_mode = 2
-script = ExtResource("1_psafj")
-powerup_id = "Splash"
+script = ExtResource("9_o4ksx")
+powerup_id = "splash"
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Invbar/MarginContainer/GridContainer/Panel6" unique_id=1897153677]
 texture_filter = 1

@@ -154,6 +154,7 @@ offset_top = 57.0
 offset_right = 5.0
 offset_bottom = 57.0
 scale = Vector2(1.5, 1.5)
+powerup_id = "slow"
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=2099866524]
 color = Color(0.41598046, 0.41598043, 0.4159804, 1)

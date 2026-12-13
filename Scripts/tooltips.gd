@@ -20,7 +20,7 @@ func _update_inv() -> void:
 	var rowcheckcount = GlobalStuff.inv.count("row check")
 	var phonecount = GlobalStuff.inv.count("phone")
 	var slowcount = GlobalStuff.inv.count("slow")
-	var splashcount = GlobalStuff.inv.count("Splash")
+	var splashcount = GlobalStuff.inv.count("splash")
 	
 	$CanvasLayer/Invbar/MarginContainer/GridContainer/Panel.powerups = colomcheckcount
 	$CanvasLayer/Invbar/MarginContainer/GridContainer/Panel2.powerups = freezecount
