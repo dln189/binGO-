@@ -3,7 +3,7 @@ var rng = RandomNumberGenerator.new()
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	await get_tree().create_timer(rng.randi_range(5, 10)).timeout
+	await get_tree().create_timer(rng.randi_range(1, 10)).timeout
 	hide()
 	await get_tree().create_timer(rng.randi_range(0.5, 1)).timeout
 	show()
