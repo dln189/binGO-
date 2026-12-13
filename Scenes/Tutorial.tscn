@@ -164,6 +164,10 @@ grow_vertical = 2
 theme_override_font_sizes/font_size = 57
 script = ExtResource("6_3j26a")
 
+[node name="Call cooldown" type="Timer" parent="Dialogue/NumbersCalled" unique_id=1341825922]
+wait_time = 2.5
+autostart = true
+
 [node name="inventorystuff" parent="Dialogue" unique_id=38151276 instance=ExtResource("5_3j26a")]
 layout_mode = 1
 anchors_preset = -1
@@ -178,10 +182,6 @@ offset_bottom = -374.0
 
 [node name="Balls" parent="CanvasLayer" unique_id=2078641620 instance=ExtResource("6_x7a1n")]
 mouse_filter = 2
-
-[node name="Call cooldown" type="Timer" parent="CanvasLayer/Balls" unique_id=1341825922]
-wait_time = 2.5
-autostart = true
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=255579042]
 texture_filter = 1
@@ -211,4 +211,4 @@ script = ExtResource("13_brn58")
 stream = ExtResource("14_fx2vl")
 volume_db = 6.783
 
-[connection signal="timeout" from="CanvasLayer/Balls/Call cooldown" to="Dialogue/NumbersCalled" method="_on_timer_timeout"]
+[connection signal="timeout" from="Dialogue/NumbersCalled/Call cooldown" to="Dialogue/NumbersCalled" method="_on_timer_timeout"]

@@ -15,6 +15,7 @@ var change = false
 var changenum = 0
 var slow = false
 var wait = false
+@onready var timer = $"Call cooldown"
 
 func _slow() -> void:
 	slow = true
@@ -53,6 +54,8 @@ func _on_timer_timeout() -> void:
 		slow = false
 
 func _call() -> void:
+	if timer.wait_time >= 1:
+		timer.wait_time -= .05
 	if GlobalStuff.active == true:
 		if change == false:
 			#if totalchecks <5:
