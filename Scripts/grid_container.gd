@@ -102,6 +102,7 @@ func _on_button_pressed() -> void:
 				checkforbingoisdone = true
 			else:
 				if bingo == false:
+					GlobalStuff.halfscore = true
 					print("incorrect bingo")
 					sadsfx.play()
 					booingsfx.play()
@@ -120,6 +121,7 @@ func _on_button_pressed() -> void:
 				checkforbingoisdone = true
 			else:
 				if bingo == false:
+					GlobalStuff.halfscore = true
 					print("incorrect bingo")
 					sadsfx.play()
 					booingsfx.play()
@@ -137,6 +139,7 @@ func _on_button_pressed() -> void:
 				checkforbingoisdone = true
 			else:
 				if bingo == false:
+					GlobalStuff.halfscore = true
 					print("incorrect bingo")
 					sadsfx.play()
 					booingsfx.play()
