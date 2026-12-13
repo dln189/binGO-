@@ -142,13 +142,13 @@ func tutorialchoosewhattable():
 	showdialogue("Currently we have no money so let's enter the first table with no entry fee. ")
 	await continueinput
 	hidedialoguestuff()
-	await clickedtableone 
-	
+	await clickedtableone
+
 func shopdialoguetutorial():
 	GlobalStuff.hideinventory = true
 	showdialoguestuf()
 	showdialogue("Well then, this is the final stop before hitting the boards, here we PURRRRchase PURRRRoducts that give us a winning edge against our opponents. To get you started, i will give you 200 gold. Spend it on abilities to help you get through your first match")
-	GlobalStuff.moneyowned = 200
+	GlobalStuff.moneyowned = 400
 	await continueinput
 	showdialogue("Alright, im leaving everything to you now lil kit, make it to the top and make some serious cash. When your ready to play, click that door behind the shop.")
 	await continueinput

@@ -5,10 +5,15 @@ class_name SellCard
 @export var costlabel: Label
 @export var powerup_id := ""
 @onready var purchasesfx = $AudioStreamPlayer2D
+@onready var soldout = $TextureRect/Label2
 var hovering: bool # checks if mouse hover item
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	if GlobalStuff.tutorial3:
+		if GlobalStuff.moneyowned < 300:
+			GlobalStuff.moneyowned == 300
+	soldout.visible = false
 	pass # Replace with function body.
 
 
@@ -67,12 +72,78 @@ func _on_button_pressed() -> void:
 
 			var cost = int(costlabel.text)
 			if GlobalStuff.moneyowned >= cost:
-				purchasesfx.play()
-				print("Wow you are a rich man!")
-				GlobalStuff.moneyowned = GlobalStuff.moneyowned - cost
-				GlobalStuff.activecheckforbuy()
-				GlobalStuff.buy_powerup(powerup_id)
-				print(GlobalStuff.moneyowned)
+				
+				if powerup_id == "colom check":
+					if GlobalStuff.inv.count("colom check") <= 2:
+						
+						purchasesfx.play()
+						print("Wow you are a rich man!")
+						GlobalStuff.moneyowned = GlobalStuff.moneyowned - cost
+						GlobalStuff.activecheckforbuy()
+						GlobalStuff.buy_powerup(powerup_id)
+						print(GlobalStuff.moneyowned)
+					else:
+						print("sold out")
+						
+				if powerup_id == "freeze":
+					if GlobalStuff.inv.count("freeze") <= 1:
+						
+						purchasesfx.play()
+						print("Wow you are a rich man!")
+						GlobalStuff.moneyowned = GlobalStuff.moneyowned - cost
+						GlobalStuff.activecheckforbuy()
+						GlobalStuff.buy_powerup(powerup_id)
+						print(GlobalStuff.moneyowned)
+					else:
+						print("sold out")
+				
+				if powerup_id == "row check":
+					if GlobalStuff.inv.count("row check") <= 2:
+						
+						purchasesfx.play()
+						print("Wow you are a rich man!")
+						GlobalStuff.moneyowned = GlobalStuff.moneyowned - cost
+						GlobalStuff.activecheckforbuy()
+						GlobalStuff.buy_powerup(powerup_id)
+						print(GlobalStuff.moneyowned)
+					else:
+						print("sold out")
+				
+				if powerup_id == "phone":
+					if GlobalStuff.inv.count("phone") <= 0:
+						
+						purchasesfx.play()
+						print("Wow you are a rich man!")
+						GlobalStuff.moneyowned = GlobalStuff.moneyowned - cost
+						GlobalStuff.activecheckforbuy()
+						GlobalStuff.buy_powerup(powerup_id)
+						print(GlobalStuff.moneyowned)
+					else:
+						print("sold out")
+						
+				if powerup_id == "slow":
+					if GlobalStuff.inv.count("slow") <= 2:
+						
+						purchasesfx.play()
+						print("Wow you are a rich man!")
+						GlobalStuff.moneyowned = GlobalStuff.moneyowned - cost
+						GlobalStuff.activecheckforbuy()
+						GlobalStuff.buy_powerup(powerup_id)
+						print(GlobalStuff.moneyowned)
+					else:
+						print("sold out")
+						
+				if powerup_id == "splash":
+					if GlobalStuff.inv.count("splash") <= 1:
+						
+						purchasesfx.play()
+						print("Wow you are a rich man!")
+						GlobalStuff.moneyowned = GlobalStuff.moneyowned - cost
+						GlobalStuff.activecheckforbuy()
+						GlobalStuff.buy_powerup(powerup_id)
+						print(GlobalStuff.moneyowned)
+					else:
+						print("sold out")
 			elif GlobalStuff.moneyowned <= cost:
 				print("Ha, you are a poor chud")
 			pass
