@@ -50,7 +50,6 @@ func _process(delta) -> void:
 	if GlobalStuff.gameover == false:
 		if stop == false:
 			random = rng.randf_range(0, 1)
-			print(random)
 			if random < .0133:
 				checkaiboard()
 
