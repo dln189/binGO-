@@ -8,8 +8,9 @@ var bingo = false
 var markednumbers = []
 var buttons = []
 var stop = false
-var dead = false
-@onready var callbingo = $BingoMessage
+var rngnew = RandomNumberGenerator.new()
+
+@export var bingomessage = Label
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	rng.randomize()
@@ -49,7 +50,10 @@ func _ready() -> void:
 func _process(delta) -> void:
 	if GlobalStuff.gameover == false:
 		if stop == false:
-			checkaiboard()
+			random = rng.randf_range(0, 1)
+			print(random)
+			if random < .0133:
+				checkaiboard()
 
 		
 func checkforbingo() -> void:

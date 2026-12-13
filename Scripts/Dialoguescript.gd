@@ -139,7 +139,7 @@ func tutorialchoosewhattable():
 	await continueinput
 	showdialogue("The final factor is how many opponents you will face, more rewarding tables have more enemies which makes them more risky and much more intense, remember the more opponents that finish before you, the more your rewards decrease. ")
 	await continueinput
-	showdialogue("Currently we have no money so let's enter the first table with no entry fee. ")
+	showdialogue("If you want to change tables simply click the arrows next to the table choice button. Currently we have no money so let's enter the first table with no entry fee. ")
 	await continueinput
 	hidedialoguestuff()
 	await clickedtableone
