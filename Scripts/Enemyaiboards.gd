@@ -9,8 +9,7 @@ var markednumbers = []
 var buttons = []
 var stop = false
 var rngnew = RandomNumberGenerator.new()
-
-@export var bingomessage = Label
+var dead = false
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	rng.randomize()
