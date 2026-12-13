@@ -51,7 +51,7 @@ func _on_timer_timeout() -> void:
 	if slow == true and wait == false:
 		wait = true
 		for i in range(5):
-			await get_tree().create_timer(2).timeout
+			await get_tree().create_timer(3).timeout
 			_call()
 		wait = false
 		slow = false
