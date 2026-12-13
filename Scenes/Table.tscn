@@ -81,6 +81,8 @@ script = ExtResource("2_ab3gw")
 wait_time = 2.0
 autostart = true
 
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="NumbersCalled/Call cooldown" unique_id=1194224319]
+
 [node name="EnemyBoardContainer" type="MarginContainer" parent="." unique_id=748117074]
 offset_left = -56.0
 offset_top = 7.0
