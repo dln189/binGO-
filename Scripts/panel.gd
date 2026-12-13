@@ -32,8 +32,6 @@ func _get_drag_data(_at_position: Vector2) -> Variant:
 		"source_slot": self
 	}
 
-func _can_drop_data(_at_position: Vector2, data: Variant) -> bool:
-	return data is Dictionary and data.get("type") == "powerup"
 
 func _drop_data(_at_position: Vector2, data: Variant) -> void:
 	var source: Panel = data["source_slot"]
