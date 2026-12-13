@@ -68,6 +68,7 @@ func checkforbingo() -> void:
 			bingo = true
 			stop = true
 			GlobalStuff.halfscore = true
+			GlobalStuff.enemycalledbingo = true
 		
 	for possibleverticalwinninglines in verticalpossiblebingos:
 		if possibleverticalwinninglines.all(markednumbers.has):
@@ -78,6 +79,7 @@ func checkforbingo() -> void:
 			bingo = true
 			stop = true
 			GlobalStuff.halfscore = true
+			GlobalStuff.enemycalledbingo = true
 
 
 	for possiblediagonalwinninglines in diagonalpossiblebingos:
@@ -89,6 +91,7 @@ func checkforbingo() -> void:
 			bingo = true
 			stop = true
 			GlobalStuff.halfscore = true
+			GlobalStuff.enemycalledbingo = true
 
 
 func checkaiboard() -> void:
