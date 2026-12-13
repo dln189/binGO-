@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://c17pktui7r84l" path="res://SpritesTemp/skip.png" id="12_5gw1s"]
 [ext_resource type="Script" uid="uid://bmg8f6a0af050" path="res://Scripts/skip.gd" id="13_brn58"]
 [ext_resource type="AudioStream" uid="uid://dmacxi0uhenbl" path="res://SFX/click.mp3" id="14_fx2vl"]
+[ext_resource type="AudioStream" uid="uid://c1vyx4uafvavd" path="res://SFX/mccrunchy-muffled-party-music-183774.mp3" id="15_brn58"]
 
 [sub_resource type="Gradient" id="Gradient_gf7yt"]
 offsets = PackedFloat32Array(0, 0.6432161)
@@ -216,5 +217,10 @@ script = ExtResource("13_brn58")
 [node name="ClickSFX" type="AudioStreamPlayer2D" parent="CanvasLayer/TextureRect/Button" unique_id=1867690691]
 stream = ExtResource("14_fx2vl")
 volume_db = 6.783
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1693754477]
+stream = ExtResource("15_brn58")
+autoplay = true
+parameters/looping = true
 
 [connection signal="timeout" from="Dialogue/NumbersCalled/Call cooldown" to="Dialogue/NumbersCalled" method="_on_timer_timeout"]

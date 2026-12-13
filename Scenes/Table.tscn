@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://kj210rpq67r" path="res://Scripts/lightning.gd" id="9_j0gky"]
 [ext_resource type="AudioStream" uid="uid://cf1dtqiv0cdoy" path="res://SFX/lightningsfx.mp3" id="10_wa674"]
 [ext_resource type="PackedScene" uid="uid://whhvr24nd5jj" path="res://Scenes/Balls.tscn" id="11_ja0wn"]
+[ext_resource type="AudioStream" uid="uid://c1vyx4uafvavd" path="res://SFX/mccrunchy-muffled-party-music-183774.mp3" id="13_chl0b"]
 
 [sub_resource type="Gradient" id="Gradient_wa674"]
 offsets = PackedFloat32Array(0, 0.6432161)
@@ -174,5 +175,10 @@ size_flags_vertical = 4
 
 [node name="Control" parent="CanvasLayer/Balls" unique_id=1217815479 groups=["inventoryui"] instance=ExtResource("3_3tvtu")]
 layout_mode = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1017753348]
+stream = ExtResource("13_chl0b")
+autoplay = true
+parameters/looping = true
 
 [connection signal="timeout" from="NumbersCalled/Call cooldown" to="NumbersCalled" method="_on_call_cooldown_timeout"]

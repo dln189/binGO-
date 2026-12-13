@@ -13,6 +13,8 @@
 [ext_resource type="Texture2D" uid="uid://dib1w8wradge1" path="res://SpritesTemp/tablebox.png" id="11_1oood"]
 [ext_resource type="Texture2D" uid="uid://bvu7ri4ve5g8h" path="res://SpritesTemp/rightarrow.png" id="11_tf1c8"]
 [ext_resource type="AudioStream" uid="uid://dmacxi0uhenbl" path="res://SFX/click.mp3" id="12_tf1c8"]
+[ext_resource type="AudioStream" uid="uid://cwv702ebdh7fr" path="res://SFX/backroundbasic.mp3" id="14_aus7b"]
+[ext_resource type="AudioStream" uid="uid://csf8p8iot6b5k" path="res://SFX/steam.mp3" id="15_c35hy"]
 
 [sub_resource type="Gradient" id="Gradient_ccd4q"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
@@ -313,7 +315,6 @@ offset_left = -14.0
 offset_top = 55.0
 offset_right = -14.0
 offset_bottom = 55.0
-textspeed = 2.0
 
 [node name="NumbersCalled" type="Label" parent="Dialogue" unique_id=1894273181]
 unique_name_in_owner = true
@@ -401,6 +402,17 @@ layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 icon = ExtResource("11_tf1c8")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1395624874]
+stream = ExtResource("14_aus7b")
+autoplay = true
+parameters/looping = true
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=1979984378]
+stream = ExtResource("15_c35hy")
+volume_db = -31.632
+autoplay = true
+parameters/looping = true
 
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/TextureRect/Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/TextureRect2/Button" to="." method="_on_button_pressed2"]
