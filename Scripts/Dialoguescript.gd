@@ -108,6 +108,16 @@ func runtutorial():
 	showdialoguestuf()
 	showdialogue("This shocking gamechanger has the ability to show you what boxes should be marked off in a row. Make sure to use this before calling bingo to make sure you aren't calling a false binGO! To call bingo simply click the bingo button at the top of the sheet.")
 	await continueinput
+	showdialogue("The magnifying glass will check for tiles along the row that you place it on, similar to the lightning bolt")
+	await continueinput
+	showdialogue("You can also use the ice cube to freeze the game temporaraly")
+	await continueinput
+	showdialogue("You can call me using the phone powerup, ill pull some strings and change the next called number to be the one you dropped the item onto")
+	await continueinput
+	showdialogue("The clock can slow down time for 10 seconds")
+	await continueinput
+	showdialogue("If you notice an opponent at the top of the screen is near a bingo, use a water ballon to wash away all the marks on their board")
+	await continueinput
 	showdialogue("Alright, that covers the basics for now lil kit, let's play this board out so you can get the hang of it. Then, you can meet me after the game to talk about playing at different tables.")
 	await continueinput
 	hidedialoguestuff()

@@ -24,6 +24,10 @@ GlobalStuff="*uid://bipjfsx5i43tn"
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[gui]
+
+theme/custom_font="uid://dh0550pjgmwoc"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
