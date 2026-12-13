@@ -56,7 +56,7 @@ offset_top = 40.0
 offset_right = 44.0
 offset_bottom = 63.0
 theme_override_font_sizes/font_size = 13
-text = "100"
+text = "200"
 horizontal_alignment = 1
 vertical_alignment = 1
 
