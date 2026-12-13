@@ -21,11 +21,14 @@ func _slow() -> void:
 	slow = true
 	
 func _ready() -> void:
+	GlobalStuff.ballcolor = ""
+	GlobalStuff.balltext = ""
 	called.clear()
 	print(called)
 	calledvers2.clear()
 	print(calledvers2)
 	GlobalStuff.callednumbers.clear()
+	GlobalStuff.callednumbers.append(0)
 
 func freeze() -> void:
 	print("freeze")

@@ -48,7 +48,7 @@ func _process(delta: float) -> void:
 		yellowselectedtext.text = GlobalStuff.balltext
 	elif GlobalStuff.ballcolor == "green":
 		blueball.visible = false
-		yellowball.visible = false
+		redball.visible = false
 		yellowball.visible = false
 		orangeball.visible = false
 		blueselectedtext.visible = true
@@ -62,4 +62,10 @@ func _process(delta: float) -> void:
 		blueselectedtext.visible = true
 		orangeball.visible = true
 		orangeselectedtext.text = GlobalStuff.balltext
+	else:
+		blueball.visible = false
+		redball.visible = false
+		yellowball.visible = false
+		greenball.visible = false
+		orangeball.visible = false
 	pass
