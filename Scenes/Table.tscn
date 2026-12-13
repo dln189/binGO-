@@ -75,6 +75,10 @@ offset_bottom = 78.0
 theme_override_font_sizes/font_size = 57
 script = ExtResource("2_ab3gw")
 
+[node name="Call cooldown" type="Timer" parent="NumbersCalled" unique_id=630149683]
+wait_time = 2.0
+autostart = true
+
 [node name="EnemyBoardContainer" type="MarginContainer" parent="." unique_id=748117074]
 offset_left = -56.0
 offset_top = 7.0
@@ -160,18 +164,15 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -576.0
-offset_top = -324.0
-offset_right = -576.0
-offset_bottom = -324.0
+offset_left = -640.0
+offset_top = -340.0
+offset_right = -640.0
+offset_bottom = -340.0
+scale = Vector2(1.5, 1.5)
 size_flags_horizontal = 4
 size_flags_vertical = 4
-
-[node name="Call cooldown" type="Timer" parent="CanvasLayer/Balls" unique_id=501182914]
-wait_time = 2.0
-autostart = true
 
 [node name="Control" parent="CanvasLayer/Balls" unique_id=1217815479 groups=["inventoryui"] instance=ExtResource("3_3tvtu")]
 layout_mode = 1
 
-[connection signal="timeout" from="CanvasLayer/Balls/Call cooldown" to="NumbersCalled" method="_on_call_cooldown_timeout"]
+[connection signal="timeout" from="NumbersCalled/Call cooldown" to="NumbersCalled" method="_on_call_cooldown_timeout"]

@@ -13,6 +13,9 @@ var tutorial2 = false
 var tutorial3 = false
 var tutorial4 = false
 
+var startingspeed = 2
+var maxspeed = 1
+
 var startgame = false
 var hideinventory = false
 var dialogueactive = false
