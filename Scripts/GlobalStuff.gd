@@ -16,6 +16,7 @@ var tutorial4 = false
 var startingspeed = 2
 var maxspeed = 1
 
+var enemycalledbingo = false
 var startgame = false
 var hideinventory = false
 var dialogueactive = false
@@ -38,7 +39,8 @@ var wongame = false
 var lostgame = false
 var newcheckformafia = false
 
-
+func _ready() -> void:
+	enemycalledbingo = false
 func _process(delta) -> void:
 	
 	pass
